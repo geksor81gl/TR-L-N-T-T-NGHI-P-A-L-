@@ -1,602 +1,562 @@
-import React, { useState, useRef, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
-import { 
-  Send, 
-  BookOpen, 
-  Map, 
-  Users, 
-  TrendingUp, 
-  Globe, 
-  ChevronRight, 
-  MessageSquare, 
-  Sparkles, 
-  GraduationCap, 
-  Phone, 
-  ExternalLink, 
-  Info,
-  Image as ImageIcon,
-  X,
-  FileText,
-  File as LucideFile,
-  Loader2
-} from 'lucide-react';
-import Markdown from 'react-markdown';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { Moon, Phone, Sun } from 'lucide-react';
 import * as mammoth from 'mammoth';
-import { chatWithAI, setCustomApiKey } from './services/geminiService';
+import { ChatView } from './components/ChatView';
+import { LessonsView } from './components/LessonsView';
+import { ProvincesView } from './components/ProvincesView';
+import { SkillsLabView } from './components/SkillsLabView';
+import { QuizView } from './components/QuizView';
+import { streamChat } from './services/api';
+import type { Geo12Dataset, LessonWithChapter } from './utils/diaLy12Helpers';
+import { getAllLessons, loadGeo12Data } from './utils/diaLy12Helpers';
+import type {
+  AppTab,
+  AttachedFile,
+  ChatThread,
+  Message,
+  QuizHistoryEntry,
+} from './types';
 import { cn } from './utils/cn';
 
-interface Message {
-  id: string;
-  role: 'user' | 'model';
-  content: string;
-  image?: string;
-  fileName?: string;
-}
+const THREADS_STORAGE_KEY = 'diali12_threads_v2';
+const ACTIVE_THREAD_KEY = 'diali12_active_thread_v2';
+const QUIZ_HISTORY_KEY = 'diali12_quiz_history_v2';
+const THEME_STORAGE_KEY = 'diali12_theme_v2';
 
-const TOPICS = [
-  { id: 'natural', title: 'Địa lí Tự nhiên', icon: Globe, color: 'bg-blue-50 text-blue-600 border-blue-100' },
-  { id: 'population', title: 'Địa lí Dân cư', icon: Users, color: 'bg-emerald-50 text-emerald-600 border-emerald-100' },
-  { id: 'economic', title: 'Địa lí Kinh tế', icon: TrendingUp, color: 'bg-amber-50 text-amber-600 border-amber-100' },
-  { id: 'regions', title: 'Các vùng kinh tế', icon: Map, color: 'bg-purple-50 text-purple-600 border-purple-100' },
-  { id: 'skills', title: 'Tính toán, biểu đồ', icon: BookOpen, color: 'bg-rose-50 text-rose-600 border-rose-100' },
+const NAV_ITEMS: { id: AppTab; label: string }[] = [
+  { id: 'chat', label: 'Hỏi AI' },
+  { id: 'lessons', label: 'Lý thuyết' },
+  { id: 'provinces', label: '34 tỉnh mới' },
+  { id: 'skills', label: 'Tính & Biểu đồ' },
+  { id: 'quiz', label: 'Luyện đề' },
 ];
 
+function createEmptyThread(): ChatThread {
+  return {
+    id: `thread-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+    title: 'Cuộc trò chuyện mới',
+    updatedAt: Date.now(),
+    messages: [],
+  };
+}
+
+function loadThreads(): ChatThread[] {
+  try {
+    const raw = localStorage.getItem(THREADS_STORAGE_KEY);
+    if (!raw) return [createEmptyThread()];
+    const parsed = JSON.parse(raw) as ChatThread[];
+    if (!Array.isArray(parsed) || parsed.length === 0) return [createEmptyThread()];
+    return parsed;
+  } catch {
+    return [createEmptyThread()];
+  }
+}
+
+function saveThreadsSafely(threads: ChatThread[]) {
+  try {
+    // Exclude large inline image data URLs from localStorage to avoid quota errors
+    const lightweight = threads.slice(0, 30).map((t) => ({
+      ...t,
+      messages: t.messages.slice(-50).map((m) => ({
+        ...m,
+        image: undefined,
+      })),
+    }));
+    localStorage.setItem(THREADS_STORAGE_KEY, JSON.stringify(lightweight));
+  } catch {
+    // ignore storage quota errors gracefully
+  }
+}
+
+function loadQuizHistory(): QuizHistoryEntry[] {
+  try {
+    const raw = localStorage.getItem(QUIZ_HISTORY_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as QuizHistoryEntry[];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function deriveThreadTitle(text: string, file?: AttachedFile | null): string {
+  const cleaned = text.replace(/\s+/g, ' ').trim();
+  if (cleaned) {
+    return cleaned.length > 42 ? `${cleaned.slice(0, 42)}…` : cleaned;
+  }
+  if (file) {
+    return file.file.name.length > 36
+      ? `${file.file.name.slice(0, 36)}…`
+      : file.file.name;
+  }
+  return 'Cuộc trò chuyện mới';
+}
+
 export default function App() {
-  const [messages, setMessages] = useState<Message[]>([
-    {
-      id: 'welcome',
-      role: 'model',
-      content: 'Chào bạn! Tôi là Trợ lý AI Học tập môn Địa Lí lớp 12 của Thầy Ksor Gé. Tôi đã được cập nhật các số liệu mới nhất sau khi sáp nhập các đơn vị hành chính có hiệu lực từ ngày 01/07/2025. Bạn có thể gửi ảnh câu hỏi, file Word hoặc PDF để thầy giải giúp nhé! Chúc bạn học tốt cùng thầy Gé!'
+  const [activeTab, setActiveTab] = useState<AppTab>('chat');
+  const [isDark, setIsDark] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem(THEME_STORAGE_KEY) === 'dark';
+    } catch {
+      return false;
     }
-  ]);
-  const [input, setInput] = useState('');
+  });
+
+  const [threads, setThreads] = useState<ChatThread[]>(loadThreads);
+  const [activeThreadId, setActiveThreadId] = useState<string>(() => {
+    try {
+      const saved = localStorage.getItem(ACTIVE_THREAD_KEY);
+      const initialThreads = loadThreads();
+      if (saved && initialThreads.some((t) => t.id === saved)) return saved;
+      return initialThreads[0].id;
+    } catch {
+      return loadThreads()[0].id;
+    }
+  });
+
+  const [quizHistory, setQuizHistory] = useState<QuizHistoryEntry[]>(loadQuizHistory);
   const [isLoading, setIsLoading] = useState(false);
-  const [selectedFile, setSelectedFile] = useState<{ file: File, preview?: string, type: 'image' | 'pdf' | 'word' } | null>(null);
-  const [isApiKeyMissing, setIsApiKeyMissing] = useState(false);
-  const [showApiKeyModal, setShowApiKeyModal] = useState(false);
-  const [tempApiKey, setTempApiKey] = useState('');
-  const fileInputRef = useRef<HTMLInputElement>(null);
-  const messagesEndRef = useRef<HTMLDivElement>(null);
+  const [pendingPrompt, setPendingPrompt] = useState<string | null>(null);
+  const [pendingLessonId, setPendingLessonId] = useState<string | null>(null);
+  const [preselectedQuizLessonId, setPreselectedQuizLessonId] = useState<string | null>(null);
+  const [geoDataset, setGeoDataset] = useState<Geo12Dataset | null>(null);
+  const [geoLoading, setGeoLoading] = useState(true);
+  const [geoError, setGeoError] = useState<string | null>(null);
+  const abortControllerRef = useRef<AbortController | null>(null);
 
   useEffect(() => {
-    const savedKey = localStorage.getItem('GEMINI_API_KEY');
-    if (savedKey) {
-      setCustomApiKey(savedKey);
-      setIsApiKeyMissing(false);
-    } else if (!process.env.GEMINI_API_KEY) {
-      setIsApiKeyMissing(true);
-    }
+    let cancelled = false;
+    setGeoLoading(true);
+    loadGeo12Data()
+      .then((data) => {
+        if (!cancelled) {
+          setGeoDataset(data);
+          setGeoError(null);
+        }
+      })
+      .catch((err) => {
+        if (!cancelled) {
+          setGeoError(err instanceof Error ? err.message : 'Không thể tải dữ liệu bài học.');
+        }
+      })
+      .finally(() => {
+        if (!cancelled) setGeoLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
-  const handleSaveApiKey = () => {
-    if (tempApiKey.trim()) {
-      localStorage.setItem('GEMINI_API_KEY', tempApiKey.trim());
-      setCustomApiKey(tempApiKey.trim());
-      setIsApiKeyMissing(false);
-      setShowApiKeyModal(false);
-      setTempApiKey('');
-    }
-  };
-
-  const scrollToBottom = () => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
-  };
+  const allLessons = React.useMemo(
+    () => (geoDataset ? getAllLessons(geoDataset) : []),
+    [geoDataset]
+  );
 
   useEffect(() => {
-    scrollToBottom();
-  }, [messages]);
-
-  const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      const fileType = file.type;
-      if (fileType.startsWith('image/')) {
-        const reader = new FileReader();
-        reader.onloadend = () => {
-          setSelectedFile({
-            file,
-            preview: reader.result as string,
-            type: 'image'
-          });
-        };
-        reader.readAsDataURL(file);
-      } else if (fileType === 'application/pdf') {
-        setSelectedFile({
-          file,
-          type: 'pdf'
-        });
-      } else if (
-        fileType === 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' || 
-        fileType === 'application/msword'
-      ) {
-        setSelectedFile({
-          file,
-          type: 'word'
-        });
-      } else {
-        alert('Chỉ hỗ trợ file ảnh, PDF hoặc Word (.docx)');
-      }
+    const root = document.documentElement;
+    if (isDark) {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
     }
-  };
-
-  const removeSelectedFile = () => {
-    setSelectedFile(null);
-    if (fileInputRef.current) {
-      fileInputRef.current.value = '';
-    }
-  };
-
-  const handleSend = async (text?: string) => {
-    const messageText = text || input;
-    if ((!messageText.trim() && !selectedFile) || isLoading) return;
-
-    if (isApiKeyMissing) {
-      setShowApiKeyModal(true);
-      return;
-    }
-
-    const userMessage: Message = {
-      id: Date.now().toString(),
-      role: 'user',
-      content: messageText,
-      image: selectedFile?.type === 'image' ? selectedFile.preview : undefined,
-      fileName: selectedFile?.type !== 'image' ? selectedFile?.file.name : undefined
-    };
-
-    setMessages(prev => [...prev, userMessage]);
-    setInput('');
-    setIsLoading(true);
-
-    const currentFile = selectedFile;
-    setSelectedFile(null);
-    if (fileInputRef.current) fileInputRef.current.value = '';
-
     try {
-      const history = messages.map(m => ({
-        role: m.role,
-        parts: [{ text: m.content }]
-      }));
-      
-      let filePart;
-      let finalMessage = messageText;
+      localStorage.setItem(THEME_STORAGE_KEY, isDark ? 'dark' : 'light');
+    } catch {
+      // ignore
+    }
+  }, [isDark]);
 
-      if (currentFile) {
-        if (currentFile.type === 'image') {
-          const base64Data = currentFile.preview!.split(',')[1];
-          filePart = {
-            mimeType: currentFile.file.type,
-            data: base64Data
+  useEffect(() => {
+    saveThreadsSafely(threads);
+  }, [threads]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(ACTIVE_THREAD_KEY, activeThreadId);
+    } catch {
+      // ignore
+    }
+  }, [activeThreadId]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(QUIZ_HISTORY_KEY, JSON.stringify(quizHistory.slice(0, 30)));
+    } catch {
+      // ignore
+    }
+  }, [quizHistory]);
+
+  const activeThread =
+    threads.find((t) => t.id === activeThreadId) || threads[0];
+  const messages = activeThread?.messages || [];
+
+  const updateThreadMessages = useCallback(
+    (threadId: string, updater: (prev: Message[]) => Message[], newTitle?: string) => {
+      setThreads((prev) =>
+        prev.map((t) => {
+          if (t.id !== threadId) return t;
+          return {
+            ...t,
+            title: newTitle ?? t.title,
+            updatedAt: Date.now(),
+            messages: updater(t.messages),
           };
-        } else if (currentFile.type === 'pdf') {
-          const reader = new FileReader();
-          const base64Data = await new Promise<string>((resolve) => {
-            reader.onloadend = () => resolve((reader.result as string).split(',')[1]);
-            reader.readAsDataURL(currentFile.file);
-          });
-          filePart = {
-            mimeType: 'application/pdf',
-            data: base64Data
-          };
-        } else if (currentFile.type === 'word') {
-          try {
-            // Extract text from Word file using mammoth
-            const arrayBuffer = await currentFile.file.arrayBuffer();
-            const result = await mammoth.extractRawText({ arrayBuffer });
-            finalMessage = `${messageText}\n\n[Nội dung từ file Word ${currentFile.file.name}]:\n${result.value}`;
-          } catch (err) {
-            console.error('Mammoth extraction error:', err);
-            finalMessage = `${messageText}\n\n[Lỗi khi đọc file Word ${currentFile.file.name}. Vui lòng thử lại hoặc chụp ảnh câu hỏi.]`;
-          }
-        }
-      }
+        })
+      );
+    },
+    []
+  );
 
-      const aiResponse = await chatWithAI(finalMessage || "Hãy giải giúp mình câu hỏi trong tài liệu này.", history, filePart);
-      
-      const modelMessage: Message = {
-        id: (Date.now() + 1).toString(),
-        role: 'model',
-        content: aiResponse || 'Xin lỗi, tôi gặp chút trục trặc. Bạn thử lại nhé!'
-      };
-
-      setMessages(prev => [...prev, modelMessage]);
-    } catch (error) {
-      console.error('Chat error:', error);
-      setMessages(prev => [...prev, {
-        id: Date.now().toString(),
-        role: 'model',
-        content: 'Xin lỗi, tôi gặp lỗi khi xử lý tài liệu này. Vui lòng thử lại với file khác hoặc chụp ảnh câu hỏi nhé!'
-      }]);
-    } finally {
+  const handleNewThread = useCallback(() => {
+    if (isLoading) {
+      abortControllerRef.current?.abort();
       setIsLoading(false);
     }
-  };
+    const fresh = createEmptyThread();
+    setThreads((prev) => [fresh, ...prev]);
+    setActiveThreadId(fresh.id);
+    setActiveTab('chat');
+  }, [isLoading]);
+
+  const handleDeleteThread = useCallback(
+    (id: string) => {
+      if (threads.length <= 1) return;
+      if (id === activeThreadId && isLoading) {
+        abortControllerRef.current?.abort();
+        setIsLoading(false);
+      }
+      setThreads((prev) => {
+        const next = prev.filter((t) => t.id !== id);
+        if (id === activeThreadId && next.length > 0) {
+          setActiveThreadId(next[0].id);
+        }
+        return next;
+      });
+    },
+    [threads.length, activeThreadId, isLoading]
+  );
+
+  const handleStop = useCallback(() => {
+    abortControllerRef.current?.abort();
+    abortControllerRef.current = null;
+    setIsLoading(false);
+  }, []);
+
+  const handleSend = useCallback(
+    async (text: string, attachedFile?: AttachedFile | null, lessonId?: string) => {
+      const trimmed = text.trim();
+      if ((!trimmed && !attachedFile) || isLoading) return;
+
+      const targetThreadId = activeThreadId;
+      const existingMessages =
+        threads.find((t) => t.id === targetThreadId)?.messages || [];
+      const isFirstMessage = existingMessages.length === 0;
+
+      const userMessage: Message = {
+        id: `u-${Date.now()}`,
+        role: 'user',
+        content: trimmed,
+        timestamp: Date.now(),
+        image: attachedFile?.type === 'image' ? attachedFile.preview : undefined,
+        fileName: attachedFile && attachedFile.type !== 'image' ? attachedFile.file.name : undefined,
+        fileType: attachedFile?.type,
+      };
+
+      const assistantPlaceholderId = `m-${Date.now() + 1}`;
+      const assistantPlaceholder: Message = {
+        id: assistantPlaceholderId,
+        role: 'model',
+        content: '',
+        timestamp: Date.now(),
+      };
+
+      const newTitle = isFirstMessage ? deriveThreadTitle(trimmed, attachedFile) : undefined;
+      updateThreadMessages(
+        targetThreadId,
+        (prev) => [...prev, userMessage, assistantPlaceholder],
+        newTitle
+      );
+
+      setIsLoading(true);
+      const controller = new AbortController();
+      abortControllerRef.current = controller;
+
+      try {
+        let finalPrompt = trimmed;
+        let filePayload: { mimeType: string; data: string; name?: string } | undefined;
+
+        if (attachedFile) {
+          if (attachedFile.type === 'image' && attachedFile.preview) {
+            const base64Data = attachedFile.preview.split(',')[1];
+            filePayload = {
+              mimeType: attachedFile.file.type || 'image/png',
+              data: base64Data,
+              name: attachedFile.file.name,
+            };
+          } else if (attachedFile.type === 'pdf') {
+            const base64Data = await new Promise<string>((resolve, reject) => {
+              const reader = new FileReader();
+              reader.onloadend = () => {
+                const res = String(reader.result || '');
+                const parts = res.split(',');
+                resolve(parts[1] || '');
+              };
+              reader.onerror = () => reject(new Error('Không thể đọc tệp PDF.'));
+              reader.readAsDataURL(attachedFile.file);
+            });
+            filePayload = {
+              mimeType: 'application/pdf',
+              data: base64Data,
+              name: attachedFile.file.name,
+            };
+          } else if (attachedFile.type === 'word') {
+            const arrayBuffer = await attachedFile.file.arrayBuffer();
+            const result = await mammoth.extractRawText({ arrayBuffer });
+            const extracted = result.value.trim();
+            if (!extracted) {
+              throw new Error('Không tìm thấy văn bản trong file Word. Bạn thử lưu sang PDF hoặc chụp ảnh câu hỏi nhé.');
+            }
+            finalPrompt = `${trimmed || 'Hãy giải chi tiết các câu hỏi trong tài liệu Word sau:'}\n\n[Nội dung từ file ${attachedFile.file.name}]:\n${extracted}`;
+          }
+        }
+
+        const apiMessages = [
+          ...existingMessages
+            .filter((m) => !m.isError && m.content.trim().length > 0)
+            .map((m) => ({
+              role: m.role,
+              text: m.content,
+            })),
+          {
+            role: 'user' as const,
+            text: finalPrompt || 'Hãy phân tích và giải chi tiết câu hỏi trong tài liệu này.',
+          },
+        ];
+
+        const finalText = await streamChat(
+          { messages: apiMessages, file: filePayload, lessonId },
+          (partialText) => {
+            updateThreadMessages(targetThreadId, (prev) =>
+              prev.map((m) =>
+                m.id === assistantPlaceholderId ? { ...m, content: partialText } : m
+              )
+            );
+          },
+          controller.signal
+        );
+
+        if (!finalText.trim()) {
+          updateThreadMessages(targetThreadId, (prev) =>
+            prev.map((m) =>
+              m.id === assistantPlaceholderId
+                ? {
+                    ...m,
+                    content: 'Chưa nhận được phản hồi phù hợp. Bạn thử đặt câu hỏi cụ thể hơn nhé.',
+                    isError: true,
+                  }
+                : m
+            )
+          );
+        }
+      } catch (err) {
+        if ((err as Error)?.name === 'AbortError') {
+          return;
+        }
+        const message =
+          err instanceof Error
+            ? err.message
+            : 'Đã xảy ra lỗi khi kết nối trợ lý AI. Vui lòng thử lại.';
+        updateThreadMessages(targetThreadId, (prev) =>
+          prev.map((m) =>
+            m.id === assistantPlaceholderId
+              ? { ...m, content: message, isError: true }
+              : m
+          )
+        );
+      } finally {
+        if (abortControllerRef.current === controller) {
+          abortControllerRef.current = null;
+        }
+        setIsLoading(false);
+      }
+    },
+    [activeThreadId, isLoading, threads, updateThreadMessages]
+  );
+
+  const handleRetryLast = useCallback(() => {
+    if (isLoading || messages.length < 2) return;
+    const lastMsg = messages[messages.length - 1];
+    const prevUser = messages[messages.length - 2];
+    if (lastMsg.role !== 'model' || prevUser.role !== 'user') return;
+
+    updateThreadMessages(activeThreadId, (prev) => prev.slice(0, -2));
+    setTimeout(() => {
+      handleSend(prevUser.content || 'Hãy giải thích lại câu hỏi trước đó.');
+    }, 0);
+  }, [activeThreadId, handleSend, isLoading, messages, updateThreadMessages]);
+
+  const handleAskAIFromOtherTab = useCallback((prompt: string, lessonId?: string) => {
+    setActiveTab('chat');
+    setPendingLessonId(lessonId || null);
+    setPendingPrompt(prompt);
+  }, []);
+
+  const handleAskAILesson = useCallback((lesson: LessonWithChapter, prompt: string) => {
+    setActiveTab('chat');
+    setPendingLessonId(lesson.id);
+    setPendingPrompt(prompt);
+  }, []);
+
+  const handleCreateQuizForLesson = useCallback((lesson: LessonWithChapter) => {
+    setPreselectedQuizLessonId(lesson.id);
+    setActiveTab('quiz');
+  }, []);
+
+  const handleConsumePendingPrompt = useCallback(() => {
+    setPendingPrompt(null);
+    setPendingLessonId(null);
+  }, []);
 
   return (
-    <div className="flex flex-col h-screen max-w-6xl mx-auto bg-slate-50 overflow-hidden font-sans antialiased">
-      {/* API Key Modal */}
-      <AnimatePresence>
-        {showApiKeyModal && (
-          <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
-            <motion.div 
-              initial={{ opacity: 0, scale: 0.9, y: 20 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.9, y: 20 }}
-              className="bg-white rounded-[2rem] shadow-2xl w-full max-w-md overflow-hidden"
-            >
-              <div className="bg-gradient-to-r from-red-600 to-primary p-6 text-white relative">
-                <button 
-                  onClick={() => setShowApiKeyModal(false)}
-                  className="absolute top-4 right-4 p-2 hover:bg-white/20 rounded-full transition-colors"
-                >
-                  <X className="w-5 h-5" />
-                </button>
-                <div className="flex items-center gap-3 mb-2">
-                  <div className="bg-white/20 p-2 rounded-lg">
-                    <Sparkles className="w-6 h-6" />
-                  </div>
-                  <h2 className="text-xl font-bold uppercase tracking-tight">Cấu hình API Key</h2>
-                </div>
-                <p className="text-white/80 text-xs">Điền mã API để bắt đầu sử dụng trợ lý học tập.</p>
-              </div>
-              
-              <div className="p-8">
-                <div className="mb-6">
-                  <label className="block text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2">Mã API của bạn</label>
-                  <input 
-                    type="password"
-                    value={tempApiKey}
-                    onChange={(e) => setTempApiKey(e.target.value)}
-                    placeholder="Nhập mã API (ví dụ: AIza...)"
-                    className="w-full bg-slate-50 border border-slate-200 rounded-2xl px-5 py-4 text-sm focus:outline-none focus:ring-4 focus:ring-primary/5 focus:border-primary transition-all"
-                  />
-                </div>
-                
-                <div className="space-y-4">
-                  <button 
-                    onClick={handleSaveApiKey}
-                    disabled={!tempApiKey.trim()}
-                    className="w-full bg-primary text-white py-4 rounded-2xl font-bold text-sm hover:bg-primary/90 transition-all shadow-lg shadow-primary/25 disabled:opacity-50 active:scale-95"
-                  >
-                    LƯU CẤU HÌNH
-                  </button>
-                  
-                  <div className="flex items-center justify-center gap-2 text-[11px] text-slate-500">
-                    <span>Chưa có mã?</span>
-                    <a 
-                      href="https://aistudio.google.com/app/api-keys" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="text-primary font-bold hover:underline flex items-center gap-1"
-                    >
-                      Lấy mã miễn phí <ExternalLink className="w-3 h-3" />
-                    </a>
-                  </div>
-                </div>
-                
-                <div className="mt-8 p-4 bg-amber-50 rounded-2xl border border-amber-100">
-                  <div className="flex gap-3">
-                    <Info className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
-                    <p className="text-[10px] text-amber-700 leading-relaxed font-medium">
-                      Mã API của bạn sẽ được lưu an toàn trong trình duyệt (localStorage) và chỉ được dùng để kết nối với Google Gemini.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
-          </div>
-        )}
-      </AnimatePresence>
+    <div className="h-screen w-full flex flex-col overflow-hidden bg-[#f4f6f9] dark:bg-[#0c1118] text-slate-900 dark:text-slate-100">
+      {/* Clean 3-Zone Top Navigation Bar */}
+      <header className="shrink-0 bg-white dark:bg-[#141a23] border-b border-slate-200/90 dark:border-slate-800 px-4 sm:px-6 h-16 flex items-center justify-between gap-4 lg:gap-8">
+        {/* Zone 1: Single-line Brand Wordmark */}
+        <button
+          type="button"
+          onClick={() => setActiveTab('chat')}
+          className="font-serif text-base sm:text-lg lg:text-xl font-bold uppercase tracking-tight text-red-700 dark:text-red-400 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+        >
+          ÔN ĐỊA LÍ 12 - THẦY KSOR GÉ
+        </button>
 
-      {/* API Key Warning */}
-      {isApiKeyMissing && (
-        <div className="bg-red-600 text-white px-6 py-3 text-xs font-bold text-center flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
-          <div className="flex items-center gap-2">
-            <Info className="w-4 h-4" />
-            <span>CHƯA CẤU HÌNH API KEY TRÊN VERCEL.</span>
-          </div>
-          <a 
-            href="https://aistudio.google.com/app/api-keys" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="bg-white text-red-600 px-3 py-1 rounded-full hover:bg-red-50 transition-colors flex items-center gap-1"
-          >
-            Lấy API Key Miễn Phí Tại Đây <ExternalLink className="w-3 h-3" />
-          </a>
-          <button 
-            onClick={() => setShowApiKeyModal(true)}
-            className="bg-red-700 text-white px-3 py-1 rounded-full hover:bg-red-800 transition-colors flex items-center gap-1"
-          >
-            Điền API Key <Sparkles className="w-3 h-3" />
-          </button>
-        </div>
-      )}
+        {/* Zone 2: 5 Clean Single-Line Navigation Links (Desktop) */}
+        <nav className="hidden lg:flex items-center gap-5 xl:gap-7 h-full">
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeTab === item.id;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setActiveTab(item.id)}
+                className={cn(
+                  'relative h-full inline-flex items-center text-[13px] lg:text-sm font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary',
+                  isActive
+                    ? 'text-slate-900 dark:text-white'
+                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
+                )}
+              >
+                {item.label}
+                {isActive && (
+                  <span className="absolute bottom-0 inset-x-0 h-0.5 bg-red-700 dark:bg-red-400" />
+                )}
+              </button>
+            );
+          })}
+        </nav>
 
-      {/* Header */}
-      <header className="bg-gradient-to-r from-slate-50 via-white to-slate-50 border-b border-slate-200 px-6 py-5 flex flex-col sm:flex-row items-center justify-between z-10 shadow-sm relative overflow-hidden gap-4">
-        <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-red-500 via-primary to-red-500 opacity-80"></div>
-        <div className="flex items-center gap-4 relative z-10">
-          <div className="bg-white p-3 rounded-2xl shadow-sm border border-slate-100">
-            <GraduationCap className="w-8 h-8 text-primary" />
-          </div>
-          <div>
-            <h1 className="font-serif text-2xl font-extrabold tracking-tight text-red-600 leading-tight uppercase drop-shadow-sm">ÔN ĐỊA LÍ 12 - THẦY KSOR GÉ</h1>
-            <div className="flex items-center gap-2 text-[11px] font-bold text-slate-500 uppercase tracking-wider">
-              <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              Trợ lý AI ôn thi tốt nghiệp THPT
-            </div>
-          </div>
-        </div>
-        
-        <div className="flex items-center gap-3 relative z-10 flex-wrap justify-center sm:justify-end">
-          <div className="hidden md:flex bg-amber-50 border border-amber-100 px-3 py-2 rounded-xl items-center gap-2">
-            <Sparkles className="w-4 h-4 text-amber-500" />
-            <span className="text-[10px] font-bold text-amber-700 uppercase tracking-tighter">Dữ liệu 01/07/2025</span>
-          </div>
-          <button 
-            onClick={() => setShowApiKeyModal(true)}
-            className="flex items-center gap-2 px-4 py-2 bg-slate-100 text-slate-700 rounded-xl text-xs font-bold border border-slate-200 hover:bg-slate-200 transition-all shadow-sm"
+        {/* Zone 3: Theme Toggle & Zalo Contact CTA */}
+        <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => setIsDark((prev) => !prev)}
+            className="p-2 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+            title={isDark ? 'Chuyển giao diện sáng' : 'Chuyển giao diện tối'}
+            aria-label={isDark ? 'Chuyển giao diện sáng' : 'Chuyển giao diện tối'}
           >
-            <Sparkles className="w-4 h-4" />
-            ĐIỀN API KEY
+            {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
           </button>
-          <div className="h-8 w-px bg-slate-200 hidden sm:block"></div>
-          <a 
-            href="https://aistudio.google.com/app/api-keys" 
-            target="_blank" 
+          <a
+            href="https://zalo.me/0383752789"
+            target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 px-4 py-2 bg-emerald-50 text-emerald-700 rounded-xl text-xs font-bold border border-emerald-100 hover:bg-emerald-100 transition-all shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-lg bg-primary text-white text-xs font-semibold hover:bg-primary-hover transition-colors whitespace-nowrap shrink-0"
           >
-            <Sparkles className="w-4 h-4" />
-            LẤY API KEY FREE
-          </a>
-          <a 
-            href="https://zalo.me/0383752789" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 px-4 py-2 bg-blue-50 text-blue-700 rounded-xl text-xs font-bold border border-blue-100 hover:bg-blue-100 transition-all shadow-sm"
-          >
-            <Phone className="w-4 h-4" />
-            ZALO THẦY GÉ
+            <Phone className="w-3.5 h-3.5" />
+            <span className="hidden sm:inline">Zalo 0383752789</span>
+            <span className="sm:hidden">Zalo</span>
           </a>
         </div>
       </header>
 
-      <div className="flex-1 flex overflow-hidden">
-        {/* Sidebar - Desktop */}
-        <aside className="hidden lg:flex w-72 flex-col bg-white border-r border-slate-200 p-6 gap-6 overflow-y-auto">
-          <div>
-            <h2 className="text-[11px] font-bold text-slate-400 uppercase tracking-[0.2em] mb-4">Chủ đề trọng tâm</h2>
-            <div className="space-y-2">
-              {TOPICS.map((topic) => (
-                <button
-                  key={topic.id}
-                  onClick={() => handleSend(`Hãy giúp mình ôn tập về ${topic.title}`)}
-                  className="w-full flex items-center gap-3 p-3 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-100 transition-all text-left group"
-                >
-                  <div className={cn("p-2.5 rounded-xl border transition-all group-hover:scale-110", topic.color)}>
-                    <topic.icon className="w-4.5 h-4.5" />
-                  </div>
-                  <span className="text-sm font-semibold text-slate-700 group-hover:text-primary">{topic.title}</span>
-                  <ChevronRight className="w-3.5 h-3.5 ml-auto text-slate-300 group-hover:text-primary group-hover:translate-x-1 transition-all" />
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div className="mt-auto space-y-4">
-            <div className="p-5 bg-gradient-to-br from-primary to-blue-700 rounded-3xl text-white shadow-lg shadow-primary/20 relative overflow-hidden group">
-              <div className="absolute -right-4 -bottom-4 opacity-10 group-hover:scale-125 transition-transform duration-500">
-                <Globe className="w-24 h-24" />
-              </div>
-              <p className="text-xs font-bold opacity-80 uppercase tracking-wider mb-2">Lời khuyên</p>
-              <p className="text-sm font-medium leading-relaxed relative z-10">"Học đúng phương pháp, ôn trúng kiến thức là chìa khóa thành công!"</p>
-              <div className="mt-4 flex items-center gap-2 text-[10px] font-bold opacity-90">
-                <div className="h-px flex-1 bg-white/30"></div>
-                <span>Thầy Ksor Gé</span>
-              </div>
-            </div>
-            
-            <div className="flex items-center gap-3 px-2">
-              <div className="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
-                <Info className="w-5 h-5" />
-              </div>
-              <div className="text-[10px] text-slate-500 leading-tight">
-                Dữ liệu sáp nhập đơn vị hành chính đã được cập nhật chính xác.
-              </div>
-            </div>
-          </div>
-        </aside>
-
-        {/* Main Chat Area */}
-        <main className="flex-1 flex flex-col relative bg-slate-50/50">
-          {/* Mobile Header Contact */}
-          <div className="md:hidden flex items-center justify-between px-4 py-2 bg-white border-b border-slate-100">
-            <div className="flex items-center gap-2 text-[10px] font-bold text-slate-500">
-              <Phone className="w-3 h-3 text-primary" />
-              Zalo: 0383752789
-            </div>
-            <div className="text-[10px] font-bold text-amber-600 bg-amber-50 px-2 py-0.5 rounded-full">
-              Data: 01/07/2025
-            </div>
-          </div>
-
-          {/* Mobile Topics Scroll */}
-          <div className="lg:hidden flex overflow-x-auto p-4 gap-3 border-b border-slate-200 bg-white no-scrollbar">
-            {TOPICS.map((topic) => (
-              <button
-                key={topic.id}
-                onClick={() => handleSend(`Hãy giúp mình ôn tập về ${topic.title}`)}
-                className={cn("flex-shrink-0 flex items-center gap-2.5 px-4 py-2 rounded-2xl text-xs font-bold border transition-all active:scale-95", topic.color)}
-              >
-                <topic.icon className="w-4 h-4" />
-                {topic.title}
-              </button>
-            ))}
-          </div>
-
-          <div className="flex-1 overflow-y-auto p-6 space-y-8 scroll-smooth">
-            <AnimatePresence initial={false}>
-              {messages.map((message) => (
-                <motion.div
-                  key={message.id}
-                  initial={{ opacity: 0, y: 20, scale: 0.95 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  className={cn(
-                    "flex w-full gap-3",
-                    message.role === 'user' ? "flex-row-reverse" : "flex-row"
-                  )}
-                >
-                  <div className={cn(
-                    "w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 shadow-sm",
-                    message.role === 'user' ? "bg-primary text-white" : "bg-white text-primary border border-slate-200"
-                  )}>
-                    {message.role === 'user' ? <Users className="w-4 h-4" /> : <GraduationCap className="w-4 h-4" />}
-                  </div>
-                  
-                  <div className={cn(
-                    "max-w-[80%] rounded-3xl p-5 shadow-sm relative",
-                    message.role === 'user' 
-                      ? "bg-primary text-white rounded-tr-none" 
-                      : "bg-white text-slate-800 rounded-tl-none border border-slate-100"
-                  )}>
-                    <div className={cn(
-                      "flex items-center gap-2 mb-2 text-[10px] font-black uppercase tracking-widest",
-                      message.role === 'user' ? "text-white/60" : "text-slate-400"
-                    )}>
-                      {message.role === 'user' ? "Học sinh" : "Thầy Ksor Gé"}
-                    </div>
-                    {message.image && (
-                      <div className="mb-3 rounded-xl overflow-hidden border border-white/20">
-                        <img src={message.image} alt="Uploaded" className="max-w-full h-auto" referrerPolicy="no-referrer" />
-                      </div>
-                    )}
-                    {message.fileName && (
-                      <div className={cn(
-                        "mb-3 flex items-center gap-3 p-3 rounded-xl border",
-                        message.role === 'user' ? "bg-white/10 border-white/20" : "bg-slate-50 border-slate-200"
-                      )}>
-                        <div className={cn(
-                          "p-2 rounded-lg",
-                          message.fileName.endsWith('.pdf') ? "bg-rose-100 text-rose-600" : "bg-blue-100 text-blue-600"
-                        )}>
-                          {message.fileName.endsWith('.pdf') ? <FileText className="w-5 h-5" /> : <LucideFile className="w-5 h-5" />}
-                        </div>
-                        <div className="flex-1 min-w-0">
-                          <p className="text-xs font-bold truncate">{message.fileName}</p>
-                          <p className="text-[10px] opacity-60 uppercase tracking-tighter">Tài liệu đính kèm</p>
-                        </div>
-                      </div>
-                    )}
-                    <div className={cn(
-                      "markdown-body",
-                      message.role === 'user' ? "text-white prose-invert" : "text-slate-700"
-                    )}>
-                      <Markdown>{message.content}</Markdown>
-                    </div>
-                  </div>
-                </motion.div>
-              ))}
-            </AnimatePresence>
-            {isLoading && (
-              <div className="flex justify-start gap-3">
-                <div className="w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center">
-                  <GraduationCap className="w-4 h-4 text-primary" />
-                </div>
-                <div className="bg-white rounded-3xl p-5 rounded-tl-none border border-slate-100 flex gap-1.5 items-center">
-                  <motion.div animate={{ scale: [1, 1.5, 1], opacity: [0.5, 1, 0.5] }} transition={{ repeat: Infinity, duration: 1 }} className="w-1.5 h-1.5 bg-primary rounded-full" />
-                  <motion.div animate={{ scale: [1, 1.5, 1], opacity: [0.5, 1, 0.5] }} transition={{ repeat: Infinity, duration: 1, delay: 0.2 }} className="w-1.5 h-1.5 bg-primary rounded-full" />
-                  <motion.div animate={{ scale: [1, 1.5, 1], opacity: [0.5, 1, 0.5] }} transition={{ repeat: Infinity, duration: 1, delay: 0.4 }} className="w-1.5 h-1.5 bg-primary rounded-full" />
-                </div>
-              </div>
-            )}
-            <div ref={messagesEndRef} />
-          </div>
-
-          {/* Input Area */}
-          <div className="p-6 bg-white border-t border-slate-200">
-            {selectedFile && (
-              <div className="mb-4 relative inline-block">
-                {selectedFile.type === 'image' ? (
-                  <img src={selectedFile.preview} alt="Preview" className="h-24 w-auto rounded-xl border-2 border-primary/20 shadow-md" referrerPolicy="no-referrer" />
-                ) : (
-                  <div className="h-24 w-48 flex flex-col items-center justify-center bg-slate-50 rounded-xl border-2 border-primary/20 shadow-md p-4 text-center">
-                    <div className={cn(
-                      "p-2 rounded-lg mb-2",
-                      selectedFile.type === 'pdf' ? "bg-rose-100 text-rose-600" : "bg-blue-100 text-blue-600"
-                    )}>
-                      {selectedFile.type === 'pdf' ? <FileText className="w-6 h-6" /> : <LucideFile className="w-6 h-6" />}
-                    </div>
-                    <p className="text-[10px] font-bold text-slate-600 truncate w-full px-2">{selectedFile.file.name}</p>
-                  </div>
-                )}
-                <button 
-                  onClick={removeSelectedFile}
-                  className="absolute -top-2 -right-2 bg-rose-500 text-white p-1 rounded-full shadow-lg hover:bg-rose-600 transition-colors"
-                >
-                  <X className="w-3 h-3" />
-                </button>
-              </div>
-            )}
-            <form 
-              onSubmit={(e) => { e.preventDefault(); handleSend(); }}
-              className="flex items-center gap-3 bg-slate-50 p-2 rounded-[2rem] border border-slate-200 focus-within:border-primary focus-within:ring-4 focus-within:ring-primary/5 transition-all shadow-inner"
+      {/* Mobile & Tablet Compact Navigation Strip */}
+      <nav className="lg:hidden shrink-0 bg-white dark:bg-[#141a23] border-b border-slate-200/90 dark:border-slate-800 px-3 flex items-center gap-1 overflow-x-auto thin-scrollbar">
+        {NAV_ITEMS.map((item) => {
+          const isActive = activeTab === item.id;
+          return (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => setActiveTab(item.id)}
+              className={cn(
+                'relative py-2.5 px-3 text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer',
+                isActive
+                  ? 'text-slate-900 dark:text-white'
+                  : 'text-slate-500 dark:text-slate-400'
+              )}
             >
-              <div className="flex items-center gap-1 pl-2">
-                <button
-                  type="button"
-                  onClick={() => fileInputRef.current?.click()}
-                  className="p-2 text-slate-400 hover:text-primary hover:bg-primary/5 rounded-full transition-all"
-                  title="Thêm ảnh, PDF hoặc Word"
-                >
-                  <ImageIcon className="w-5 h-5" />
-                </button>
-                <input
-                  type="file"
-                  ref={fileInputRef}
-                  onChange={handleFileChange}
-                  accept="image/*,application/pdf,.doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-                  className="hidden"
-                />
-              </div>
-              <input
-                type="text"
-                value={input}
-                onChange={(e) => setInput(e.target.value)}
-                placeholder="Hỏi thầy hoặc gửi ảnh, PDF, Word để giải..."
-                className="flex-1 bg-transparent py-3 text-sm font-medium focus:outline-none text-slate-700 placeholder:text-slate-400"
-              />
-              <button
-                type="submit"
-                disabled={(!input.trim() && !selectedFile) || isLoading}
-                className="bg-primary text-white p-3.5 rounded-full hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed transition-all shadow-lg shadow-primary/25 active:scale-95"
-              >
-                {isLoading ? <Loader2 className="w-5 h-5 animate-spin" /> : <Send className="w-5 h-5" />}
-              </button>
-            </form>
-            <div className="flex items-center justify-between mt-4 px-2">
-              <div className="flex items-center gap-4">
-                <button 
-                  onClick={() => handleSend("Cách xem Atlat trang 9?")}
-                  className="text-[10px] font-bold text-slate-400 hover:text-primary transition-colors flex items-center gap-1"
-                >
-                  <ExternalLink className="w-2.5 h-2.5" />
-                  Gợi ý: Atlat trang 9
-                </button>
-                <button 
-                  onClick={() => handleSend("Số liệu sáp nhập huyện xã mới nhất?")}
-                  className="text-[10px] font-bold text-slate-400 hover:text-primary transition-colors flex items-center gap-1"
-                >
-                  <ExternalLink className="w-2.5 h-2.5" />
-                  Gợi ý: Sáp nhập 2025
-                </button>
-              </div>
-              <p className="text-[10px] font-bold text-slate-300 uppercase tracking-widest">
-                By Thầy Ksor Gé
-              </p>
-            </div>
-          </div>
-        </main>
-      </div>
+              {item.label}
+              {isActive && (
+                <span className="absolute bottom-0 inset-x-2 h-0.5 bg-red-700 dark:bg-red-400" />
+              )}
+            </button>
+          );
+        })}
+      </nav>
+
+      {/* Active Workspace */}
+      <main className="flex-1 flex flex-col min-h-0 overflow-hidden">
+        {activeTab === 'chat' && (
+          <ChatView
+            threads={threads}
+            activeThreadId={activeThread.id}
+            messages={messages}
+            isLoading={isLoading}
+            onSelectThread={setActiveThreadId}
+            onNewThread={handleNewThread}
+            onDeleteThread={handleDeleteThread}
+            onSend={handleSend}
+            onStop={handleStop}
+            onRetryLast={handleRetryLast}
+            pendingPrompt={pendingPrompt}
+            pendingLessonId={pendingLessonId}
+            onConsumePendingPrompt={handleConsumePendingPrompt}
+          />
+        )}
+
+        {activeTab === 'lessons' && (
+          <LessonsView
+            dataset={geoDataset}
+            isLoading={geoLoading}
+            loadError={geoError}
+            isDark={isDark}
+            onAskAILesson={handleAskAILesson}
+            onCreateQuizForLesson={handleCreateQuizForLesson}
+          />
+        )}
+
+        {activeTab === 'provinces' && (
+          <ProvincesView dataset={geoDataset} onAskAI={handleAskAIFromOtherTab} />
+        )}
+
+        {activeTab === 'skills' && (
+          <SkillsLabView onAskAI={handleAskAIFromOtherTab} isDark={isDark} />
+        )}
+
+        {activeTab === 'quiz' && (
+          <QuizView
+            lessons={allLessons}
+            preselectedLessonId={preselectedQuizLessonId}
+            onClearPreselectedLesson={() => setPreselectedQuizLessonId(null)}
+            history={quizHistory}
+            onSaveHistory={(entry) =>
+              setQuizHistory((prev) => [entry, ...prev].slice(0, 30))
+            }
+            onClearHistory={() => setQuizHistory([])}
+            onAskAI={handleAskAIFromOtherTab}
+          />
+        )}
+      </main>
     </div>
   );
 }

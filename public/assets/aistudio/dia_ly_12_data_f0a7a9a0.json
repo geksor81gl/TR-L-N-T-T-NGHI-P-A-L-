@@ -1,0 +1,3079 @@
+{
+  "metadata": {
+    "title": "Kiến thức cơ bản Địa lý 12 (Cập nhật mới)",
+    "sourceFile": "KIEN THUC CO BAN 12 (MOI) 2.docx",
+    "grade": 12,
+    "subject": "Địa lý",
+    "curriculum": "Ôn tốt nghiệp THPT",
+    "updatedFor": "Sắp xếp 34 đơn vị hành chính cấp tỉnh và 6 vùng kinh tế - xã hội (2025), Nghị quyết 111/2025/UBTVQH15 (từ 01/01/2026)",
+    "totalChapters": 4,
+    "totalLessons": 25,
+    "encoding": "UTF-8",
+    "notesForApp": "Dữ liệu giữ nguyên nội dung gốc từ tài liệu giáo viên. Một số lỗi đánh máy/đảo số liệu trong bản gốc được ghi nhận tại mảng dataQualityNotes để giáo viên rà soát trước khi tạo đề thi chính thức."
+  },
+  "referenceData": {
+    "administrativeUnits34": {
+      "title": "Bản đồ 34 đơn vị hành chính cấp tỉnh Việt Nam",
+      "source": "Bộ Nông nghiệp và Môi trường - Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (thành lập tháng 5/2025), tỷ lệ 1:3.200.000",
+      "units": [
+        {
+          "stt": 1,
+          "name": "Tuyên Quang",
+          "mergerPlan": "Hà Giang - Tuyên Quang",
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 2,
+          "name": "Cao Bằng",
+          "mergerPlan": null,
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 3,
+          "name": "Lai Châu",
+          "mergerPlan": null,
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 4,
+          "name": "Lào Cai",
+          "mergerPlan": "Lào Cai - Yên Bái",
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 5,
+          "name": "Thái Nguyên",
+          "mergerPlan": "Bắc Kạn - Thái Nguyên",
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 6,
+          "name": "Điện Biên",
+          "mergerPlan": null,
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 7,
+          "name": "Lạng Sơn",
+          "mergerPlan": null,
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 8,
+          "name": "Sơn La",
+          "mergerPlan": null,
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 9,
+          "name": "Phú Thọ",
+          "mergerPlan": "Phú Thọ - Vĩnh Phúc - Hòa Bình",
+          "regionId": "tdmnpb",
+          "isCoastal": false
+        },
+        {
+          "stt": 10,
+          "name": "Bắc Ninh",
+          "mergerPlan": "Bắc Giang - Bắc Ninh",
+          "regionId": "dbsh",
+          "isCoastal": false
+        },
+        {
+          "stt": 11,
+          "name": "Quảng Ninh",
+          "mergerPlan": null,
+          "regionId": "dbsh",
+          "isCoastal": true
+        },
+        {
+          "stt": 12,
+          "name": "TP. Hà Nội",
+          "mergerPlan": null,
+          "regionId": "dbsh",
+          "isCoastal": false
+        },
+        {
+          "stt": 13,
+          "name": "TP. Hải Phòng",
+          "mergerPlan": "TP. Hải Phòng - Hải Dương",
+          "regionId": "dbsh",
+          "isCoastal": true
+        },
+        {
+          "stt": 14,
+          "name": "Hưng Yên",
+          "mergerPlan": "Hưng Yên - Thái Bình",
+          "regionId": "dbsh",
+          "isCoastal": true
+        },
+        {
+          "stt": 15,
+          "name": "Ninh Bình",
+          "mergerPlan": "Hà Nam - Nam Định - Ninh Bình",
+          "regionId": "dbsh",
+          "isCoastal": true
+        },
+        {
+          "stt": 16,
+          "name": "Thanh Hóa",
+          "mergerPlan": null,
+          "regionId": "btb",
+          "isCoastal": true
+        },
+        {
+          "stt": 17,
+          "name": "Nghệ An",
+          "mergerPlan": null,
+          "regionId": "btb",
+          "isCoastal": true
+        },
+        {
+          "stt": 18,
+          "name": "Hà Tĩnh",
+          "mergerPlan": null,
+          "regionId": "btb",
+          "isCoastal": true
+        },
+        {
+          "stt": 19,
+          "name": "Quảng Trị",
+          "mergerPlan": "Quảng Bình - Quảng Trị",
+          "regionId": "btb",
+          "isCoastal": true
+        },
+        {
+          "stt": 20,
+          "name": "TP. Huế",
+          "mergerPlan": null,
+          "regionId": "btb",
+          "isCoastal": true
+        },
+        {
+          "stt": 21,
+          "name": "TP. Đà Nẵng",
+          "mergerPlan": "TP. Đà Nẵng - Quảng Nam",
+          "regionId": "ntb",
+          "isCoastal": true
+        },
+        {
+          "stt": 22,
+          "name": "Quảng Ngãi",
+          "mergerPlan": "Kon Tum - Quảng Ngãi",
+          "regionId": "ntb",
+          "isCoastal": true
+        },
+        {
+          "stt": 23,
+          "name": "Gia Lai",
+          "mergerPlan": "Gia Lai - Bình Định",
+          "regionId": "ntb",
+          "isCoastal": true
+        },
+        {
+          "stt": 24,
+          "name": "Đắk Lắk",
+          "mergerPlan": "Đắk Lắk - Phú Yên",
+          "regionId": "ntb",
+          "isCoastal": true
+        },
+        {
+          "stt": 25,
+          "name": "Khánh Hòa",
+          "mergerPlan": "Khánh Hòa - Ninh Thuận",
+          "regionId": "ntb",
+          "isCoastal": true
+        },
+        {
+          "stt": 26,
+          "name": "Lâm Đồng",
+          "mergerPlan": "Đắk Nông - Lâm Đồng - Bình Thuận",
+          "regionId": "ntb",
+          "isCoastal": true
+        },
+        {
+          "stt": 27,
+          "name": "Đồng Nai",
+          "mergerPlan": "Bình Phước - Đồng Nai",
+          "regionId": "dnb",
+          "isCoastal": false
+        },
+        {
+          "stt": 28,
+          "name": "Tây Ninh",
+          "mergerPlan": "Tây Ninh - Long An",
+          "regionId": "dnb",
+          "isCoastal": false
+        },
+        {
+          "stt": 29,
+          "name": "TP. Hồ Chí Minh",
+          "mergerPlan": "TP. Hồ Chí Minh - Bình Dương - Bà Rịa-Vũng Tàu",
+          "regionId": "dnb",
+          "isCoastal": true
+        },
+        {
+          "stt": 30,
+          "name": "Đồng Tháp",
+          "mergerPlan": "Đồng Tháp - Tiền Giang",
+          "regionId": "dbscl",
+          "isCoastal": true
+        },
+        {
+          "stt": 31,
+          "name": "An Giang",
+          "mergerPlan": "Kiên Giang - An Giang",
+          "regionId": "dbscl",
+          "isCoastal": true
+        },
+        {
+          "stt": 32,
+          "name": "Vĩnh Long",
+          "mergerPlan": "Vĩnh Long - Trà Vinh - Bến Tre",
+          "regionId": "dbscl",
+          "isCoastal": true
+        },
+        {
+          "stt": 33,
+          "name": "TP. Cần Thơ",
+          "mergerPlan": "TP. Cần Thơ - Hậu Giang - Sóc Trăng",
+          "regionId": "dbscl",
+          "isCoastal": true
+        },
+        {
+          "stt": 34,
+          "name": "Cà Mau",
+          "mergerPlan": "Bạc Liêu - Cà Mau",
+          "regionId": "dbscl",
+          "isCoastal": true
+        }
+      ]
+    },
+    "coastalProvinces21": {
+      "note": "Đối chiếu từ Bản đồ 34 đơn vị hành chính cấp tỉnh (câu hỏi gợi ý cuối Bài 1 trong tài liệu gốc để trống đáp án).",
+      "list": [
+        "Quảng Ninh",
+        "TP. Hải Phòng",
+        "Hưng Yên",
+        "Ninh Bình",
+        "Thanh Hóa",
+        "Nghệ An",
+        "Hà Tĩnh",
+        "Quảng Trị",
+        "TP. Huế",
+        "TP. Đà Nẵng",
+        "Quảng Ngãi",
+        "Gia Lai",
+        "Đắk Lắk",
+        "Khánh Hòa",
+        "Lâm Đồng",
+        "TP. Hồ Chí Minh",
+        "Đồng Tháp",
+        "Vĩnh Long",
+        "TP. Cần Thơ",
+        "Cà Mau",
+        "An Giang"
+      ]
+    },
+    "economicRegions6": {
+      "title": "Các vùng kinh tế - xã hội của Việt Nam",
+      "legalBasis": "Theo tinh thần Nghị quyết số 60-NQ/TW ngày 12/4/2025 của Ban Chấp hành Trung ương",
+      "regions": [
+        {
+          "id": "tdmnpb",
+          "name": "Vùng Trung du và miền núi phía Bắc",
+          "provinceCount": 9,
+          "provinces": [
+            "Lai Châu",
+            "Điện Biên",
+            "Sơn La",
+            "Lào Cai",
+            "Tuyên Quang",
+            "Cao Bằng",
+            "Thái Nguyên",
+            "Lạng Sơn",
+            "Phú Thọ"
+          ]
+        },
+        {
+          "id": "dbsh",
+          "name": "Vùng Đồng bằng sông Hồng",
+          "provinceCount": 6,
+          "provinces": [
+            "TP. Hà Nội",
+            "Bắc Ninh",
+            "Quảng Ninh",
+            "TP. Hải Phòng",
+            "Hưng Yên",
+            "Ninh Bình"
+          ]
+        },
+        {
+          "id": "btb",
+          "name": "Vùng Bắc Trung Bộ",
+          "provinceCount": 5,
+          "provinces": [
+            "Thanh Hóa",
+            "Nghệ An",
+            "Hà Tĩnh",
+            "Quảng Trị",
+            "TP. Huế"
+          ]
+        },
+        {
+          "id": "ntb",
+          "name": "Vùng Nam Trung Bộ (Duyên hải Nam Trung Bộ và Tây Nguyên)",
+          "provinceCount": 6,
+          "provinces": [
+            "TP. Đà Nẵng",
+            "Quảng Ngãi",
+            "Gia Lai",
+            "Đắk Lắk",
+            "Khánh Hòa",
+            "Lâm Đồng"
+          ]
+        },
+        {
+          "id": "dnb",
+          "name": "Vùng Đông Nam Bộ",
+          "provinceCount": 3,
+          "provinces": [
+            "Tây Ninh",
+            "Đồng Nai",
+            "TP. Hồ Chí Minh"
+          ]
+        },
+        {
+          "id": "dbscl",
+          "name": "Vùng Đồng bằng sông Cửu Long",
+          "provinceCount": 5,
+          "provinces": [
+            "Đồng Tháp",
+            "An Giang",
+            "Vĩnh Long",
+            "TP. Cần Thơ",
+            "Cà Mau"
+          ]
+        }
+      ]
+    }
+  },
+  "dataQualityNotes": [
+    {
+      "lessonId": "bai-1",
+      "location": "II.1. Vùng đất",
+      "issue": "Ghi lặp tên 'đặc khu Hoàng Sa (tỉnh Khánh Hòa)'. Theo phân bố thực tế (và đối chiếu Bài 3, Bài 28), đây là 'đặc khu Trường Sa (tỉnh Khánh Hòa)'."
+    },
+    {
+      "lessonId": "bai-3",
+      "location": "II.a. Vùng biển và thềm lục địa",
+      "issue": "Ghi 'thềm lục địa miền Nam Bộ bị thu hẹp, tiếp giáp vùng biển sâu'. Về mặt tự nhiên, thềm lục địa bị thu hẹp là miền Trung (Nam Trung Bộ)."
+    },
+    {
+      "lessonId": "bai-7",
+      "location": "I.2.a. Cơ cấu dân số theo tuổi và giới tính",
+      "issue": "Hai chỉ số bị ghi đảo nhau: tài liệu gốc ghi 'Tỉ số giới tính khá cân bằng với 111,4 nam/100 nữ (2024)' và 'Tỉ số giới tính khi sinh lại chênh lệch lớn, 99,6 bé trai/100 bé gái (2024)'. Thực tế 99,6 nam/100 nữ là tỉ số giới tính dân số và 111,4 bé trai/100 bé gái là tỉ số giới tính khi sinh."
+    },
+    {
+      "lessonId": "bai-13",
+      "location": "I.2.a. Trồng rừng, khoanh nuôi và bảo vệ rừng",
+      "issue": "Ghi 'Việt Nam có khoảng 4,7 triệu ha rừng (năm 2024)'. Đối chiếu bảng ở Bài 28, tổng diện tích rừng cả nước năm 2024 là 14.874,3 nghìn ha (~14,9 triệu ha); 4,7 triệu ha là diện tích rừng trồng."
+    },
+    {
+      "lessonId": "bai-17",
+      "location": "I.1. Công nghiệp khai thác than",
+      "issue": "Ghi 'Có trữ lượng than lớn 45,3 triệu tấn (2024)' — con số 45,3 triệu tấn phù hợp với sản lượng khai thác năm hơn là tổng trữ lượng."
+    },
+    {
+      "lessonId": "bai-34",
+      "location": "II.1.b. Khai thác và nuôi trồng thủy sản (và bảng giai đoạn 2010–2024)",
+      "issue": "Ghi 'Diện tích nuôi trồng thủy sản 4025,8 nghìn tấn (2024)' — đơn vị nghìn tấn là sản lượng. Trong bảng sản lượng thủy sản ĐBSCL, năm 2022 tổng ghi 5316,4 (cộng 3681,9 + 1416,5 = 5098,4) và năm 2024 tổng ghi 5528,2 (cộng 4025,8 + 1503,4 = 5529,2)."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chuong-1",
+      "number": 1,
+      "title": "Chương 1 - Địa lý tự nhiên",
+      "lessons": [
+        {
+          "id": "bai-1",
+          "lessonNumber": 1,
+          "title": "Bài 1. Vị trí địa lí và phạm vi lãnh thổ",
+          "isOptional": false,
+          "keywords": [
+            "vị trí địa lí",
+            "phạm vi lãnh thổ",
+            "điểm cực",
+            "múi giờ số 7",
+            "Biển Đông",
+            "vùng đất",
+            "vùng biển",
+            "vùng trời",
+            "đặc khu",
+            "21 tỉnh giáp biển"
+          ],
+          "sections": [
+            {
+              "heading": "I. Vị trí địa lí",
+              "items": [
+                "Việt Nam nằm gần trung tâm khu vực Đông Nam Á, phía bắc tiếp giáp Trung Quốc, phía tây tiếp giáp Lào và Cam-pu-chia.",
+                "Nằm trong vùng nội chí tuyến bán cầu Bắc.",
+                "Trên đất liền:",
+                "Nước ta nằm trong múi giờ số 7.",
+                "Trên biển, lãnh thổ kéo dài tới khoảng 6°50'B và từ 101°Đ đến 117°20'Đ tại Biển Đông.",
+                "Nằm liền kề của các vành đai sinh khoáng lớn trên Trái Đất; giữa các luồng di lưu của nhiều loài sinh vật; nằm ở vị trí trung chuyển của các tuyến đường biển, đường hàng không quốc tế và trong khu vực phát triển kinh tế năng động của thế giới."
+              ],
+              "subItems": [
+                {
+                  "label": "Tọa độ 4 điểm cực trên đất liền",
+                  "points": [
+                    "Điểm cực Bắc: 23°23'B - xã Lũng Cú, tỉnh Tuyên Quang",
+                    "Điểm cực Nam: 8°34'B - xã Đất Mũi, tỉnh Cà Mau",
+                    "Điểm cực Tây: 102°09'Đ - xã Sín Thầu, tỉnh Điện Biên",
+                    "Điểm cực Đông: 109°28'Đ - xã Đại Lãnh, tỉnh Khánh Hòa"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Phạm vi lãnh thổ",
+              "summary": "Lãnh thổ nước ta là một khối thống nhất và toàn vẹn bao gồm: vùng đất, vùng biển và vùng trời.",
+              "subSections": [
+                {
+                  "heading": "1. Vùng đất",
+                  "items": [
+                    "Diện tích các đơn vị hành chính là hơn 331 nghìn km².",
+                    "Trên đất liền, đường bờ biển nước ta dài 3.260 km từ Quảng Ninh đến An Giang.",
+                    "Nước ta có hàng nghìn đảo và quần đảo, trong đó có 13 đặc khu, 2 đặc khu lớn nhất là Hoàng Sa (TP Đà Nẵng) và đặc khu Hoàng Sa (tỉnh Khánh Hòa) [lưu ý bản gốc ghi lặp tên Hoàng Sa, thực tế là Trường Sa - tỉnh Khánh Hòa]."
+                  ]
+                },
+                {
+                  "heading": "2. Vùng biển",
+                  "items": [
+                    "Thuộc Biển Đông, có diện tích khoảng 1 triệu km².",
+                    "Bao gồm: nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế, thềm lục địa thuộc chủ quyền, quyền chủ quyền và quyền tài phán quốc gia của Việt Nam, được xác định theo pháp luật VN, điều ước quốc tế về biên giới lãnh thổ mà nước Cộng hòa xã hội chủ nghĩa VN là thành viên và phù hợp với Công ước của Liên hợp quốc về Luật Biển năm 1982."
+                  ]
+                },
+                {
+                  "heading": "3. Vùng trời",
+                  "items": [
+                    "Là khoảng không gian bao trùm lên trên lãnh thổ nước ta.",
+                    "Biên giới quốc gia trên không là mặt thẳng đứng từ biên giới quốc gia trên đất liền và biên giới quốc gia trên biển lên vùng trời."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Ảnh hưởng của vị trí địa lí, phạm vi lãnh thổ đến tự nhiên, kinh tế - xã hội và an ninh quốc phòng",
+              "subSections": [
+                {
+                  "heading": "1. Đối với tự nhiên",
+                  "items": [
+                    "Nằm trong vùng nội chí tuyến bán cầu Bắc, trong khu vực hoạt động của Tín phong và gió mùa châu Á => thiên nhiên mang tính chất nhiệt đới ẩm gió mùa.",
+                    "Tác động của các khối khí di chuyển qua biển, kết hợp với vai trò là nguồn dự trữ nhiệt và ẩm dồi dào của Biển Đông => thiên nhiên nước ta chịu ảnh hưởng sâu sắc của biển.",
+                    "Nằm trên đường di lưu của nhiều loài động, thực vật, góp phần tạo nên sự đa dạng của tài nguyên sinh vật. Nằm ở nơi giao thoa của 2 vành đai sinh khoáng lớn Thái Bình Dương và Địa Trung Hải => tài nguyên khoáng sản đa dạng và phong phú.",
+                    "Vị trí địa lí và đặc điểm lãnh thổ tạo nên sự phân hóa đa dạng của tự nhiên theo chiều Bắc – Nam, Đông – Tây => hình thành các miền địa lí tự nhiên khác nhau.",
+                    "Nằm trong khu vực chịu tác động của nhiều thiên tai như bão, lũ lụt, hạn hán, xâm nhập mặn,…"
+                  ]
+                },
+                {
+                  "heading": "2. Đối với kinh tế - xã hội và an ninh quốc phòng",
+                  "items": [
+                    "Nằm ở vị trí cầu nối giữa Đông Nam Á lục địa và Đông Nam Á hải đảo nên có nhiều điều kiện thuận lợi tăng cường hợp tác với các quốc gia trong khu vực.",
+                    "Nằm trên các trục giao thông quan trọng, các tuyến hàng hải, hàng không quốc tế cùng với các tuyến đường bộ, đường sắt xuyên Á, hành lang kinh tế Đông – Tây,… => kết nối nước ta với các quốc gia trong khu vực và trên thế giới, tạo điều kiện thuận lợi cho giao thương, thực hiện chính sách mở cửa, hội nhập và thu hút đầu tư nước ngoài.",
+                    "Vị trí liền kề cùng nhiều nét tương đồng về lịch sử, văn hóa – xã hội và mối giao lưu lâu đời đã tạo điều kiện cho nước ta duy trì và phát triển các mối quan hệ hòa bình, hợp tác hữu nghị với các nước trong khu vực.",
+                    "Có vị trí quan trọng trong khu vực Đông Nam Á nói riêng và khu vực châu Á – Thái Bình Dương nói chung – là khu vực có nền kinh tế phát triển năng động và nhạy cảm với những biến động chính trị thế giới. Vì vậy, sự nghiệp bảo vệ chủ quyền và toàn vẹn lãnh thổ đất nước phải luôn được đề cao."
+                  ]
+                }
+              ]
+            }
+          ],
+          "practicePrompts": [
+            {
+              "question": "Kể tên 21 tỉnh, Thành phố giáp biển của nước ta (đối chiếu theo Bản đồ 34 đơn vị hành chính cấp tỉnh):",
+              "suggestedAnswerFromMap": [
+                "Quảng Ninh",
+                "TP. Hải Phòng",
+                "Hưng Yên",
+                "Ninh Bình",
+                "Thanh Hóa",
+                "Nghệ An",
+                "Hà Tĩnh",
+                "Quảng Trị",
+                "TP. Huế",
+                "TP. Đà Nẵng",
+                "Quảng Ngãi",
+                "Gia Lai",
+                "Đắk Lắk",
+                "Khánh Hòa",
+                "Lâm Đồng",
+                "TP. Hồ Chí Minh",
+                "Đồng Tháp",
+                "Vĩnh Long",
+                "TP. Cần Thơ",
+                "Cà Mau",
+                "An Giang"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-2",
+          "lessonNumber": 2,
+          "title": "Bài 2. Thiên nhiên nhiệt đới ẩm gió mùa",
+          "isOptional": false,
+          "keywords": [
+            "nhiệt đới ẩm gió mùa",
+            "gió mùa đông",
+            "gió mùa hạ",
+            "hiệu ứng phơn",
+            "địa hình các-xtơ",
+            "đất feralit",
+            "sông ngòi",
+            "dải hội tụ nhiệt đới"
+          ],
+          "sections": [
+            {
+              "heading": "I. Thiên nhiên nhiệt đới ẩm gió mùa",
+              "subSections": [
+                {
+                  "heading": "1. Khí hậu nhiệt đới ẩm gió mùa",
+                  "subSections": [
+                    {
+                      "heading": "a. Tính chất nhiệt đới",
+                      "items": [
+                        "Nước ta nằm trong vùng nội chí tuyến bán cầu Bắc, có góc nhập xạ lớn và trong năm 2 lần Mặt Trời lên thiên đỉnh.",
+                        "Nền nhiệt cao, nhiệt độ trung bình năm trên 20°C (trừ những vùng núi cao), miền Nam thường có nhiệt độ trung bình năm cao hơn miền Bắc.",
+                        "Hằng năm, nước ta nhận được lượng bức xạ mặt trời lớn, tổng số giờ nắng dao động tùy nơi, trung bình từ 1.400 – 3.000 giờ/năm."
+                      ]
+                    },
+                    {
+                      "heading": "b. Tính chất ẩm",
+                      "items": [
+                        "Độ ẩm không khí cao, thường trên 80%.",
+                        "Lượng mưa trung bình khoảng 1.500 – 2.000 mm/năm có sự phân hóa; nơi mưa nhiều 3.500 – 4.000 mm/năm; nơi mưa ít dưới 1.000 mm/năm.",
+                        "Do ảnh hưởng của các khối khí di chuyển qua biển kết hợp yếu tố địa hình."
+                      ]
+                    },
+                    {
+                      "heading": "c. Tính chất gió mùa",
+                      "summary": "Nước ta nằm trong khu vực hoạt động của Tín phong bán cầu Bắc, chịu ảnh hưởng của các khối khí hoạt động theo mùa, nên hình thành 2 mùa gió chính là gió mùa đông và gió mùa hạ.",
+                      "subItems": [
+                        {
+                          "label": "Gió mùa đông",
+                          "points": [
+                            "Từ T11 – T4 năm sau, các khối khí lạnh từ áp cao Xi-bia tràn xuống theo hướng đông bắc, đem lại mùa đông lạnh cho miền Bắc: nửa đầu mùa đông lạnh khô, nửa sau mùa đông lạnh ẩm có mưa phùn.",
+                            "Càng di chuyển xuống phía nam càng biến tính, ít lạnh hơn, gần như bị chặn lại ở dãy Bạch Mã. Do đó, ở miền Nam, Tín phong thổi theo hướng đông bắc chiếm ưu thế, đây là nguyên nhân chính làm cho cao nguyên Trung Bộ và Nam Bộ có mùa khô kéo dài."
+                          ]
+                        },
+                        {
+                          "label": "Gió mùa hạ (từ T5 – T10, có 2 luồng gió hướng tây nam)",
+                          "points": [
+                            "Nửa đầu mùa hạ: khối khí nhiệt đới ẩm Bắc Ấn Độ Dương, đem mưa lớn cho Nam Bộ và cao nguyên Nam Trung Bộ; khi vượt dãy Trường Sơn và các dãy núi biên giới Việt – Lào, khối khí này tạo hiệu ứng phơn, gây thời tiết khô nóng cho đồng bằng ven biển miền Trung và một phần khu vực Tây Bắc.",
+                            "Giữa và cuối mùa hạ: các khối không khí từ áp cao cận chí tuyến bán cầu Nam hoạt động mạnh, khi vượt qua vùng biển xích đạo trở nên nóng ẩm, gây mưa lớn và kéo dài cho Nam Bộ, cao nguyên Nam Trung Bộ. Thời gian này còn có sự hình thành và hoạt động của dải hội tụ nhiệt đới, gây ra các cơn bão và áp thấp nhiệt đới, đem lại lượng mưa lớn cho nhiều nơi trên cả nước. Ở đồng bằng sông Hồng, do sự hình thành của áp thấp Bắc Bộ nên gió thổi có hướng đông nam."
+                          ]
+                        },
+                        {
+                          "label": "Sự phân chia mùa khí hậu theo khu vực",
+                          "points": [
+                            "Miền Bắc: có mùa đông lạnh, ít mưa và mùa hạ nóng ẩm, mưa nhiều.",
+                            "Miền Nam: có mùa khô và mùa mưa rõ rệt.",
+                            "Giữa cao nguyên Trung Bộ và đồng bằng ven biển Trung Bộ có sự đối lập về mùa mưa và mùa khô."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "2. Các thành phần tự nhiên khác",
+                  "subSections": [
+                    {
+                      "heading": "a. Địa hình",
+                      "items": [
+                        "Phong hóa: khu vực đồi núi có quá trình phong hóa diễn ra mạnh mẽ, bề mặt địa hình bị cắt xẻ, nhất là trên các sườn dốc không còn lớp phủ thực vật. Vùng núi đá vôi có dạng địa hình các-xtơ như hang động, thung khô,...; các vùng đá macma, biến chất, quá trình phong hóa diễn ra yếu và chậm hơn.",
+                        "Xâm thực và bồi tụ: khu vực đồi núi, quá trình xâm thực diễn ra mạnh, đất bị xói mòn, rửa trôi, nhiều nơi trơ sỏi đá. Một số nơi xảy ra hiện tượng thiên nhiên bất thường như đất trượt, đá lở; khi gặp mưa lớn thường xảy ra lũ bùn, lũ quét. Khu vực đồng bằng, quá trình bồi tụ diễn ra nhanh ở vùng trũng thấp và hạ lưu sông."
+                      ]
+                    },
+                    {
+                      "heading": "b. Đất",
+                      "items": [
+                        "Môi trường nhiệt ẩm cao, quá trình phong hóa đá mẹ diễn ra mạnh, tốc độ phân giải chất hữu cơ nhanh, tạo nên lớp đất dày.",
+                        "Mưa nhiều tập trung theo mùa làm rửa trôi các chất bazo dễ tan, tích tụ oxit sắt và oxit nhôm làm đất chua, tạo ra màu đỏ vàng đặc trưng của đất.",
+                        "Quá trình feralit diễn ra mạnh ở vùng đồi núi thấp trên các loại đá mẹ khác nhau, đất feralit là loại đất chủ yếu ở vùng đồi núi nước ta."
+                      ]
+                    },
+                    {
+                      "heading": "c. Sông ngòi",
+                      "items": [
+                        "Mưa lớn kết hợp địa hình bị cắt xẻ nên có mạng lưới sông ngòi dày đặc, có 2.360 con sông có chiều dài từ 10 km trở lên. Sông ngòi có lượng nước lớn, tổng lượng nước trên 830 tỉ m³/năm; khả năng xâm thực mạnh, mang theo lượng phù sa lớn.",
+                        "Chế độ dòng chảy theo 2 mùa rõ rệt: mùa lũ tương ứng với mùa mưa, mùa cạn tương ứng mùa khô. Mùa lũ trung bình từ 4 - 5 tháng, lượng nước chiếm khoảng 70 - 80% lượng nước cả năm. Mùa cạn kéo dài hơn, từ 7 - 8 tháng, chỉ chiếm 20 – 30% lượng nước cả năm."
+                      ]
+                    },
+                    {
+                      "heading": "d. Sinh vật",
+                      "items": [
+                        "Tiêu biểu cho vùng nhiệt đới ẩm gió mùa với phần lớn loài động và thực vật tự nhiên có nguồn gốc nhiệt đới. Tính nhiệt đới ẩm gió mùa còn thể hiện ở sự đa dạng loài; khả năng sinh trưởng và năng suất sinh học cao của các quần xã động, thực vật.",
+                        "Sự phân hóa theo mùa của khí hậu tạo nên tính chất phân mùa của thảm thực vật, hình thành kiểu rừng tiêu biểu cho thiên nhiên nước ta, là hệ sinh thái rừng nhiệt đới ẩm gió mùa."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Ảnh hưởng của thiên nhiên nhiệt đới ẩm gió mùa đến sản xuất và đời sống",
+              "subSections": [
+                {
+                  "heading": "1. Thuận lợi",
+                  "items": [
+                    "Khí hậu nhiệt đới ẩm gió mùa, nhiều loại đất tốt, nguồn nước dồi dào => phát triển nông nghiệp nhiệt đới với nhiều sản phẩm có giá trị; đẩy mạnh thâm canh, tăng vụ. Sự đa dạng sinh vật giúp đa dạng hóa cây trồng, vật nuôi.",
+                    "Nguồn nhiệt, ẩm dồi dào giúp lớp phủ thực vật sinh trưởng nhanh => đẩy mạnh công tác phục hồi, trồng rừng, tăng độ che phủ rừng.",
+                    "Địa hình và sinh vật có tính đa dạng cao giúp phát triển nhiều loại hình du lịch. Các thành phần tự nhiên tạo điều kiện phát triển các hoạt động khai thác, xây dựng, giao thông vận tải,… nhất là vào mùa khô."
+                  ]
+                },
+                {
+                  "heading": "2. Khó khăn",
+                  "items": [
+                    "Thường xảy ra nhiều thiên tai như bão, lũ lụt, hạn hán,… gây thiệt hại đáng kể cho sản xuất và đời sống. Các loại dịch bệnh thường xuất hiện, ảnh hưởng đến sức khỏe người dân.",
+                    "Tính thất thường của khí hậu và thủy văn gây trở ngại cho các ngành sản xuất; sự phân mùa khí hậu tạo nên tính mùa vụ. Độ ẩm cao gây khó khăn cho việc bảo quản máy móc, thiết bị và nông sản."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-3",
+          "lessonNumber": 3,
+          "title": "Bài 3. Sự phân hoá đa dạng của thiên nhiên",
+          "isOptional": false,
+          "keywords": [
+            "phân hóa Bắc Nam",
+            "phân hóa Đông Tây",
+            "3 đai cao",
+            "miền Bắc và Đông Bắc Bắc Bộ",
+            "miền Tây Bắc và Bắc Trung Bộ",
+            "miền Nam Trung Bộ và Nam Bộ",
+            "Bạch Mã",
+            "vĩ tuyến 16"
+          ],
+          "sections": [
+            {
+              "heading": "1. Phân hóa Bắc - Nam",
+              "subSections": [
+                {
+                  "heading": "a. Phần lãnh thổ phía Bắc (từ khoảng vĩ tuyến 16°B trở ra Bắc)",
+                  "items": [
+                    "Khí hậu nhiệt đới ẩm gió mùa có mùa đông lạnh; mùa hạ nóng, ẩm, mưa nhiều. Nhiệt độ trung bình năm trên 20°C, có 2 – 3 tháng nhiệt độ trung bình dưới 18°C, biên độ nhiệt trung bình năm lớn.",
+                    "Hệ sinh thái tiêu biểu là rừng nhiệt đới gió mùa. Mùa đông nhiều loài cây rụng lá; mùa hạ cây cối phát triển xanh tốt. Trong rừng có thành phần loài nhiệt đới chiếm ưu thế, ngoài ra còn có các loài cây cận nhiệt và ôn đới như dẻ, re, sa mu, pơ mu,…; các loài thú có lông dày như gấu, chồn,… Mùa đông ở đồng bằng trồng được cây vụ đông."
+                  ]
+                },
+                {
+                  "heading": "b. Phần lãnh thổ phía Nam (từ khoảng vĩ tuyến 16°B trở vào Nam)",
+                  "items": [
+                    "Khí hậu cận xích đạo gió mùa, nóng quanh năm, nhiệt độ trung bình năm trên 25°C, biên độ nhiệt trung bình năm nhỏ. Khí hậu có 2 mùa mưa – khô.",
+                    "Hệ sinh thái tiêu biểu là rừng cận xích đạo gió mùa. Trong rừng xuất hiện các loài cây chịu hạn, rụng lá vào mùa khô, một số nơi hình thành kiểu rừng thưa nhiệt đới khô (Tây Nguyên). Động vật thuộc vùng nhiệt đới và xích đạo như voi, hổ, báo, trăn, rắn, cá sấu,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Phân hóa Đông - Tây",
+              "summary": "Do tác động của gió mùa kết hợp địa hình đã làm thiên nhiên nước ta có sự phân hóa theo chiều đông sang tây với 3 khu vực khá rõ rệt:",
+              "subSections": [
+                {
+                  "heading": "a. Vùng biển và thềm lục địa",
+                  "items": [
+                    "Thiên nhiên đặc trưng cho vùng biển nhiệt đới ẩm gió mùa, giàu tài nguyên khoáng sản và sinh vật.",
+                    "Thể hiện mối quan hệ chặt chẽ với vùng đồng bằng, đồi núi, và thay đổi theo từng đoạn bờ biển: thềm lục địa phía bắc và phía nam mở rộng, đáy nông trong khi thềm lục địa miền Nam Bộ bị thu hẹp, tiếp giáp vùng biển sâu [lưu ý bản gốc ghi miền Nam Bộ, thực tế là miền Trung]."
+                  ]
+                },
+                {
+                  "heading": "b. Vùng đồng bằng",
+                  "items": [
+                    "Đồng bằng Bắc Bộ và đồng bằng Nam Bộ mở rộng, bằng phẳng, đất phù sa màu mỡ. Đồng bằng Bắc Bộ có hệ thống đê, đồng bằng Nam Bộ có hệ thống sông ngòi, kênh, rạch chằng chịt.",
+                    "Đồng bằng ven biển Trung Bộ nhỏ, hẹp, bị chia cắt bởi các dãy núi lan ra sát biển. Thường xuyên chịu ảnh hưởng trực tiếp của biển ở phía đông và vùng đồi núi ở phía tây, hình thành các dạng địa hình bồi tụ, mài mòn xen kẽ nhau. Đất đai kém màu mỡ, có nhiều hệ sinh thái ở vùng cửa sông, đầm, phá, rừng ngập mặn, nhiều tiềm năng phát triển kinh tế biển."
+                  ]
+                },
+                {
+                  "heading": "c. Vùng đồi núi",
+                  "items": [
+                    "Dãy Hoàng Liên Sơn: tạo sự khác biệt giữa vùng núi Đông Bắc và Tây Bắc, thiên nhiên vùng núi Đông Bắc mang tính cận nhiệt đới gió mùa, thiên nhiên vùng núi Tây Bắc có đủ 3 đai cao.",
+                    "Dãy Trường Sơn tạo nên sự đối lập về thời kì mưa và khô: giữa Đông Trường Sơn và cao nguyên Trung Bộ chế độ mưa có sự đối lập: khi Đông Trường Sơn có mưa vào thu - đông thì cao nguyên Trung Bộ khô hạn; đầu mùa hạ cao nguyên Trung Bộ có mưa lớn thì nhiều nơi ở Đông Trường Sơn có thời tiết nóng, ít mưa."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "3. Phân hóa theo độ cao",
+              "summary": "Thiên nhiên nước ta có sự phân hóa theo độ cao, bao gồm 3 đai cao: đai nhiệt đới gió mùa, đai cận nhiệt đới gió mùa trên núi, đai ôn đới gió mùa trên núi.",
+              "tables": [
+                {
+                  "id": "bang-3-dai-cao",
+                  "title": "Đặc điểm 3 đai cao thiên nhiên Việt Nam",
+                  "columns": [
+                    "Đặc điểm",
+                    "Đai nhiệt đới gió mùa",
+                    "Đai cận nhiệt đới gió mùa trên núi",
+                    "Đai ôn đới gió mùa trên núi"
+                  ],
+                  "rows": [
+                    {
+                      "Đặc điểm": "Độ cao trung bình - Bắc",
+                      "Đai nhiệt đới gió mùa": "Dưới 600 - 700 m",
+                      "Đai cận nhiệt đới gió mùa trên núi": "Từ 600 - 700 m đến 2.600 m",
+                      "Đai ôn đới gió mùa trên núi": "Trên 2.600 m"
+                    },
+                    {
+                      "Đặc điểm": "Độ cao trung bình - Nam",
+                      "Đai nhiệt đới gió mùa": "Dưới 900 - 1.000 m",
+                      "Đai cận nhiệt đới gió mùa trên núi": "Từ 900 - 1.000 m đến 2.600 m",
+                      "Đai ôn đới gió mùa trên núi": ""
+                    },
+                    {
+                      "Đặc điểm": "Khí hậu",
+                      "Đai nhiệt đới gió mùa": "Mùa hạ nóng (nhiệt độ TB tháng trên 25°C), độ ẩm thay đổi tùy nơi: từ khô đến ẩm ướt.",
+                      "Đai cận nhiệt đới gió mùa trên núi": "Khí hậu mát mẻ (nhiệt độ TB tháng mùa hạ dưới 25°C), mưa nhiều hơn, độ ẩm tăng.",
+                      "Đai ôn đới gió mùa trên núi": "Có tính chất ôn đới (quanh năm nhiệt độ dưới 15°C), mùa đông có nhiệt độ dưới 5°C."
+                    },
+                    {
+                      "Đặc điểm": "Đất",
+                      "Đai nhiệt đới gió mùa": "Đất phù sa chiếm 24% diện tích, đất feralit phân bố ở vùng đồi núi thấp chiếm trên 60% diện tích.",
+                      "Đai cận nhiệt đới gió mùa trên núi": "Dưới 1.700 m là đất feralit có mùn; Trên 1.700 m tiêu biểu là đất mùn.",
+                      "Đai ôn đới gió mùa trên núi": "Đất mùn thô."
+                    },
+                    {
+                      "Đặc điểm": "Sinh vật",
+                      "Đai nhiệt đới gió mùa": "Rừng nhiệt đới gió mùa, rừng thường xanh, rừng nhiệt đới ẩm lá rộng, rừng ngập mặn, rừng tràm, xavan, cây bụi, gai,…",
+                      "Đai cận nhiệt đới gió mùa trên núi": "Dưới 1.700 m là rừng cận nhiệt đới lá rộng, lá kim; động vật tiêu biểu là các loài thú có lông. Trên 1.700 m rừng phát triển kém; có các loài chim di cư.",
+                      "Đai ôn đới gió mùa trên núi": "Thực vật ôn đới chiếm ưu thế. 2 loài đặc biệt chỉ xuất hiện trên 2.600 m là thiết sam, lãnh sam. Ở độ cao từ 2.800 m trở lên, họ tre trúc lùn chiếm ưu thế."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "4. Các miền địa lí tự nhiên (Học sinh tự học thêm)",
+              "isSelfStudy": true,
+              "subSections": [
+                {
+                  "heading": "Miền Bắc và Đông Bắc Bắc Bộ",
+                  "items": [
+                    "Ranh giới: phía tây - tây nam của miền, dọc theo hữu ngạn sông Hồng và rìa phía tây nam của đồng bằng Bắc Bộ.",
+                    "Địa hình: đồi núi thấp chiếm ưu thế, núi hướng vòng cung (cánh cung Sông Gâm, Ngân Sơn, Bắc Sơn, Đông Triều), thung lũng sông lớn và đồng bằng châu thổ sông Hồng mở rộng. Địa hình ven biển khá đa dạng, từ những nơi thấp, bằng phẳng đến những nơi nhiều vũng, vịnh, đặc khu (Cô Tô, Vân Đồn, Cát Bà...). Vịnh Bắc Bộ thuận lợi phát triển kinh tế biển.",
+                    "Khí hậu: có mùa đông lạnh sâu sắc, thiên nhiên có sự thay đổi theo mùa.",
+                    "Sinh vật: gồm nhiều loài có nguồn gốc nhiệt đới và cận nhiệt đới, tiêu biểu thuộc họ Re, Dâu tằm,…",
+                    "Khoáng sản: đặc biệt là than, đá vôi, chì, kẽm, khí tự nhiên,…"
+                  ]
+                },
+                {
+                  "heading": "Miền Tây Bắc và Bắc Trung Bộ",
+                  "items": [
+                    "Giới hạn: từ ranh giới phía tây - tây nam của miền Tây Bắc và Bắc Trung Bộ tới dãy núi Bạch Mã.",
+                    "Địa hình: núi xen kẽ thung lũng sông theo hướng tây bắc – đông nam, lan ra sát biển, đồng bằng hẹp ngang. Núi cao chiếm ưu thế ở Tây Bắc (Hoàng Liên Sơn, Pu Sam Sao), nhiều sơn nguyên, cao nguyên (Mộc Châu, Sơn La,…), núi trung bình phân bố ở Bắc Trung Bộ (Trường Sơn Bắc, Hoành Sơn,…). Có vùng biển rộng, nhiều cồn cát, đầm, phá, bãi tắm đẹp từ Thanh Hóa đến Thành phố Huế, nhiều khu vực có thể xây dựng cảng biển. Có vị trí quan trọng trong phát triển kinh tế biển đảo và an ninh quốc phòng là đặc khu Cồn Cỏ (Quảng Trị).",
+                    "Khí hậu: ảnh hưởng của gió mùa Đông Bắc đã suy giảm đáng kể, mùa đông ngắn và ít sâu sắc hơn.",
+                    "Khoáng sản: trữ lượng khá lớn như sắt, crom, ti-tan, a-pa-tit, vật liệu xây dựng,…",
+                    "Sinh vật: phong phú, rừng còn diện tích lớn ở nhiều nơi thuộc Tây Bắc và Bắc Trung Bộ."
+                  ]
+                },
+                {
+                  "heading": "Miền Nam Trung Bộ và Nam Bộ",
+                  "items": [
+                    "Giới hạn: từ dãy Bạch Mã trở vào Nam.",
+                    "Địa hình: đa dạng, các khối núi cổ, cao nguyên badan ở Trường Sơn Nam (cao nguyên Pleiku, Lâm Viên,…); dải đồng bằng ven biển Nam Trung Bộ nhỏ hẹp, bị chia cắt cho đến đồng bằng Nam Bộ bằng phẳng và rộng lớn với đồng bằng phù sa cổ Đông Nam Bộ, Đồng bằng sông Cửu Long. Có vùng biển rộng lớn, địa hình bồi tụ xen kẽ bờ biển mài mòn, các vịnh biển sâu và nhiều đảo, đặc khu Hoàng Sa, Trường Sa.",
+                    "Khí hậu: cận xích đạo gió mùa, nhiệt độ trung bình năm cao, biên độ nhiệt năm nhỏ, trong năm có 2 mùa mưa – khô rõ rệt. Thiên nhiên có sự đối lập giữa 2 sườn Đông – Tây dãy Trường Sơn Nam.",
+                    "Sinh vật: là kiểu rừng cận xích đạo gió mùa với các loài cây họ Dầu cùng nhiều loài thú lớn. Có kiểu rừng rụng lá, nửa rụng lá đặc trưng cho Đông Nam Á; rừng ngập mặn với các loài trăn, rắn, cá sấu, chim, tôm, cá,…",
+                    "Khoáng sản: có trữ lượng lớn và giá trị cao như bô-xít ở Nam Trung Bộ, dầu mỏ, khí tự nhiên."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "5. Ảnh hưởng của sự phân hóa thiên nhiên đến phát triển kinh tế - xã hội",
+              "items": [
+                "Là cơ sở quan trọng cho việc quy hoạch các vùng kinh tế dựa trên thế mạnh tự nhiên của mỗi vùng, là căn cứ để xây dựng các chiến lược, chính sách phát triển kinh tế.",
+                "Tạo điều kiện cho nước ta phát triển cơ cấu kinh tế đa dạng với nhiều sản phẩm đặc trưng theo vùng, miền.",
+                "Sự phân hóa về tài nguyên và các điều kiện phát triển kinh tế giữa các vùng, miền; sự khác biệt về điều kiện tự nhiên, tài nguyên thiên nhiên đòi hỏi các vùng phải đảm bảo tính liên kết khi tổ chức lãnh thổ sản xuất."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-5",
+          "lessonNumber": 5,
+          "title": "Bài 5. Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường",
+          "isOptional": false,
+          "keywords": [
+            "tài nguyên sinh vật",
+            "tài nguyên nước",
+            "tài nguyên đất",
+            "ô nhiễm không khí",
+            "ô nhiễm nước",
+            "ô nhiễm đất",
+            "bảo vệ môi trường"
+          ],
+          "sections": [
+            {
+              "heading": "I. Sử dụng hợp lí tài nguyên thiên nhiên",
+              "subSections": [
+                {
+                  "heading": "1. Sự suy giảm tài nguyên thiên nhiên ở nước ta",
+                  "subSections": [
+                    {
+                      "heading": "a. Tài nguyên sinh vật",
+                      "items": [
+                        "Hiện trạng: Sinh vật nước ta có tính đa dạng cao thể hiện ở thành phần loài, hệ sinh thái và nguồn gen.",
+                        "Hệ sinh thái tự nhiên đang giảm dần về quy mô và chất lượng, đặc biệt là các hệ sinh thái: rừng, đất ngập nước, núi đá vôi, bãi bồi, cửa sông ven biển,… Tổng diện tích rừng và tỉ lệ che phủ rừng tăng qua các năm nhưng chủ yếu là rừng trồng.",
+                        "Số lượng loài sinh vật giảm đi nhanh chóng, ngày càng có nhiều loài có tên trong danh sách bị đe dọa, tuyệt chủng hoặc nguy cấp cần được bảo vệ. Sự suy giảm nghiêm trọng số lượng, thành phần loài làm mất tính đa dạng di truyền, nguồn gen quý giá, đặc biệt là nguồn gen động vật rừng và các loài thủy sinh.",
+                        "Nguyên nhân: tác động của con người làm thu hẹp diện tích rừng tự nhiên, suy giảm tính đa dạng của sinh vật. Các loài thủy sinh bị giảm sút là hậu quả của sự khai thác quá mức và tình trạng ô nhiễm môi trường nước."
+                      ]
+                    },
+                    {
+                      "heading": "b. Tài nguyên nước",
+                      "items": [
+                        "Hiện trạng: tình trạng cạn kiệt, khan hiếm nước diễn ra ở nhiều nơi, chất lượng nước mặt và nước ngầm đang bị suy giảm. Tổng lượng dòng chảy mặt trên lãnh thổ nước ta trên 830 tỉ m³, hơn 60% có nguồn gốc bên ngoài lãnh thổ. Tình trạng khô hạn dẫn đến hạ thấp mực nước sông tại một số lưu vực sông, nhất là ở sông Hồng, sông Thái Bình, sông Cả và nhiều lưu vực sông ở miền Trung nước ta. Tổng trữ lượng tiềm năng nước dưới đất khoảng 91 tỉ m³/năm, trữ lượng có thể khai thác khoảng 22 tỉ m³/năm (nước ngọt).",
+                        "Nguyên nhân: quá trình phát triển kinh tế - xã hội và gia tăng dân số, nhu cầu nước cho sản xuất và sinh hoạt ngày càng tăng, đặc biệt vào các tháng mùa khô. Tình trạng khai thác nước dưới đất quy mô lớn."
+                      ]
+                    },
+                    {
+                      "heading": "c. Tài nguyên đất",
+                      "items": [
+                        "Hiện trạng: tài nguyên đất đang bị suy thoái ở nhiều nơi, đất bị rửa trôi, xói mòn, bạc màu, suy kiệt chất dinh dưỡng, ngập úng, nhiễm mặn, nhiễm phèn, hoang hóa, ô nhiễm,… Diện tích đất bị suy thoái chiếm 4% tổng diện tích tự nhiên nước ta.",
+                        "Nguyên nhân: hoạt động khai thác tài nguyên thiếu hợp lí của con người như khai thác rừng quá mức dẫn đến rửa trôi và xói mòn đất, sử dụng nhiều hợp chất hóa học trong canh tác,…; thiên tai như bão, lũ lụt, hạn hán, xâm nhập mặn,…"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "2. Giải pháp sử dụng hợp lí tài nguyên thiên nhiên ở nước ta",
+                  "items": [
+                    "Hoàn thiện hệ thống pháp luật, cơ chế, chính sách nhằm quản lí chặt chẽ và nâng cao hiệu quả sử dụng tài nguyên.",
+                    "Khai thác, sử dụng tiết kiệm và hợp lí tài nguyên, phục vụ phát triển kinh tế - xã hội và đời sống nhân dân.",
+                    "Bảo vệ, phát triển, nâng cao chất lượng rừng và tăng độ che phủ rừng, nhất là duy trì độ che phủ rừng đầu nguồn; bảo vệ các khu bảo tồn thiên nhiên, đa dạng sinh học.",
+                    "Tuyên truyền, giáo dục, nâng cao nhận thức người dân và huy động mọi lực lượng xã hội tham gia bảo vệ, sử dụng hợp lí tài nguyên của đất nước."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Bảo vệ môi trường",
+              "subSections": [
+                {
+                  "heading": "1. Hiện trạng ô nhiễm môi trường ở nước ta",
+                  "subItems": [
+                    {
+                      "label": "Ô nhiễm không khí",
+                      "points": [
+                        "Ngày càng gia tăng và là vấn đề cấp bách hiện nay.",
+                        "Chất lượng không khí tại các đô thị như TP Hà Nội, TP Hồ Chí Minh ngày càng suy giảm. Nồng độ bụi, khí CO₂ ở các khu đô thị, khu công nghiệp vượt quá nhiều lần so với quy chuẩn.",
+                        "Tình trạng ô nhiễm tiếng ồn diễn ra khá nghiêm trọng ở các thành phố lớn, khu công nghiệp, khu dân cư, các trục giao thông chính.",
+                        "Tình trạng không khí tại các làng nghề, khu vực nông thôn đã có dấu hiệu ô nhiễm cục bộ.",
+                        "Nguồn gây ô nhiễm không khí chủ yếu đến từ hoạt động công nghiệp và giao thông vận tải."
+                      ]
+                    },
+                    {
+                      "label": "Ô nhiễm môi trường nước",
+                      "points": [
+                        "Chất lượng môi trường nước mặt trên các lưu vực sông ngày càng suy giảm do ô nhiễm hữu cơ trên các đoạn sông chảy qua khu đô thị, làng nghề,…; ô nhiễm mặn tại các vùng cửa sông, ven biển,…",
+                        "Chất lượng nước ngầm còn khá tốt, tuy nhiên hiện tượng ô nhiễm kim loại nặng trong nước dưới đất đã xảy ra ở nhiều địa phương. Nguyên nhân là do nước thải từ các hoạt động sản xuất chưa được xử lí hoặc xử lí chưa triệt để thải ra môi trường."
+                      ]
+                    },
+                    {
+                      "label": "Ô nhiễm môi trường đất",
+                      "points": [
+                        "Môi trường đất xung quanh khu công nghiệp, các vùng chuyên canh nông nghiệp có nguy cơ ô nhiễm kim loại nặng, ô nhiễm hữu cơ.",
+                        "Nguồn ô nhiễm đến từ các chất thải công nghiệp, sinh hoạt, nước thải làng nghề, chất thải từ quá trình thâm canh cây trồng kết hợp với việc gia tăng sử dụng phân bón và thuốc bảo vệ thực vật."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "2. Giải pháp bảo vệ môi trường ở nước ta",
+                  "items": [
+                    "Ưu tiên xử lí ô nhiễm môi trường, phục hồi hệ sinh thái tự nhiên bị suy thoái. Khí thải, nước thải từ sản xuất và sinh hoạt phải được xử lí triệt để trước khi thải ra môi trường.",
+                    "Kết hợp tuyên truyền, giáo dục với biện pháp hành chính, kinh tế và biện pháp khác để kiểm soát việc tuân thủ pháp luật về bảo vệ môi trường, xây dựng văn hóa bảo vệ môi trường trong cộng đồng.",
+                    "Tăng cường nghiên cứu khoa học, phát triển công nghệ xử lí ô nhiễm, tái chế, xử lí chất thải; ưu tiên chuyển giao và áp dụng công nghệ tiên tiến, công nghệ cao, công nghệ thân thiện môi trường; phát triển năng lượng sạch và năng lượng tái tạo."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chuong-2",
+      "number": 2,
+      "title": "Chương 2. Địa lí dân cư",
+      "lessons": [
+        {
+          "id": "bai-7",
+          "lessonNumber": 7,
+          "title": "Bài 7. Dân số",
+          "isOptional": false,
+          "keywords": [
+            "dân số 2024",
+            "101,3 triệu",
+            "cơ cấu dân số",
+            "già hóa",
+            "54 dân tộc",
+            "mật độ dân số",
+            "thành thị",
+            "nông thôn",
+            "chiến lược dân số"
+          ],
+          "sections": [
+            {
+              "heading": "I. Đặc điểm dân số",
+              "subSections": [
+                {
+                  "heading": "1. Quy mô và tình hình gia tăng dân số ở nước ta",
+                  "items": [
+                    "Đông dân với khoảng 101,3 triệu người (2024), đứng thứ 3 trong khu vực Đông Nam Á và đứng thứ 16 thế giới. Tỉ lệ gia tăng dân số nước ta không ổn định và có xu hướng tăng 1,03% vào năm 2024 (so với năm 2021 là 0,94%).",
+                    "Thuận lợi: số dân đông tạo nguồn lao động dồi dào, thị trường tiêu thụ rộng lớn, là nguồn lực quan trọng cho sự phát triển kinh tế đất nước.",
+                    "Khó khăn: quy mô và số dân tăng thêm hằng năm gây nhiều sức ép về kinh tế - xã hội và môi trường."
+                  ]
+                },
+                {
+                  "heading": "2. Cơ cấu dân số nước ta",
+                  "subSections": [
+                    {
+                      "heading": "a. Cơ cấu dân số theo tuổi và giới tính",
+                      "items": [
+                        "Dân số có xu hướng già hóa, tỉ lệ người từ 65 tuổi trở lên có xu hướng tăng. Do sự phát triển kinh tế, điều kiện sống và các dịch vụ y tế được cải thiện nên tuổi thọ trung bình của người dân tăng, cùng với việc giảm tỉ lệ sinh đã tác động đến sự thay đổi cơ cấu dân số.",
+                        "Duy trì mức sinh hợp lý và cải thiện chính sách an sinh xã hội là vấn đề cấp thiết để đảm bảo nguồn lao động và chăm sóc sức khỏe người cao tuổi.",
+                        "Tỉ số giới tính khá cân bằng với 111,4 nam/100 nữ (2024). Tỉ số giới tính khi sinh lại chênh lệch lớn, 99,6 bé trai/100 bé gái (2024). [Lưu ý rà soát: hai số liệu này trong tài liệu gốc bị đảo vị trí cho nhau]. Do yếu tố tâm lí xã hội và mất cân bằng giới tính khi sinh, gây ra những khó khăn về phát triển kinh tế - xã hội trong tương lai."
+                      ]
+                    },
+                    {
+                      "heading": "b. Cơ cấu thành phần dân tộc",
+                      "items": [
+                        "Nước ta có nhiều thành phần dân tộc (54 dân tộc), gồm Kinh chiếm hơn 85%, các dân tộc thiểu số chiếm 15% (Tày, Thái, Mường, Khơ-me,…). Có hơn 5,3 triệu người Việt Nam ở nước ngoài.",
+                        "Thành phần dân tộc đa dạng tạo nên sự phong phú, đặc sắc về văn hóa, đa dạng ngành nghề truyền thống; các dân tộc luôn đoàn kết, mang lại lợi thế lớn trong xây dựng và phát triển đất nước.",
+                        "Sự chênh lệch về trình độ phát triển kinh tế - xã hội giữa các dân tộc, việc bảo tồn và phát huy các giá trị truyền thống của các dân tộc gặp khó khăn."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "3. Phân bố dân cư",
+                  "items": [
+                    "Mật độ dân số trung bình khoảng 306 người/km² (2024). Đồng bằng sông Hồng có mật độ dân số cao nhất với 1.037 người/km², Trung du và miền núi phía Bắc thấp nhất với 136 người/km².",
+                    "Tỉ lệ dân thành thị và nông thôn trong nhiều thập kỉ qua có sự thay đổi đáng kể, thúc đẩy quá trình công nghiệp hóa, đô thị hóa đất nước. Năm 2024, dân thành thị 39 triệu người (chiếm 38,5%), dân nông thôn 62,3 triệu người (61,5%).",
+                    "Một số khu vực có sự phân bố dân cư chưa hợp lí, gây ra những khó khăn trong khai thác tài nguyên, giải quyết vấn đề việc làm."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Chiến lược và giải pháp phát triển dân số",
+              "subSections": [
+                {
+                  "heading": "1. Chiến lược",
+                  "items": [
+                    "Duy trì mức sinh thay thế, giảm chênh lệch mức sinh giữa các vùng, các đối tượng.",
+                    "Bảo vệ và phát triển dân số các dân tộc thiểu số có số dân dưới 10 nghìn người, đưa tỉ số giới tính khi sinh về mức cân bằng tự nhiên, duy trì cơ cấu dân số theo nhóm tuổi hợp lí.",
+                    "Nâng cao chất lượng dân số, phát huy tối đa lợi thế cơ cấu dân số vàng, tạo động lực cho sự phát triển đất nước nhanh, bền vững, thích ứng với già hóa dân số.",
+                    "Thúc đẩy phân bố dân cư hợp lí, đảm bảo an ninh quốc phòng.",
+                    "Hoàn thành cơ sở dữ liệu quốc gia về dân cư, đẩy mạnh lồng ghép các yếu tố dân số vào việc xây dựng và thực hiện kế hoạch phát triển kinh tế - xã hội."
+                  ]
+                },
+                {
+                  "heading": "2. Giải pháp",
+                  "items": [
+                    "Tăng cường quản lí nhà nước về công tác dân số, thực hiện chính sách dân số phù hợp với tình hình phát triển kinh tế - xã hội đất nước.",
+                    "Phát triển mạng lưới và nâng cao chất lượng dịch vụ về dân số, đẩy mạnh công tác truyền thông và giáo dục với các hình thức phù hợp đến toàn dân.",
+                    "Xây dựng và triển khai thực hiện cơ chế lồng ghép các yếu tố dân số trong các chiến lược, quy hoạch, kế hoạch, dự án phát triển kinh tế - xã hội; trong kế hoạch phát triển của từng ngành, từng lĩnh vực.",
+                    "Đẩy mạnh công tác nghiên cứu khoa học, hợp tác quốc tế, ứng dụng công nghệ thông tin hiện đại nhằm phục vụ, nâng cao chất lượng dân số, góp phần xây dựng con người Việt Nam phát triển toàn diện, đáp ứng yêu cầu phát triển đất nước bền vững."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-8",
+          "lessonNumber": 8,
+          "title": "Bài 8. Lao động và việc làm",
+          "isOptional": false,
+          "keywords": [
+            "lao động",
+            "51,9 triệu",
+            "chất lượng lao động",
+            "ngành kinh tế",
+            "thành phần kinh tế",
+            "việc làm",
+            "thất nghiệp",
+            "thiếu việc làm"
+          ],
+          "sections": [
+            {
+              "heading": "I. Đặc điểm nguồn lao động",
+              "subSections": [
+                {
+                  "heading": "1. Nguồn lao động dồi dào",
+                  "items": [
+                    "Lực lượng lao động có việc làm 2024 là 51,9 triệu người.",
+                    "Nguồn lao động chiếm 67,4% dân số.",
+                    "Lực lượng lao động chiếm 52,2% dân số, hằng năm tăng thêm khoảng 1 triệu lao động.",
+                    "Đóng vai trò quan trọng đối với các ngành kinh tế, là nhân tố thu hút vốn đầu tư nước ngoài vào nước, tạo ra lợi thế cạnh tranh trong phát triển kinh tế - xã hội với các nước trong khu vực và trên thế giới."
+                  ]
+                },
+                {
+                  "heading": "2. Chất lượng lao động ngày càng được nâng cao",
+                  "items": [
+                    "Người lao động Việt Nam cần cù, chịu khó, sáng tạo, nhiều kinh nghiệm trong sản xuất nông nghiệp, lâm nghiệp, thủy sản, thủ công nghiệp,…",
+                    "Chất lượng nguồn lao động đang được nâng lên nhờ kết quả của quá trình đào tạo lao động. Tỉ lệ lao động đã qua đào tạo liên tục tăng, đặc biệt là lao động có trình độ cao ngày càng chiếm tỉ lệ lớn, đáp ứng ngày càng tốt hơn yêu cầu cơ bản của doanh nghiệp và thị trường. Năng suất lao động xã hội đã có tăng trưởng khá nhưng vẫn còn thấp so với một số nước trong khu vực Đông Nam Á.",
+                    "Quá trình đào tạo lao động cùng với cơ chế thị trường đang tạo ra một thế hệ người lao động năng động, tiếp thu nhanh các thành tựu của khoa học – công nghệ ứng dụng trong sản xuất có khả năng hội nhập tốt với lao động thế giới."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Tình hình sử dụng lao động",
+              "subSections": [
+                {
+                  "heading": "1. Theo ngành kinh tế",
+                  "items": [
+                    "Chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hóa, hiện đại hóa đã tác động đến chuyển dịch cơ cấu lao động:",
+                    "Tỉ trọng lao động trong các ngành công nghiệp và xây dựng, dịch vụ có xu hướng tăng.",
+                    "Tỉ trọng lao động trong nông nghiệp, lâm nghiệp, thủy sản có xu hướng giảm."
+                  ]
+                },
+                {
+                  "heading": "2. Theo thành phần kinh tế",
+                  "items": [
+                    "Cơ cấu lao động theo thành phần kinh tế thay đổi theo xu hướng giảm tỉ lệ lao động ở khu vực Nhà nước và khu vực ngoài Nhà nước, tăng tỉ lệ lao động khu vực có vốn đầu tư nước ngoài; khu vực ngoài Nhà nước vẫn chiếm tỉ lệ cao nhất.",
+                    "Sự khác nhau về cơ cấu lao động trong các thành phần kinh tế là kết quả của chủ trương phát triển kinh tế thị trường theo định hướng xã hội chủ nghĩa, nhằm huy động nguồn lực phát triển từ nhiều thành phần kinh tế của đất nước."
+                  ]
+                },
+                {
+                  "heading": "3. Theo thành thị và nông thôn",
+                  "items": [
+                    "Tỉ lệ lao động trong khu vực thành thị xu hướng tăng, chủ yếu tăng lao động ở các ngành công nghiệp và xây dựng, dịch vụ.",
+                    "Lao động trong khu vực nông thôn chuyển dịch đáng kể, tỉ lệ lao động phi nông nghiệp tăng nhờ quá trình công nghiệp hóa nông thôn, xây dựng nông thôn mới, đa dạng hóa các ngành nghề kinh tế nông thôn."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Vấn đề việc làm và hướng giải quyết việc làm",
+              "subSections": [
+                {
+                  "heading": "1. Vấn đề việc làm",
+                  "items": [
+                    "Các ngành sản xuất, các thành phần kinh tế ngày càng đa dạng tạo nhiều việc làm mới, góp phần quan trọng giải quyết vấn đề việc làm cho số lao động tăng thêm hằng năm.",
+                    "Tình trạng thất nghiệp và thiếu việc làm vẫn còn là một trở ngại, tỉ lệ thất nghiệp và tỉ lệ thiếu việc làm trong độ tuổi lao động giữa thành thị và nông thôn có sự khác nhau. Tỉ lệ thất nghiệp ở thành thị thường cao hơn ở nông thôn."
+                  ]
+                },
+                {
+                  "heading": "2. Hướng giải quyết việc làm",
+                  "items": [
+                    "Hoàn thiện thể chế, chính sách pháp luật đồng bộ, thống nhất để thị trường lao động phát triển theo hướng linh hoạt, hiện đại, hiệu quả, hội nhập quốc tế.",
+                    "Thúc đẩy tạo việc làm mới, sáng tạo, chất lượng cao, phục vụ chuyển đổi số, chuyển đổi năng lượng, ứng phó biến đổi khí hậu; tạo việc làm ở khu vực nông thôn, miền núi.",
+                    "Đẩy mạnh liên kết thị trường việc làm giữa các vùng trong nước, hình thành cơ chế kết nối cung cầu tự động giữa thị trường trong và ngoài nước.",
+                    "Đổi mới toàn diện hệ thống đào tạo, giáo dục nghề nghiệp theo hướng mở, linh hoạt, hiệu quả để nâng cao chất lượng giáo dục – đào tạo, chất lượng nguồn nhân lực cả về học vấn, trình độ chuyên môn, tính chuyên nghiệp, văn hóa ứng xử,…",
+                    "Triển khai tốt các quy định về bảo hiểm xã hội gắn với các chế độ trợ cấp bảo hiểm thất nghiệp, các hoạt động đào tạo lại lao động, có nhiều biện pháp giúp người lao động có việc làm và thu nhập ổn định."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-9",
+          "lessonNumber": 9,
+          "title": "Bài 9. Đô thị hoá",
+          "isOptional": false,
+          "keywords": [
+            "đô thị hóa",
+            "Thành Cổ Loa",
+            "xanh hóa đô thị",
+            "Nghị quyết 111/2025/UBTVQH15",
+            "4 loại đô thị",
+            "đô thị loại I",
+            "đô thị trung tâm quốc gia"
+          ],
+          "sections": [
+            {
+              "heading": "I. Đặc điểm đô thị hóa",
+              "subSections": [
+                {
+                  "heading": "1. Lịch sử đô thị hóa ở Việt Nam",
+                  "items": [
+                    "Đô thị đầu tiên là Thành Cổ Loa, hình thành vào thế kỉ III TCN. Số lượng đô thị rất ít, chủ yếu ở ven sông, ven biển với chức năng chính là hành chính, kinh tế (Hoa Lư, Thăng Long,…). Thời Pháp thuộc, hệ thống đô thị được hình thành và phát triển với chức năng hành chính, kinh tế, quân sự (Hà Nội, Hải Phòng, Huế, Đà Nẵng, Sài Gòn,…).",
+                    "Giai đoạn 1975 – 1986, quá trình đô thị hóa diễn ra chậm. Từ khi Đổi mới đến nay, cùng với quá trình công nghiệp hóa và hiện đại hóa, đô thị phát triển mạnh với nhiều chức năng khác nhau, kết cấu hạ tầng ngày càng đồng bộ, hiện đại; gắn liền với các hành lang kinh tế, hình thành các vùng đô thị và đô thị thông minh."
+                  ]
+                },
+                {
+                  "heading": "2. Tỉ lệ dân thành thị và quy mô đô thị",
+                  "items": [
+                    "Tỉ lệ dân thành thị liên tục tăng, quá trình đô thị hóa gắn liền với quá trình CNH và HĐH đất nước.",
+                    "Gia tăng cơ học (chuyển cư và mở rộng địa giới) là nhân tố chủ yếu làm dân số đô thị Việt Nam tăng nhanh.",
+                    "Mở rộng không gian đô thị theo chiều rộng: các vùng nông thôn, các huyện giáp ranh đô thị được sáp nhập vào thành phố như các quận, phường; các tỉnh lân cận được hợp vào thành phố; xã được chuyển lên phường…",
+                    "Không gian đô thị còn được phát triển theo chiều cao, hình thành các siêu đô thị, các trung tâm thương mại lớn như Hà Nội, Thành phố Hồ Chí Minh, Đà Nẵng…",
+                    "Xu hướng phát triển xanh hóa đô thị: Định hướng phát triển đô thị Việt Nam theo hướng xanh, thông minh và bền vững, gắn với bảo vệ môi trường, nâng cao chất lượng sống cho người dân. Quản lý, bảo vệ và phát triển cây xanh đô thị, nêu rõ trách nhiệm của cơ quan, tổ chức và cá nhân trong việc giữ gìn không gian xanh. Tiêu chuẩn thiết kế, quy hoạch cây xanh, công viên, không gian mở, bảo đảm đô thị hài hòa và thân thiện với môi trường. Định mức kỹ thuật và kinh tế cho dịch vụ cây xanh đô thị, giúp triển khai và duy trì đô thị xanh hiệu quả, có cơ sở tài chính rõ ràng."
+                  ]
+                },
+                {
+                  "heading": "3. Chức năng và lối sống đô thị",
+                  "items": [
+                    "Các đô thị quy mô lớn thường có chức năng trung tâm kinh tế, chính trị, giáo dục, văn hóa,… của vùng và cả nước như Hà Nội, TP Hồ Chí Minh, Đà Nẵng,…; một số đô thị có chức năng nổi bật về kinh tế công nghiệp, dịch vụ.",
+                    "Lối sống đô thị ngày càng được phổ biến, mở rộng và lan tỏa ở nhiều khu vực nông thôn: thu nhập của người dân ngày càng tăng, đa dạng các mối quan hệ xã hội, cơ sở hạ tầng và cơ sở vật chất – kĩ thuật được cải thiện,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Ảnh hưởng của đô thị hóa đến phát triển kinh tế - xã hội",
+              "items": [
+                "Đối với kinh tế: góp phần thúc đẩy tốc độ tăng trưởng kinh tế, chuyển dịch cơ cấu lao động và cơ cấu kinh tế. Đóng góp lớn vào GDP của vùng, hình thành các cực tăng trưởng kinh tế, thu hút các nguồn lực để thúc đẩy phát triển kinh tế - xã hội.",
+                "Đối với xã hội: góp phần quan trọng giải quyết việc làm, làm gia tăng phúc lợi xã hội, thu hút lao động từ khu vực nông thôn đến làm việc và sinh sống. Tạo điều kiện thuận lợi để phát triển khoa học – công nghệ; là nơi sử dụng đông đảo lực lượng lao động có trình độ chuyên môn kĩ thuật.",
+                "Hạn chế: tạo sức ép về cơ sở hạ tầng, giải quyết việc làm, giáo dục, nhà ở,… Các vấn đề về mĩ quan đô thị, ô nhiễm môi trường, ùn tắc giao thông."
+              ]
+            }
+          ],
+          "extensionNotes": [
+            {
+              "title": "Hệ thống đô thị Việt Nam từ 2026: Chỉ còn 4 thành phố là đô thị trung tâm quốc gia",
+              "legalBasis": "Nghị quyết số 111/2025/UBTVQH15 của Ủy ban Thường vụ Quốc hội (hiệu lực từ ngày 1/1/2026)",
+              "summary": "Rút gọn từ 6 loại đô thị xuống còn 4 loại nhằm bảo đảm sự đồng bộ với quá trình sắp xếp đơn vị hành chính cấp tỉnh và huyện.",
+              "details": [
+                {
+                  "label": "Cấu trúc phân loại 4 cấp mới",
+                  "points": [
+                    "Đô thị loại đặc biệt: Là các đô thị trung tâm tổng hợp quốc gia và quốc tế, giữ vai trò đặc biệt quan trọng về chính trị, kinh tế, xã hội.",
+                    "Đô thị loại I: Được xác định là các đô thị trung tâm quốc gia, thực hiện chức năng trung tâm tổng hợp của cả nước.",
+                    "Đô thị loại II: Là trung tâm của tỉnh, thành phố hoặc vùng liên tỉnh, đảm nhiệm chức năng trung tâm tổng hợp hoặc chuyên ngành.",
+                    "Đô thị loại III: Là các đô thị trung tâm tiểu vùng thuộc tỉnh hoặc thành phố."
+                  ]
+                },
+                {
+                  "label": "4 đô thị trung tâm quốc gia (đô thị loại I)",
+                  "points": [
+                    "Chỉ có 4 thành phố trực thuộc Trung ương gồm: Hải Phòng, Huế, Đà Nẵng và Cần Thơ tiếp tục được xác định là đô thị loại I."
+                  ]
+                },
+                {
+                  "label": "20 thành phố thuộc tỉnh chuyển tiếp sang tương đương đô thị loại II",
+                  "points": [
+                    "Miền Bắc và Bắc Trung Bộ: Thái Nguyên, Việt Trì, Hạ Long, Bắc Ninh, Hải Dương, Thanh Hóa, Vinh, Hoa Lư.",
+                    "Miền Trung và Tây Nguyên: Nha Trang, Quy Nhơn, Buôn Ma Thuột, Pleiku, Đà Lạt.",
+                    "Miền Nam: Vũng Tàu, Biên Hòa, Thủ Dầu Một, Mỹ Tho, Long Xuyên, Rạch Giá, Phú Quốc.",
+                    "Thành phố Thủ Đức cùng các khu vực phường thuộc quận hiện hữu cũng thuộc nhóm tương đương loại II.",
+                    "Các đô thị loại IV, loại V, các thị xã và thị trấn chưa được công nhận loại đô thị được chuyển tiếp lên tương đương đô thị loại III."
+                  ]
+                },
+                {
+                  "label": "Quy định trình độ phát triển cấp phường",
+                  "points": [
+                    "Phường thuộc đô thị loại nào thì phải đạt trình độ phát triển tương ứng với loại đô thị đó.",
+                    "Riêng các phường thuộc đô thị loại I, loại II hoặc các phường được hình thành từ việc sáp nhập đơn vị hành chính nông thôn (thực hiện từ ngày 1/7/2025) sẽ được tính đạt trình độ phát triển đô thị loại III."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chuong-3",
+      "number": 3,
+      "title": "Chương 3 - Địa lý các ngành kinh tế",
+      "lessons": [
+        {
+          "id": "bai-11",
+          "lessonNumber": 11,
+          "title": "Bài 11. Chuyển dịch cơ cấu kinh tế",
+          "isOptional": false,
+          "keywords": [
+            "chuyển dịch cơ cấu kinh tế",
+            "CNH - HĐH",
+            "theo ngành",
+            "thành phần kinh tế",
+            "theo lãnh thổ",
+            "6 vùng kinh tế - xã hội"
+          ],
+          "sections": [
+            {
+              "heading": "I. Ý nghĩa chuyển dịch cơ cấu kinh tế nước ta",
+              "items": [
+                "Khai thác và sử dụng hiệu quả các nguồn lực sẵn có về tự nhiên, kinh tế - xã hội của quốc gia và mỗi vùng.",
+                "Khai thác tổng hợp các nguồn lực trong nước và tranh thủ các nguồn lực bên ngoài để đẩy nhanh tăng trưởng kinh tế; xây dựng cơ cấu kinh tế hợp lí; giải quyết việc làm và các vấn đề an sinh xã hội;…",
+                "Đẩy nhanh quá trình hội nhập vào nền kinh tế khu vực và thế giới.",
+                "Góp phần thực hiện thành công sự nghiệp công nghiệp hóa, hiện đại hóa đất nước."
+              ]
+            },
+            {
+              "heading": "II. Chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hóa, hiện đại hóa",
+              "subSections": [
+                {
+                  "heading": "a. Chuyển dịch cơ cấu kinh tế theo ngành",
+                  "items": [
+                    "Cơ cấu các ngành kinh tế chuyển dịch tích cực theo hướng CNH – HĐH: giảm tỉ trọng ngành nông nghiệp, lâm nghiệp và thủy sản; tăng tỉ trọng ngành công nghiệp, xây dựng và dịch vụ.",
+                    "Ngành công nghiệp, xây dựng và dịch vụ có tốc độ tăng trưởng cao nhất, tỉ trọng đóng góp trong cơ cấu GDP tăng lên.",
+                    "Trong nội bộ từng ngành, xu hướng chuyển dịch khá tích cực, phù hợp với định hướng tái cơ cấu các ngành kinh tế:",
+                    "Quá trình chuyển dịch cơ cấu đang diễn ra tích cực, phù hợp với quá trình CNH – HĐH, với quá trình tái cấu trúc nền kinh tế dưới tác động của cuộc cách mạng khoa học – công nghệ. Tuy nhiên còn chậm, ngành mũi nhọn như tài chính - ngân hàng, du lịch... còn chiếm tỷ trọng thấp.",
+                    "Tỉ trọng ngành nông – lâm – thủy sản ngày càng giảm. Cơ cấu lao động chuyển dịch phù hợp với sự chuyển dịch cơ cấu kinh tế, chất lượng lao động tăng nhanh."
+                  ],
+                  "subItems": [
+                    {
+                      "label": "Trong nông nghiệp",
+                      "points": [
+                        "Ngành trồng trọt giảm diện tích cây trồng hàng năm không hiệu quả sang cây trồng có giá trị cao như cây ăn quả, cây công nghiệp lâu năm.",
+                        "Tỉ trọng ngành chăn nuôi tăng, phát triển theo hướng an toàn sinh học. Tái cơ cấu theo hướng công nghiệp xanh, ứng dụng công nghệ cao, thích ứng với biến đổi khí hậu, nâng cao chất lượng, hiệu quả gắn với nhu cầu thị trường và xuất khẩu."
+                      ]
+                    },
+                    {
+                      "label": "Trong công nghiệp",
+                      "points": [
+                        "Tăng tỉ trọng các ngành chế biến, chế tạo và giảm tỉ trọng các ngành khai khoáng; hướng đến phát triển bền vững.",
+                        "Tái cơ cấu theo hướng thực hiện chuyển đổi số, phát triển các ngành có hàm lượng công nghệ cao, khả năng cạnh tranh và giá trị gia tăng cao."
+                      ]
+                    },
+                    {
+                      "label": "Trong dịch vụ",
+                      "points": [
+                        "Phát triển theo hướng nâng cao chất lượng dịch vụ, tập trung đầu tư cơ sở vật chất, phát triển đa dạng các sản phẩm có năng lực cạnh tranh, ứng dụng khoa học – công nghệ."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "b. Chuyển dịch cơ cấu kinh tế theo thành phần kinh tế",
+                  "items": [
+                    "Có sự chuyển dịch tích cực, phù hợp với đường lối phát triển kinh tế nhiều thành phần theo định hướng XHCN và chính sách mở cửa, hội nhập:",
+                    "Tỉ trọng thành phần kinh tế Nhà nước giữ vai trò chủ đạo trong nền kinh tế.",
+                    "Thành phần kinh tế ngoài Nhà nước có tỉ trọng tăng và chiếm cao nhất trong cơ cấu GDP.",
+                    "Tỉ trọng thành phần kinh tế có vốn đầu tư nước ngoài tăng nhanh."
+                  ],
+                  "subItems": [
+                    {
+                      "label": "Vai trò của mỗi thành phần kinh tế hiện nay",
+                      "points": [
+                        "Thành phần kinh tế Nhà nước: đóng góp quan trọng vào tăng trưởng kinh tế; đảm bảo an sinh xã hội, xóa đói giảm nghèo;… Các doanh nghiệp nhà nước được sắp xếp, tập trung hơn vào những ngành, lĩnh vực then chốt như viễn thông, điện, xăng dầu, khai khoáng,…",
+                        "Thành phần kinh tế ngoài Nhà nước: huy động ngày càng tốt các nguồn lực cho phát triển, thúc đẩy tăng trưởng kinh tế, tạo việc làm, tham gia vào giải quyết những vấn đề xã hội, phát triển nguồn nhân lực,… Kinh tế tư nhân là động lực quan trọng, thúc đẩy công nghiệp hóa, hiện đại hóa đất nước.",
+                        "Thành phần kinh tế có vốn đầu tư nước ngoài: đóng góp ngày càng lớn về vốn đầu tư, công nghệ; phương thức quản lí hiện đại; mở rộng thị trường xuất khẩu cho nước ta."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "c. Chuyển dịch cơ cấu kinh tế theo lãnh thổ",
+                  "items": [
+                    "Có 6 vùng kinh tế - xã hội: Trung du và miền núi phía Bắc, Đồng bằng sông Hồng, Bắc Trung Bộ, Nam Trung Bộ (Duyên hải Nam Trung Bộ và Tây Nguyên), Đông Nam Bộ và Đồng bằng sông Cửu Long. Các vùng kinh tế - xã hội có bước chuyển dịch tích cực, khai thác tốt hơn tiềm năng, thế mạnh của từng vùng, từng địa phương.",
+                    "Trong nông nghiệp: hình thành các vùng chuyên canh cho sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, hình thành các vùng sản xuất hàng hóa trên cơ sở điều kiện tự nhiên, kinh tế - xã hội của từng vùng, góp phần tạo xu hướng chuyển dịch cơ cấu hàng hóa xuất khẩu.",
+                    "Trong công nghiệp: hình thành các khu công nghiệp tập trung, khu chế xuất, khu công nghệ cao,… đóng góp vào tăng trưởng sản xuất công nghiệp, nâng cao giá trị xuất khẩu và sức cạnh tranh của nền kinh tế.",
+                    "Trong dịch vụ: nhiều trung tâm thương mại được hình thành với mạng lưới rộng khắp cả nước, các vùng du lịch với nhiều sản phẩm du lịch độc đáo, đặc trưng cho từng vùng.",
+                    "Sự chuyển dịch cơ cấu kinh tế và phân hóa sản xuất giữa các vùng đã phát huy được thế mạnh giữa các vùng, khai thác hiệu quả nguồn lực của mỗi vùng trong phát triển kinh tế và hội nhập quốc tế."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-12",
+          "lessonNumber": 12,
+          "title": "Bài 12. Vấn đề phát triển nông nghiệp",
+          "isOptional": false,
+          "keywords": [
+            "nông nghiệp",
+            "trồng trọt",
+            "chăn nuôi",
+            "cây lương thực",
+            "cây công nghiệp",
+            "cây ăn quả",
+            "dịch vụ nông nghiệp",
+            "OCOP"
+          ],
+          "sections": [
+            {
+              "heading": "I. Thế mạnh và hạn chế đối với phát triển nông nghiệp",
+              "subSections": [
+                {
+                  "heading": "1. Điều kiện tự nhiên và tài nguyên thiên nhiên",
+                  "items": [
+                    "a. Địa hình và đất: ¾ diện tích là đồi núi, chủ yếu đồi núi thấp, các cao nguyên rộng lớn ở Trung du và miền núi phía Bắc, Nam Trung Bộ (Duyên hải Nam Trung Bộ và Tây Nguyên),…; đất chủ yếu là feralit => thuận lợi quy hoạch các vùng chuyên canh cây công nghiệp, cây ăn quả; đồng cỏ rộng lớn phù hợp chăn nuôi gia súc lớn. Đồng bằng chiếm ¼ diện tích, với đất phù sa thuận lợi cho phát triển cây lương thực, cây công nghiệp hàng năm, cây ăn quả và rau đậu.",
+                    "b. Khí hậu: Nhiệt đới ẩm gió mùa => thuận lợi phát triển nền nông nghiệp nhiệt đới, nhiều sản phẩm cây trồng, vật nuôi có giá trị kinh tế cao; tạo điều kiện tăng vụ, thâm canh. Khí hậu phân hóa theo Bắc – Nam, theo độ cao, thuận lợi đa dạng hóa sản phẩm nông nghiệp, phát triển sản phẩm nông nghiệp nhiệt đới, cận nhiệt đới, cây đặc sản ôn đới. Là cơ sở quy hoạch các vùng chuyên canh.",
+                    "c. Nguồn nước: sông ngòi dày đặc với nhiều hệ thống sông lớn,… cung cấp phù sa, nước tưới cho sản xuất nông nghiệp. Có nhiều hồ, nước ngầm phong phú → cung cấp nước cho sản xuất nông nghiệp.",
+                    "d. Sinh vật: nhiều loài sinh vật là nguồn gen quan trọng tạo tính đa dạng cho phát triển nông nghiệp, cung cấp nguồn thức ăn cho chăn nuôi gia súc.",
+                    "Hạn chế: nhiều thiên tai (bão, lũ lụt,…) gây thiệt hại cho sản xuất nông nghiệp; độ ẩm không khí cao dễ gây sâu bệnh cho cây trồng, vật nuôi; diện tích đất bị thoái hóa, bạc màu, nhiễm mặn ngày càng gia tăng,…"
+                  ]
+                },
+                {
+                  "heading": "2. Điều kiện kinh tế - xã hội",
+                  "items": [
+                    "a. Dân cư và lao động: Dân đông, mức sống ngày càng tăng, tạo thị trường tiêu thụ lớn. Nguồn lao động dồi dào, có nhiều kinh nghiệm. Trình độ lao động ngày càng được nâng cao, thuận lợi cho việc tiếp thu và ứng dụng những thành tựu khoa học – kĩ thuật tiên tiến.",
+                    "b. Cơ sở vật chất - kĩ thuật và khoa học – công nghệ: Xây dựng các công trình thủy lợi (hồ Dầu Tiếng ở Tây Ninh, TP. Hồ Chí Minh, Đồng Nai; hồ Phú Ninh ở Đà Nẵng,…). Phát triển công nghiệp chế biến. Dịch vụ thú y, cơ sở chế biến thức ăn chăn nuôi. Nhiều thành tựu khoa học – kĩ thuật mới, tiên tiến: cơ giới hóa trong sản xuất, kỹ thuật gen, lai tạo giống,… góp phần tăng năng suất, mang lại hiệu quả kinh tế cao.",
+                    "c. Chính sách phát triển nông nghiệp: Chính sách khuyến nông, xây dựng nông thôn mới, phát triển nông nghiệp bền vững, mỗi xã một sản phẩm,…",
+                    "d. Thị trường: Trong và ngoài nước đang được mở rộng, sản phẩm nông nghiệp đáp ứng được yêu cầu của hầu hết các thị trường các quốc gia trên thế giới.",
+                    "e. Khó khăn: Cơ sở vật chất – kĩ thuật của ngành ở nhiều nơi xuống cấp. Thị trường tiêu thụ nông sản có nhiều biến động, giá cả biến động. Khâu chế biến nông sản còn hạn chế,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Tình hình phát triển và phân bố nông nghiệp",
+              "subSections": [
+                {
+                  "heading": "1. Sự chuyển dịch cơ cấu nông nghiệp",
+                  "items": [
+                    "Cơ cấu nông nghiệp chuyển dịch tích cực do tác động của nhiều nhân tố như thị trường, khoa học – công nghệ, chính sách phát triển.",
+                    "Trong cơ cấu giá trị sản xuất ngành nông nghiệp: tỉ trọng ngành trồng trọt có xu hướng giảm (từ 73,4% năm 2010 xuống còn 64,6% năm 2024), tỉ trọng ngành chăn nuôi tăng (từ 25,1% năm 2010 lên 31,0% năm 2024) và tỉ trọng dịch vụ nông nghiệp có xu hướng tăng (từ 1,5% năm 2010 lên 4,4% năm 2024).",
+                    "Trồng trọt: chuyển đổi cơ cấu cây trồng phù hợp với lợi thế và nhu cầu thị trường, thích ứng biến đổi khí hậu; hình thành các vùng sản xuất chuyên canh, quy mô lớn; ưu tiên phát triển các cây trồng có lợi thế so sánh (cây công nghiệp, cây ăn quả nhiệt đới, lúa gạo chất lượng cao, cây dược liệu,…).",
+                    "Chăn nuôi: tăng tỉ trọng các sản phẩm chăn nuôi không qua giết mổ; phát triển mạnh các sản phẩm chăn nuôi gia súc, gia cầm, vật nuôi bản địa, đặc sản có giá trị kinh tế cao; áp dụng rộng rãi mô hình chăn nuôi hữu cơ."
+                  ]
+                },
+                {
+                  "heading": "2. Tình hình phát triển và phân bố nông nghiệp ở nước ta",
+                  "subSections": [
+                    {
+                      "heading": "a. Trồng trọt",
+                      "items": [
+                        "Chiếm tỉ trọng cao trong cơ cấu giá trị sản xuất nông nghiệp.",
+                        "Áp dụng nhiều thành tựu khoa học – công nghệ trong sản xuất (cơ giới hóa sản xuất, ứng dụng giống mới trong canh tác, kĩ thuật gen, tưới phun tự động,…).",
+                        "Cây lương thực: Nước ta có khoảng 8,0 triệu ha diện tích gieo trồng cây lương thực có hạt với sản lượng 47,9 triệu tấn (năm 2024). Trong đó, lúa chiếm 89,1% diện tích và 90,8% sản lượng cây lương thực có hạt. Có 2 vùng chuyên canh cây lương thực quan trọng là Đồng bằng sông Hồng và Đồng bằng sông Cửu Long.",
+                        "Cây công nghiệp: Diện tích trồng cây công nghiệp là 2.588,9 nghìn ha, trong đó có 420,1 nghìn ha cây công nghiệp hàng năm và 2.168,8 nghìn ha cây công nghiệp lâu năm (năm 2024). Cà phê trồng nhiều nhất ở Nam Trung Bộ, Đông Nam Bộ; cao su ở Đông Nam Bộ, Nam Trung Bộ, Bắc Trung Bộ; hồ tiêu và điều ở Đông Nam Bộ và Nam Trung Bộ; chè ở Trung du và miền núi phía Bắc;… Các cây công nghiệp hàng năm như mía, lạc, đậu tương,… trồng nhiều ở Đông Nam Bộ, Bắc Trung Bộ, Nam Trung Bộ.",
+                        "Cây ăn quả: Diện tích tăng nhanh từ 779,7 nghìn ha (năm 2010) lên 1.297,7 nghìn ha (năm 2024), mang lại hiệu quả kinh tế cao. Chủ yếu là chuối, nhãn, xoài, sầu riêng, vải thiều, cam, quýt,… Vùng chuyên canh lớn là Đồng bằng sông Cửu Long, Trung du và miền núi phía Bắc, Đông Nam Bộ,…",
+                        "Các cây trồng khác: rau, cây dược liệu phát triển ở một số địa phương như Lào Cai, Lai Châu, Tuyên Quang, Cao Bằng, Quảng Ngãi."
+                      ]
+                    },
+                    {
+                      "heading": "b. Chăn nuôi",
+                      "items": [
+                        "Chiếm tỉ trọng ngày càng cao trong cơ cấu giá trị sản xuất nông nghiệp.",
+                        "Ứng dụng nhiều thành tựu khoa học – công nghệ (lai tạo giống, hệ thống chuồng nuôi tự động,…) thúc đẩy kinh tế tuần hoàn trong chăn nuôi.",
+                        "Trâu: 2,0 triệu con (2024), chủ yếu ở Trung du và miền núi phía Bắc, Bắc Trung Bộ, Nam Trung Bộ.",
+                        "Bò: 6,2 triệu con (2024), chủ yếu ở các cao nguyên của Nam Trung Bộ (Duyên hải Nam Trung Bộ và Tây Nguyên), Trung du và miền núi phía Bắc, Bắc Trung Bộ,… Bò sữa nuôi nhiều ven các thành phố lớn.",
+                        "Lợn: 26,5 triệu con (2024), nuôi nhiều ở Trung du và miền núi phía Bắc, Đông Nam Bộ, Đồng bằng sông Hồng, Nam Trung Bộ (Duyên hải Nam Trung Bộ và Tây Nguyên),…",
+                        "Gia cầm: 584,1 triệu con, tổng đàn tăng nhanh, gà nuôi phổ biến ở khắp các tỉnh thành, vịt nuôi chủ yếu ở Đồng bằng sông Cửu Long."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Xu hướng phát triển nông nghiệp",
+              "items": [
+                "Phát triển cơ cấu cây trồng, vật nuôi gắn với lợi thế cạnh tranh và yêu cầu thị trường.",
+                "3 nhóm sản phẩm: Nhóm sản phẩm chủ lực quốc gia; Nhóm sản phẩm chủ lực cấp tỉnh; Nhóm sản phẩm đặc sản địa phương.",
+                "Phát triển nông nghiệp gắn liền với xây dựng các vùng sản xuất hàng hóa tập trung, quy mô lớn, đáp ứng yêu cầu thị trường, cung cấp nguyên liệu cho công nghiệp chế biến.",
+                "Tổ chức các khâu quan trọng nâng cao hiệu quả, đảm bảo phát triển bền vững. Nghiên cứu, chọn lọc, chuyển giao và ứng dụng giống cây trồng, vật nuôi.",
+                "Đổi mới phương thức quản lí, sử dụng hiệu quả vật tư nông nghiệp. Nâng cao trình độ cơ giới hóa, tự động hóa từ khâu sản xuất, bảo quản, chế biến theo chuỗi giá trị nông sản.",
+                "Tập trung xây dựng các vùng sản xuất chuyên canh, đáp ứng yêu cầu thị trường.",
+                "Đẩy mạnh hợp tác, liên kết, phát triển chuỗi giá trị, các mô hình nông nghiệp tiên tiến.",
+                "Ưu tiên phát triển công nghiệp chế biến, phát triển các mô hình nông nghiệp mới như nông nghiệp sinh thái, nông nghiệp xanh, nông nghiệp hữu cơ, nông nghiệp tuần hoàn, nông nghiệp thông minh, nông nghiệp công nghệ cao,…"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-13",
+          "lessonNumber": 13,
+          "title": "Bài 13. Vấn đề phát triển lâm nghiệp và thuỷ sản",
+          "isOptional": false,
+          "keywords": [
+            "lâm nghiệp",
+            "thủy sản",
+            "rừng trồng",
+            "khai thác gỗ",
+            "nuôi trồng thủy sản",
+            "khai thác hải sản",
+            "tôm",
+            "cá tra",
+            "ngư trường"
+          ],
+          "sections": [
+            {
+              "heading": "I. Lâm nghiệp",
+              "subSections": [
+                {
+                  "heading": "1. Thế mạnh và hạn chế đối với phát triển lâm nghiệp ở nước ta",
+                  "items": [
+                    "a. Điều kiện tự nhiên và tài nguyên thiên nhiên: Tài nguyên rừng đang trong giai đoạn phục hồi, tỉ lệ che phủ rừng xu hướng tăng, cao hơn mức trung bình thế giới là 31% (năm 2024). Khí hậu nhiệt đới ẩm gió mùa tạo sinh khối lớn, nhiều gỗ quý hiếm (trầm hương, cẩm lai, mun,…), phân hóa tạo hệ sinh thái rừng đa dạng. Địa hình và đất có ¾ diện tích đồi núi (chủ yếu đồi núi thấp), thuận lợi bảo vệ và trồng rừng; đồng bằng và ven biển có rừng tràm, rừng ngập mặn. Hạn chế: chất lượng rừng chưa cao; thiên tai và biến đổi khí hậu, nguy cơ cháy rừng.",
+                    "b. Điều kiện kinh tế - xã hội: Chính sách đầu tư và huy động nguồn lực xã hội, đóng cửa rừng, giao đất, giao rừng,… Nguồn lao động nhiều kinh nghiệm, trình độ ngày càng nâng cao. Ứng dụng khoa học – công nghệ nâng cao giá trị sản xuất. Sự phát triển của du lịch trải nghiệm tại vườn quốc gia, khu dự trữ sinh quyển thế giới,… góp phần giáo dục ý thức bảo vệ rừng. Hạn chế: lực lượng quản lí còn ít; máy móc, thiết bị khai thác, chế biến gỗ và lâm sản chậm cải tiến."
+                  ]
+                },
+                {
+                  "heading": "2. Tình hình phát triển, phân bố lâm nghiệp",
+                  "items": [
+                    "Năm 2024, giá trị sản xuất của lâm nghiệp khoảng 81,4 nghìn tỉ đồng, tăng 3,6 lần so với năm 2010.",
+                    "Ứng dụng khoa học – công nghệ vào trồng rừng, bảo vệ rừng (ảnh viễn thám, thiết bị bay không người lái…) và vào khai thác, chế biến lâm sản (tự động hóa, vật liệu mới).",
+                    "a. Trồng rừng, khoanh nuôi và bảo vệ rừng: Việt Nam có khoảng 4,7 triệu ha rừng (năm 2024) [lưu ý rà soát: tương ứng diện tích rừng trồng, tổng diện tích rừng ở Bài 28 là 14,87 triệu ha], chủ yếu là rừng làm nguyên liệu giấy, gỗ trụ mỏ, rừng thông nhựa, rừng phòng hộ. Năm 2024, cả nước trồng mới gần 0,3 triệu ha rừng, tập trung chủ yếu ở Quảng Ngãi, Nghệ An, Đà Nẵng, Quảng Trị, Gia Lai. Công tác bảo vệ rừng kết hợp phát triển du lịch sinh thái được quan tâm.",
+                    "b. Khai thác, chế biến gỗ và lâm sản: Năm 2024, nước ta khai thác khoảng 24,0 triệu m³ gỗ. Sản lượng tập trung chủ yếu ở Quảng Ngãi, Gia Lai, Nghệ An, Quảng Trị, Đà Nẵng (chiếm 44,6% cả nước). Các sản phẩm quan trọng là gỗ tròn, gỗ xẻ, gỗ dán,… Công nghiệp sản xuất giấy, bột giấy và bìa phát triển, cơ sở lớn như Vạn Điểm, Hải Tiến (TP. Hà Nội), Bãi Bằng (Phú Thọ),…"
+                  ]
+                },
+                {
+                  "heading": "3. Vấn đề quản lí và bảo vệ tài nguyên rừng",
+                  "items": [
+                    "Đẩy mạnh tuyên truyền, giáo dục về vai trò của rừng.",
+                    "Hoàn thiện cơ chế, chính sách quản lí, bảo vệ và phát triển rừng; đẩy mạnh xã hội hóa; nâng cao hiệu quả hoạt động của các công ty lâm nghiệp.",
+                    "Kiểm soát chặt chẽ các quy hoạch, dự án phát triển KT-XH có tác động tiêu cực đến diện tích, chất lượng rừng.",
+                    "Đẩy mạnh trồng rừng ngập mặn, rừng phòng hộ ven biển, ven sông, rừng đầu nguồn; trồng rừng mới, trồng lại rừng sau khai thác; khoanh nuôi, xúc tiến tái sinh phục hồi.",
+                    "Chủ động hợp tác, hội nhập quốc tế về quản lí, bảo vệ và phát triển rừng."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Thủy sản",
+              "subSections": [
+                {
+                  "heading": "1. Thế mạnh và hạn chế đối với phát triển ngành thủy sản",
+                  "items": [
+                    "a. Điều kiện tự nhiên và tài nguyên thiên nhiên: Vùng biển nhiệt đới rộng lớn, tổng trữ lượng hải sản khoảng 4 triệu tấn, cho phép khai thác tối đa khoảng 3 – 3,9 triệu tấn (2015 – 2021). Có hàng nghìn loài cá, hơn 1.600 loài giáp xác, hơn 2.500 loài nhuyễn thể, khoảng 600 loài rong biển,… Nhiều ngư trường lớn như Cà Mau – An Giang, Khánh Hòa – Lâm Đồng – TP. Hồ Chí Minh, Hải Phòng – Quảng Ninh, đặc khu Hoàng Sa – Trường Sa,… Dọc bờ biển có bãi triều, đầm, phá, rừng ngập mặn; nhiều đảo có rạn đá, vịnh tạo bãi cá đẻ; nhiều sông, suối, kênh, rạch, ao, hồ nuôi nước ngọt. Khí hậu nhiệt đới ẩm gió mùa giúp nuôi trồng năng suất cao, đánh bắt quanh năm. Hạn chế: một phần mặt nước ô nhiễm, suy thoái; hằng năm có 9 – 10 cơn bão, 30 – 35 đợt gió mùa Đông Bắc.",
+                    "b. Điều kiện kinh tế - xã hội: Dân số đông, thị trường tiêu thụ rộng, lao động có kinh nghiệm và được đào tạo đáp ứng tiêu chuẩn toàn cầu. Cơ sở vật chất – kĩ thuật, cầu cảng, chế biến, nuôi tôm công nghệ cao, hiện đại hóa tàu thuyền phát triển. Thị trường xuất khẩu mở rộng sang châu Âu, Hoa Kỳ, Nhật Bản, Trung Quốc,… Chính sách phát triển gắn với bảo vệ nguồn lợi và giữ vững chủ quyền biển đảo. Hạn chế: đội ngũ tàu thuyền và phương tiện còn hạn chế, hệ thống cảng cá chưa được đầu tư đúng mức, thị trường nhiều biến động."
+                  ]
+                },
+                {
+                  "heading": "2. Tình hình phát triển và phân bố ngành thủy sản",
+                  "items": [
+                    "a. Chuyển dịch cơ cấu: Phát triển hiệu quả, bền vững, giảm dần tỉ trọng giá trị và sản lượng từ khai thác, tăng tỉ trọng giá trị và sản lượng từ nuôi trồng. Nuôi cá tra bền vững; nuôi tôm quy mô lớn ứng dụng công nghệ cao, an toàn sinh học, chế biến sâu. Khai thác tăng cường vùng khơi hiệu quả, bền vững.",
+                    "b. Tình hình phát triển và phân bố: Giá trị sản xuất ngành thủy sản chiếm khoảng 30,0% tổng giá trị sản xuất ngành nông nghiệp, lâm nghiệp, thủy sản (2024).",
+                    "Khai thác thủy sản: Sản lượng tăng liên tục (từ 2021 đến nay không ổn định), trong đó sản lượng cá biển khai thác là 2,8 triệu tấn (năm 2024). Đẩy mạnh khai thác xa bờ, hiện đại hóa đội tàu, truy xuất nguồn gốc, tiêu chuẩn quốc tế. Các tỉnh dẫn đầu: An Giang, Cà Mau, TP. Hồ Chí Minh, Vĩnh Long, Gia Lai, Quảng Ngãi,…",
+                    "Nuôi trồng thủy sản: Sản lượng tăng nhanh, quan trọng nhất là cá và tôm. Nghề nuôi tôm đạt khoảng 1,3 triệu tấn (năm 2024), ĐBSCL là vùng nuôi tôm lớn nhất cả nước (chủ yếu tôm thẻ và tôm sú); Cà Mau, Vĩnh Long, TP. Cần Thơ có sản lượng tôm nuôi cao nhất cả nước. Nghề nuôi cá đạt 3,8 triệu tấn (năm 2024), tập trung chủ yếu ở ĐBSCL và ĐBSH; An Giang, Đồng Tháp, Cần Thơ có sản lượng cá nuôi dẫn đầu cả nước."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-14",
+          "lessonNumber": 14,
+          "title": "Bài 14. Tổ chức lãnh thổ nông nghiệp",
+          "isOptional": false,
+          "keywords": [
+            "trang trại",
+            "26 111",
+            "vùng chuyên canh",
+            "khu nông nghiệp công nghệ cao",
+            "22 khu",
+            "quy hoạch 2030"
+          ],
+          "sections": [
+            {
+              "heading": "I. Trang trại",
+              "items": [
+                "1. Vai trò: Là khu vực đất đai có diện tích tương đối lớn, thuộc quyền sử dụng của cá nhân, tổ chức cho mục đích sản xuất nông nghiệp hoặc chuyên ngành tổng hợp, đảm bảo đầy đủ tiêu chí do Nhà nước quy định. Góp phần khai thác hiệu quả lợi thế về vị trí địa lí, tự nhiên, dân cư – xã hội; khai thác đất trống, đồi núi trọc, đất bị hoang mạc hóa; thúc đẩy sản xuất hàng hóa, quy hoạch vùng chuyên canh.",
+                "2. Tình hình phát triển và phân bố: Năm 2024, nước ta có 26.111 trang trại, trong đó trang trại trồng trọt chiếm 30,8%, trang trại chăn nuôi chiếm 54,6%, trang trại nuôi trồng thủy sản chiếm 11,4%. Lao động chủ yếu là chủ trang trại, thành viên gia đình, một số thuê lao động bên ngoài. Phân bố rộng khắp, chủ yếu ở Đồng bằng sông Hồng, Đồng bằng sông Cửu Long, Đông Nam Bộ.",
+                "3. Xu hướng phát triển: Phát triển trang trại hữu cơ, ứng dụng công nghệ cao, chuyển đổi số, nâng cao năng suất, chất lượng, đảm bảo môi trường và chứng nhận an toàn."
+              ]
+            },
+            {
+              "heading": "II. Vùng chuyên canh",
+              "items": [
+                "1. Vai trò: Là vùng tập trung phát triển một hoặc một số loại cây trồng gắn với tài nguyên thiên nhiên (đất đai, khí hậu,…) nhằm nâng cao năng suất, chất lượng, đáp ứng nguyên liệu cho công nghiệp chế biến và tạo khối lượng hàng hóa lớn. Góp phần khai thác điều kiện sinh thái nông nghiệp; thúc đẩy nông nghiệp hàng hóa và xuất khẩu; tạo nguyên liệu tập trung cho chế biến; giải quyết việc làm; áp dụng tiến bộ KH-CN.",
+                "2. Tình hình phát triển và phân bố:",
+                "3. Xu hướng phát triển: Gắn với công nghiệp chế biến, chuyển giao KH-CN, ứng dụng CNTT quản lí vùng nguyên liệu phục vụ truy xuất nguồn gốc, đảm bảo chất lượng đáp ứng thị trường trong nước và xuất khẩu."
+              ],
+              "subItems": [
+                {
+                  "label": "Các vùng chuyên canh chủ yếu",
+                  "points": [
+                    "Vùng chuyên canh cây công nghiệp: Đông Nam Bộ và Nam Trung Bộ (địa hình bán bình nguyên và cao nguyên, đất đỏ badan, khí hậu phân hóa mưa – khô rõ rệt) phát triển cà phê, chè, cao su, hồ tiêu,…",
+                    "Vùng chuyên canh cây lương thực, thực phẩm: ĐB sông Hồng và ĐB sông Cửu Long (địa hình đồng bằng, đất phù sa) phát triển lúa gạo, rau đậu,…",
+                    "Vùng chuyên canh cây ăn quả: Trung du và miền núi phía Bắc (vải thiều, cam, đào, lê, mận,…), Nam Trung Bộ (bơ, chuối,…), Đông Nam Bộ (bưởi, cam, sầu riêng,…), ĐB sông Cửu Long (xoài, thanh long,…).",
+                    "Vùng chuyên canh nuôi trồng thủy sản: phát triển mạnh ở ĐB sông Cửu Long với tôm, cua, cá,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Khu nông nghiệp công nghệ cao",
+              "items": [
+                "1. Quan niệm: Là khu công nghệ cao tập trung thực hiện hoạt động ứng dụng thành tựu nghiên cứu và phát triển công nghệ cao vào lĩnh vực nông nghiệp. Nhiệm vụ: nghiên cứu ứng dụng, thử nghiệm, trình diễn mô hình; liên kết nghiên cứu – ứng dụng – sản xuất; đào tạo nhân lực và thu hút đầu tư; tổ chức hội chợ, triển lãm, trình diễn sản phẩm.",
+                "2. Nhiệm vụ phát triển công nghệ cao trong nông nghiệp: Chọn tạo, nhân giống cây trồng, vật nuôi năng suất/chất lượng cao, phòng trừ dịch bệnh; trồng trọt, chăn nuôi hiệu quả cao, bảo quản, chế biến; tạo vật tư, máy móc, thiết bị nông nghiệp; phát triển doanh nghiệp và dịch vụ công nghệ cao phục vụ nông nghiệp.",
+                "3. Thực trạng phát triển ở Việt Nam: Theo quy hoạch cả nước tính đến năm 2030 có 22 khu nông nghiệp ứng dụng công nghệ cao. Tính đến năm 2023, đã đi vào hoạt động tại Hà Nội, TP Hồ Chí Minh, Đà Nẵng, Cần Thơ, Thanh Hóa,... với khoảng 290 doanh nghiệp, 2.000 hợp tác xã nông nghiệp ứng dụng công nghệ cao, thông minh hoạt động và đóng góp vào tăng trưởng GDP toàn ngành Nông nghiệp là 3,83%."
+              ],
+              "tables": [
+                {
+                  "id": "bang-22-khu-nn-cnc",
+                  "title": "Danh mục 22 khu nông nghiệp ứng dụng công nghệ cao quy hoạch đến năm 2020, định hướng đến năm 2030",
+                  "columns": [
+                    "TT",
+                    "Tên",
+                    "Diện tích (ha)",
+                    "Địa điểm",
+                    "Lĩnh vực ứng dụng công nghệ cao",
+                    "Phân kỳ"
+                  ],
+                  "rows": [
+                    {
+                      "TT": 1,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Thái Nguyên",
+                      "Diện tích (ha)": "300,0",
+                      "Địa điểm": "Tỉnh Thái Nguyên",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, nấm, chè, cây lâm nghiệp); Chăn nuôi (bò thịt, gia cầm); Thủy sản (cá nước ngọt); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 2,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Quảng Ninh",
+                      "Diện tích (ha)": "106,0",
+                      "Địa điểm": "Tỉnh Quảng Ninh",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm rau, hoa, nấm, cây ăn quả, cây cảnh, cây lâm nghiệp); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 3,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Thanh Hóa",
+                      "Diện tích (ha)": "200,0",
+                      "Địa điểm": "Tỉnh Thanh Hóa",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, mía đường, cây lâm nghiệp); Chăn nuôi (bò thịt, lợn, gia cầm); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 4,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Khánh Hòa",
+                      "Diện tích (ha)": "65,9",
+                      "Địa điểm": "Tỉnh Khánh Hòa",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm lúa, ngô, rau, hoa, mía, điều, xoài); Chăn nuôi (giống lợn); Thủy sản (cá nước ngọt).",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 5,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Lâm Đồng",
+                      "Diện tích (ha)": "221,0",
+                      "Địa điểm": "Tỉnh Lâm Đồng",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa chất lượng cao, cây ăn quả ôn đới, ngô, cà phê, hồ tiêu, chè, cây dược liệu, cây lâm nghiệp); Chăn nuôi (bò thịt, bò sữa); Thủy sản (cá nước lạnh); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 6,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Phú Yên (tỉnh Đắk Lắk)",
+                      "Diện tích (ha)": "460,0",
+                      "Địa điểm": "Tỉnh Đắk Lắk",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, lúa, mía, cây ăn quả đặc sản, cây lâm nghiệp); Chăn nuôi (bò thịt, lợn thịt, gia cầm siêu thịt, siêu trứng); Thủy sản (nước ngọt, nước mặn); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 7,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Thành phố Hồ Chí Minh",
+                      "Diện tích (ha)": "88,2",
+                      "Địa điểm": "Thành phố Hồ Chí Minh",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm rau, hoa quả); Thủy sản (cá cảnh).",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 8,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Bình Dương (Thuộc TP Hồ Chí Minh)",
+                      "Diện tích (ha)": "412,0",
+                      "Địa điểm": "Thành phố Hồ Chí Minh",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, nấm, cà phê, cao su, hồ tiêu, điều, mía, cây dược liệu); Chăn nuôi (bò thịt, bò sữa, lợn thịt, gia cầm); Thủy sản (cá cảnh); Bảo quản chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 9,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Hậu Giang (Thuộc TP Cần Thơ)",
+                      "Diện tích (ha)": "415",
+                      "Địa điểm": "Thành phố Cần Thơ",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, lúa đặc sản, cây ăn quả đặc sản, phân bón vi sinh, nấm ăn và nấm dược liệu); Chăn nuôi (lợn thịt, gia cầm siêu thịt, siêu trứng); Thủy sản (nước ngọt, nước mặn); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 10,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Cần Thơ",
+                      "Diện tích (ha)": "244,0",
+                      "Địa điểm": "Thành phố Cần Thơ",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, lúa chất lượng cao, cây ăn quả đặc sản); Chăn nuôi (lợn, gà, vịt); Thủy sản (cá nước ngọt, tôm nước lợ); Bảo quản chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2020
+                    },
+                    {
+                      "TT": 11,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Hà Nội",
+                      "Diện tích (ha)": "96,6",
+                      "Địa điểm": "Thành phố Hà Nội",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, cây cảnh); Thủy sản (cá nước ngọt).",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 12,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Lào Cai",
+                      "Diện tích (ha)": "200,0",
+                      "Địa điểm": "Tỉnh Lào Cai",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm chè, rau, hoa, cây ăn quả ôn đới, cây dược liệu); Thủy sản (cá nước lạnh); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 13,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Phú Thọ",
+                      "Diện tích (ha)": "300,0",
+                      "Địa điểm": "Tỉnh Phú Thọ",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm lúa chất lượng cao, nấm, rau, hoa, chè, cây ăn quả); Chăn nuôi (bò thịt, gia cầm); Thủy sản (cá nước ngọt); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 14,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Sơn La",
+                      "Diện tích (ha)": "200,0",
+                      "Địa điểm": "Tỉnh Sơn La",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, chè, cây ăn quả ôn đới); Chăn nuôi (bò sữa, bò thịt); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 15,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Nam Định",
+                      "Diện tích (ha)": "200,0",
+                      "Địa điểm": "Tỉnh Ninh Bình",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm rau, hoa, giống lúa và lúa gạo chất lượng cao); Chăn nuôi (lợn và gia cầm chất lượng cao); Thủy sản (thủy sản nước lợ, mặn); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 16,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Hải Phòng",
+                      "Diện tích (ha)": "200,0",
+                      "Địa điểm": "Thành phố Hải Phòng",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, nấm, cây ăn quả); Chăn nuôi (lợn, gia cầm); Thủy sản (giống và sản phẩm thủy sản nước lợ, nước mặn); Chế phẩm sinh học; Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 17,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Nghệ An",
+                      "Diện tích (ha)": "200,0",
+                      "Địa điểm": "Tỉnh Nghệ An",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm rau, hoa, lạc, cam, bưởi, cây thức ăn chăn nuôi); Chăn nuôi (bò thịt, bò sữa, gia cầm); Thủy sản (cá nước ngọt); Bảo quản, chế biến sản phẩm nông nghiệp.",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 18,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Hà Tĩnh",
+                      "Diện tích (ha)": "140,0",
+                      "Địa điểm": "Tỉnh Hà Tĩnh",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm rau, hoa, nấm, cây ăn quả); Chăn nuôi (bò thịt, gia cầm); Thủy sản (cá nước ngọt).",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 19,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Quảng Ngãi",
+                      "Diện tích (ha)": "190,0",
+                      "Địa điểm": "Tỉnh Quảng Ngãi",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (rau, hoa, nấm); Thủy sản (cá nước ngọt).",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 20,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao ĐắkNông",
+                      "Diện tích (ha)": "120,0",
+                      "Địa điểm": "Tỉnh Lâm Đồng",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống và sản phẩm hoa, rau, nấm ăn, nấm dược liệu, cây ăn quả, cà phê, hồ tiêu, mắc ca); Thủy sản (cá nước ngọt).",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 21,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Bà Rịa - Vũng Tàu",
+                      "Diện tích (ha)": "150,0",
+                      "Địa điểm": "Thành phố Hồ Chí Minh",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (giống rau, hoa, cây cảnh, cây ăn quả đặc sản, lúa đặc sản, hồ tiêu, ca cao, cây lâm nghiệp, cây dược liệu); Chăn nuôi (giống lợn, gia cầm, bò thịt).",
+                      "Phân kỳ": 2030
+                    },
+                    {
+                      "TT": 22,
+                      "Tên": "Khu nông nghiệp ứng dụng công nghệ cao Tiền Giang",
+                      "Diện tích (ha)": "200,0",
+                      "Địa điểm": "Tỉnh Đồng Tháp",
+                      "Lĩnh vực ứng dụng công nghệ cao": "Trồng trọt (cây ăn quả, rau, hoa, cây cảnh); Chăn nuôi (lợn, gia cầm); Thủy sản (thủy sản nước ngọt); Sản xuất phân bón, thuốc và chế phẩm sinh học phục vụ sản xuất nông nghiệp.",
+                      "Phân kỳ": 2030
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-16",
+          "lessonNumber": 16,
+          "title": "Bài 16. Chuyển dịch cơ cấu công nghiệp",
+          "isOptional": false,
+          "keywords": [
+            "cơ cấu công nghiệp",
+            "34 ngành cấp 2",
+            "công nghiệp nền tảng",
+            "thành phần kinh tế",
+            "lãnh thổ công nghiệp",
+            "khu công nghệ cao"
+          ],
+          "sections": [
+            {
+              "heading": "I. Chuyển dịch cơ cấu công nghiệp theo ngành",
+              "items": [
+                "Tương đối đa dạng, dựa vào tính chất tác động đến đối tượng lao động chia thành 4 nhóm với 34 ngành CN cấp 2 (như CN chế biến, CN khai thác...).",
+                "Chuyển dịch theo hướng tích cực phù hợp với quá trình CNH, HĐH đất nước; đảm bảo phát triển bền vững; đáp ứng yêu cầu thị trường trong nước, khu vực và thế giới.",
+                "Tăng tỉ trọng những ngành gắn với các sản phẩm cao cấp, có chất lượng, khả năng cạnh tranh về giá cả.",
+                "Cơ cấu lại theo hướng nâng cao trình độ công nghệ; đẩy mạnh chuyển đổi số; tập trung phát triển những ngành công nghiệp nền tảng (cơ khí, chế tạo, công nghiệp hỗ trợ); ưu tiên công nghiệp công nghệ cao, thân thiện môi trường."
+              ]
+            },
+            {
+              "heading": "II. Chuyển dịch cơ cấu công nghiệp theo thành phần kinh tế",
+              "items": [
+                "Tỉ trọng giá trị sản xuất của thành phần kinh tế Nhà nước giảm song vẫn giữ vai trò chủ đạo trong một số ngành công nghiệp then chốt.",
+                "Tỉ trọng giá trị sản xuất của thành phần kinh tế ngoài Nhà nước và thành phần kinh tế có vốn đầu tư nước ngoài ngày càng tăng, trong đó kinh tế tư nhân là một động lực quan trọng cho sự phát triển.",
+                "Giải thích: do việc đẩy mạnh cơ cấu lại doanh nghiệp nhà nước, cùng chính sách mở cửa, hội nhập."
+              ]
+            },
+            {
+              "heading": "III. Chuyển dịch cơ cấu công nghiệp theo lãnh thổ",
+              "items": [
+                "Nhằm khai thác hiệu quả thế mạnh từng vùng, tăng cường liên kết hợp tác trong phát triển, phù hợp xu hướng hội nhập quốc tế.",
+                "Các khu vực sản xuất công nghiệp tập trung cao thường có vị trí địa lý, điều kiện tự nhiên/tài nguyên thuận lợi, lao động dồi dào có tay nghề, cơ sở hạ tầng hiện đại, thị trường rộng lớn.",
+                "Hình thành nhiều khu công nghiệp, khu chế xuất, khu công nghệ cao, các trung tâm công nghiệp,… Tập trung ở Đông Nam Bộ và Đồng bằng sông Hồng.",
+                "Khu công nghệ cao hình thành từ những năm 90, như khu công nghệ cao Hòa Lạc, khu công nghệ cao TP HCM, khu công nghệ cao TP Đà Nẵng, khu công nghệ cao sinh học Đồng Nai, chủ yếu ven đô thị lớn."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-17",
+          "lessonNumber": 17,
+          "title": "Bài 17. Một số ngành công nghiệp",
+          "isOptional": false,
+          "keywords": [
+            "than",
+            "dầu khí",
+            "điện lực",
+            "325 tỉ kWh",
+            "điện tử máy vi tính",
+            "chế biến thực phẩm",
+            "đồ uống",
+            "dệt may",
+            "giày dép"
+          ],
+          "sections": [
+            {
+              "heading": "I. Công nghiệp khai thác than, dầu, khí",
+              "subSections": [
+                {
+                  "heading": "1. Công nghiệp khai thác than",
+                  "items": [
+                    "Có trữ lượng than lớn 45,3 triệu tấn (2024) [lưu ý rà soát: có thể là sản lượng khai thác năm 2024], nhiều loại than (than đá, than nâu, than bùn,…).",
+                    "Xuất hiện từ sớm, sản lượng xu hướng tăng, cung cấp nhiên liệu cho nhà máy nhiệt điện, luyện kim, xuất khẩu.",
+                    "Công nghệ khai thác ngày càng tiên tiến (cơ giới hóa, tự động hóa).",
+                    "Than đá sản lượng lớn nhất, giá trị kinh tế cao, chủ yếu ở Quảng Ninh, Thái Nguyên, Sơn La, TP Đà Nẵng. Than nâu (ĐBSH) và than bùn (ĐBSCL) sản lượng khai thác không nhiều."
+                  ]
+                },
+                {
+                  "heading": "2. Công nghiệp khai thác dầu, khí",
+                  "items": [
+                    "Tiềm năng lớn, trữ lượng ước tính khoảng vài tỉ tấn dầu và hàng trăm tỉ m³ khí.",
+                    "Dầu thô khai thác năm 2024 đạt 8,1 triệu tấn. Phục vụ xuất khẩu, lọc hóa dầu: Nhà máy lọc hóa dầu Dung Quất (Quảng Ngãi), Nghi Sơn (Thanh Hóa), Long Sơn (TP Hồ Chí Minh).",
+                    "Sản lượng khai thác khí tự nhiên 6,35 tỉ m³ (2024).",
+                    "Áp dụng công nghệ tiên tiến trong thăm dò, khai thác và chế biến.",
+                    "Phân bố tại các bể trầm tích chứa dầu ở thềm lục địa, chủ yếu là bể Cửu Long và bể Nam Côn Sơn. Các mỏ dầu đang khai thác: Bạch Hổ, Rồng, Rạng Đông, Hồng Ngọc; các mỏ khí: Lan Đỏ, Lan Tây,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Công nghiệp sản xuất điện",
+              "items": [
+                "Tiềm năng đa dạng: thủy điện (hệ thống sông Hồng, Sê San, Đồng Nai,…), nhiệt điện (than, dầu mỏ, khí tự nhiên), năng lượng tái tạo (gió, mặt trời).",
+                "Phát triển mạnh, sản lượng điện tăng nhanh, đạt 325 tỉ kWh (năm 2025).",
+                "Thủy điện chiếm 28,4% (2024): Sơn La (2.400 MW), Hòa Bình (1.920 MW), Lai Châu (1.200 MW).",
+                "Nhiệt điện chiếm 43,5% (2024): nhiệt điện than Duyên Hải 1 (1.245 MW), Vũng Áng 1 (1.200 MW), Hải Phòng (1.200 MW), Quảng Ninh (1.200 MW); nhiệt điện khí Phú Mỹ 1 (1.140 MW), Nhơn Trạch 2 (750 MW), Cà Mau 1 (771 MW),…",
+                "Năng lượng tái tạo chiếm 26,9% (2024): điện gió công suất lớn ở Đắk Lắk, Khánh Hòa,…; điện mặt trời công suất lớn ở Đắk Lắk, Khánh Hòa, Vĩnh Long...",
+                "2 hệ thống lưới điện chính: 500 kV (tuyến chính từ Lai Châu đến Cần Thơ) và 220 kV (kết nối hầu hết các tỉnh trong nước)."
+              ]
+            },
+            {
+              "heading": "III. Công nghiệp sản xuất sản phẩm điện tử, máy vi tính",
+              "items": [
+                "Điều kiện thuận lợi: lao động trẻ, trình độ nâng cao, KH-CN, chính sách phát triển, hội nhập.",
+                "Là ngành công nghiệp trẻ, phát triển mạnh từ năm 2000 trở lại đây.",
+                "Sản phẩm đa dạng: linh kiện điện tử, thiết bị truyền thông, điện tử dân dụng, thiết bị và dụng cụ quang học, máy vi tính và thiết bị ngoại vi,…",
+                "Phân bố chủ yếu ở các đô thị lớn như TP Hà Nội, TP Hải Phòng, Đà Nẵng, TP Hồ Chí Minh, TP Cần Thơ,… Hiện nay thu hút doanh nghiệp nước ngoài ở Bắc Ninh, Thái Nguyên, Đồng Nai."
+              ]
+            },
+            {
+              "heading": "IV. Công nghiệp sản xuất, chế biến thực phẩm",
+              "items": [
+                "Phát triển thuận lợi nhờ nguồn nguyên liệu phong phú, lao động dồi dào, thị trường rộng lớn. Hình thành và phát triển mạnh từ cuối thế kỉ XIX.",
+                "Sản phẩm đa dạng, ứng dụng tự động hóa dây chuyền sản xuất,…",
+                "Phân bố rộng khắp cả nước, tập trung gần nguồn nguyên liệu hoặc thị trường lớn: Hà Nội, Hải Phòng, Đà Nẵng, Khánh Hòa, TP Hồ Chí Minh, Cần Thơ, An Giang."
+              ]
+            },
+            {
+              "heading": "V. Công nghiệp sản xuất đồ uống",
+              "items": [
+                "Nguồn nông sản dồi dào, nhiều điểm nước khoáng chất lượng tốt, nhu cầu tiêu thụ tăng.",
+                "Cơ cấu sản phẩm đa dạng (nước tinh khiết, nước khoáng, bia,…), nhiều sản phẩm do các tập đoàn lớn trên thế giới sản xuất.",
+                "Ứng dụng tự động hóa, công nghệ lên men, công nghệ vi sóng trong tiệt trùng thực phẩm,…",
+                "Phân bố ở các đô thị (đặc biệt thành phố lớn) và gần nguồn nước khoáng."
+              ]
+            },
+            {
+              "heading": "VI. Công nghiệp dệt, may",
+              "items": [
+                "Điều kiện: lao động dồi dào, thị trường rộng lớn, nguyên liệu trong nước phong phú.",
+                "Hình thành từ sớm vào khoảng thế kỉ XIX với một số nhà máy dệt ở Nam Định, Hà Nội, TP.HCM.",
+                "Sản phẩm đa dạng, triển khai tự động hóa dây chuyền sản xuất.",
+                "Phân bố ở Hà Nội, Hải Phòng, Đà Nẵng, TP Hồ Chí Minh, Hưng Yên, Cần Thơ."
+              ]
+            },
+            {
+              "heading": "VII. Công nghiệp giày, dép",
+              "items": [
+                "Phát triển khá nhanh, sản lượng có vị trí cao trên thế giới.",
+                "Sản phẩm đa dạng: giày dép da, giày vải, giày thể thao,…",
+                "Các công ty lớn từng bước đưa rô-bốt và công nghệ in 3D vào sản xuất.",
+                "Phân bố cả nước, đặc biệt ở các thành phố lớn như Hà Nội, TP. Hồ Chí Minh, Cần Thơ,…"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-18",
+          "lessonNumber": 18,
+          "title": "Bài 18. Tổ chức lãnh thổ công nghiệp",
+          "isOptional": false,
+          "keywords": [
+            "khu công nghiệp",
+            "304 khu công nghiệp",
+            "khu công nghệ cao",
+            "5 khu công nghệ cao",
+            "Hòa Lạc"
+          ],
+          "sections": [
+            {
+              "heading": "I. Khu công nghiệp",
+              "items": [
+                "1. Vai trò: Thu hút vốn đầu tư trong và ngoài nước; thúc đẩy chuyển giao công nghệ hiện đại; giải quyết việc làm, nâng cao chất lượng lao động; tạo nguồn hàng tiêu dùng và xuất khẩu; đẩy nhanh CNH, HĐH đất nước.",
+                "2. Đặc điểm: Có ranh giới rõ ràng, quy mô hàng chục đến hàng nghìn ha; loại hình đa dạng (hỗ trợ, chuyên ngành, sinh thái, công nghệ cao); sử dụng chung hạ tầng, hợp tác sản xuất cao; ứng dụng KH-CN mạnh mẽ.",
+                "Phát triển: đến 2024, cả nước có 304 khu công nghiệp đã hoạt động, từng bước chuyển đổi theo hướng phát triển bền vững và tăng trưởng xanh.",
+                "Phân bố: gần cảng biển, đường giao thông lớn, nguồn nguyên liệu, lao động, ngoại vi thành phố lớn; nhiều nhất là Đồng bằng sông Hồng, Đông Nam Bộ."
+              ]
+            },
+            {
+              "heading": "II. Khu công nghệ cao",
+              "items": [
+                "1. Vai trò: Thúc đẩy và liên kết nghiên cứu, ứng dụng, phát triển công nghệ cao; đào tạo nhân lực công nghệ cao; thu hút nguồn lực trong và ngoài nước.",
+                "2. Đặc điểm: Ranh giới rõ ràng, quy mô thích hợp; thuận lợi giao thông và liên kết cơ sở nghiên cứu, đào tạo; hạ tầng kĩ thuật/dịch vụ đồng bộ (ươm tạo, sản xuất thử nghiệm); nhân lực và quản lí chuyên nghiệp; tập trung CNTT, công nghệ sinh học, vật liệu mới, tự động hóa,…; sản phẩm giá trị gia tăng cao, cạnh tranh cao.",
+                "Phát triển và phân bố: năm 2024, nước ta có 5 khu công nghệ cao: Hòa Lạc (Hà Nội), TP Hồ Chí Minh, Đà Nẵng, công nghệ sinh học Đồng Nai và khu công nghệ cao sinh học Hà Nội."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-20",
+          "lessonNumber": 20,
+          "title": "Bài 20. Vai trò và các nhân tố ảnh hưởng đến sự phát triển ngành dịch vụ",
+          "isOptional": false,
+          "keywords": [
+            "dịch vụ",
+            "42,4% GDP",
+            "38,2% lao động",
+            "nhân tố ảnh hưởng",
+            "du lịch nghỉ dưỡng",
+            "du lịch sinh thái"
+          ],
+          "sections": [
+            {
+              "heading": "I. Vai trò của ngành dịch vụ",
+              "items": [
+                "Khai thác và sử dụng hiệu quả các nguồn lực, tăng cường liên kết giữa các ngành kinh tế, các vùng lãnh thổ và hội nhập quốc tế.",
+                "Thúc đẩy sự phát triển và phân bố các ngành kinh tế khác.",
+                "Góp phần đẩy nhanh tăng trưởng kinh tế, thúc đẩy CNH, HĐH.",
+                "Năm 2024, ngành dịch vụ đóng góp 42,4% GDP cả nước và cơ cấu lao động ngành dịch vụ chiếm 38,2%.",
+                "Tạo việc làm, nâng cao thu nhập, nâng cao đời sống văn hóa, văn minh cho người dân."
+              ]
+            },
+            {
+              "heading": "II. Các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ ở nước ta",
+              "items": [
+                "1. Vị trí địa lí: Nằm gần trung tâm Đông Nam Á, trên đường hàng hải và hàng không quốc tế, giao thoa nhiều nền văn hóa,… thuận lợi phát triển dịch vụ.",
+                "2. Điều kiện kinh tế - xã hội (quyết định): Vùng trình độ phát triển cao, dân đông => dịch vụ phát triển mạnh, mạng lưới dày đặc (TP Hà Nội, TP HCM). Lịch sử - văn hóa lâu đời, bản sắc dân tộc đa dạng thuận lợi phát triển du lịch. Cơ sở hạ tầng, vật chất – kĩ thuật đồng bộ và KH-CN thúc đẩy phát triển, phân bố và liên kết ngành. Chính sách CNH, HĐH, phát triển KCN/KCNC, chiến lược tổng thể ngành dịch vụ định hướng GTVT, bưu chính viễn thông, thương mại, du lịch,…",
+                "3. Điều kiện tự nhiên và tài nguyên thiên nhiên: Địa hình cao, khí hậu mát mẻ (Sa Pa, Bà Nà, Đà Lạt,…) phát triển du lịch nghỉ dưỡng. Sông ngòi dày đặc (ĐBSCL) phát triển GTVT đường sông. Nguồn nước khoáng (Kim Bôi, Hội Vân, Bình Châu,…) phát triển du lịch chăm sóc sức khỏe. Các vườn quốc gia (Cúc Phương, Bạch Mã, Côn Đảo,…) phát triển du lịch sinh thái."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-21",
+          "lessonNumber": 21,
+          "title": "Bài 21. Giao thông vận tải và bưu chính viễn thông",
+          "isOptional": false,
+          "keywords": [
+            "giao thông vận tải",
+            "đường bộ",
+            "đường sắt",
+            "34 cảng biển",
+            "22 cảng hàng không",
+            "bưu chính",
+            "viễn thông",
+            "VINASAT"
+          ],
+          "sections": [
+            {
+              "heading": "I. Giao thông vận tải",
+              "summary": "Có nhiều loại hình, số lượt hành khách và khối lượng hàng hóa xu hướng tăng; GTVT đường bộ có khối lượng vận chuyển lớn nhất. Khu vực đồng bằng, ven biển và đô thị có mật độ cao hơn.",
+              "subSections": [
+                {
+                  "heading": "1. Đường bộ (đường ô tô)",
+                  "items": [
+                    "Cơ sở hạ tầng nâng cấp, mở rộng, ứng dụng KH-CN tiên tiến.",
+                    "Trục Bắc – Nam: quốc lộ 1, đường Hồ Chí Minh, cao tốc Bắc – Nam, các tuyến cao tốc khác, đường ven biển. Trục Đông – Tây: quốc lộ 8, 9, 19,… Kết nối hệ thống đường bộ xuyên Á (Trung Quốc, Lào, Cam-pu-chia).",
+                    "2 đầu mối giao thông quan trọng: TP Hà Nội và TP Hồ Chí Minh."
+                  ]
+                },
+                {
+                  "heading": "2. Đường sắt",
+                  "items": [
+                    "Hình thành từ cuối thế kỉ XIX. Trục chính: Hà Nội – TP Hồ Chí Minh, Hà Nội – Lào Cai, Hà Nội – Lạng Sơn,…",
+                    "Kết nối với Trung Quốc qua tuyến liên vận Hà Nội – Đồng Đăng và Hà Nội – Lào Cai.",
+                    "Đang cải tạo, nâng cấp; phát triển đường sắt đô thị (Cát Linh – Hà Đông)."
+                  ]
+                },
+                {
+                  "heading": "3. Đường thủy nội địa",
+                  "items": [
+                    "Có khoảng 300 cảng thủy nội địa (2025).",
+                    "Tập trung ở hệ thống sông Hồng, sông Thái Bình (miền Bắc); sông Đồng Nai, sông Mê Công (miền Nam); các tuyến nội địa trong tỉnh (miền Trung).",
+                    "Tuyến chủ yếu: Hải Phòng – Việt Trì, Hải Phòng – Quảng Ninh, TP Hồ Chí Minh – Bà Rịa – Vũng Tàu – Cần Thơ,…"
+                  ]
+                },
+                {
+                  "heading": "4. Đường biển",
+                  "items": [
+                    "Có 34 cảng biển với 296 bến cảng (2025). Cảng quan trọng tiếp nhận tàu trọng tải lớn: Hải Phòng, Đà Nẵng, Bà Rịa – Vũng Tàu, TP Hồ Chí Minh,…",
+                    "Tuyến nội địa Bắc - Nam như Hải Phòng – TP HCM; tuyến quốc tế TP HCM – Hồng Công, Hải Phòng – Tokyo…; quy hoạch bến cảng trung chuyển quốc tế tại Khu kinh tế Vân Phong (Khánh Hòa)."
+                  ]
+                },
+                {
+                  "heading": "5. Đường hàng không",
+                  "items": [
+                    "Đến 2024, Việt Nam có 22 cảng hàng không, trong đó có 11 cảng quốc tế.",
+                    "Đang xây dựng cảng hàng không quốc tế Long Thành.",
+                    "Một số cảng năng lực vận tải lớn: Nội Bài, Đà Nẵng, Tân Sơn Nhất."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Bưu chính viễn thông",
+              "subSections": [
+                {
+                  "heading": "1. Bưu chính",
+                  "items": [
+                    "Đáp ứng nhu cầu vận chuyển thư tín, bưu phẩm, bưu kiện, hàng hóa.",
+                    "Năm 2021, cả nước có hơn 60 bưu cục cấp 1 (tỉnh, thành phố), hơn 700 bưu cục cấp 2 (quận, huyện), hơn 8.000 bưu điện – văn hóa xã,…",
+                    "Ứng dụng KH-CN nên dịch vụ ngày càng nhanh chóng, chính xác, hiệu quả."
+                  ]
+                },
+                {
+                  "heading": "2. Viễn thông",
+                  "items": [
+                    "Dịch vụ đa dạng: thoại, truyền số liệu, truyền hình, hội nghị truyền hình, internet,…",
+                    "Tốc độ phát triển và ứng dụng internet nhanh trên thế giới; mạng băng rộng di động phát triển; cáp quang phủ khắp cả nước.",
+                    "Có 7 tuyến cáp quang biển kết nối thế giới (2021); hệ thống vệ tinh VINASAT-1, VINASAT-2 phủ sóng toàn bộ Việt Nam và nhiều nước khu vực.",
+                    "Tập trung cao ở các đô thị lớn: Hà Nội, Đà Nẵng, TP Hồ Chí Minh,…"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-22",
+          "lessonNumber": 22,
+          "title": "Bài 22. Thương mại và du lịch",
+          "isOptional": false,
+          "keywords": [
+            "nội thương",
+            "6.391 nghìn tỷ",
+            "ngoại thương",
+            "920 tỷ USD",
+            "xuất siêu",
+            "du lịch 2025",
+            "khu du lịch quốc gia",
+            "điểm du lịch"
+          ],
+          "sections": [
+            {
+              "heading": "I. Thương mại",
+              "subSections": [
+                {
+                  "heading": "1. Nội thương",
+                  "items": [
+                    "Vai trò: thúc đẩy sản xuất và dịch vụ, thống nhất thị trường, thúc đẩy phân công lao động.",
+                    "Năm 2024, tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng theo giá hiện hành ước đạt 6.391,0 nghìn tỷ đồng, tăng 9,0% so với năm trước và có sự phân hóa theo vùng.",
+                    "Mạng lưới đa dạng: chợ truyền thống, chợ đầu mối, cửa hàng bán lẻ, siêu thị, trung tâm thương mại; thương mại điện tử phát triển.",
+                    "Trung tâm thương mại tập trung ở Hà Nội, TP Hải Phòng, TP Đà Nẵng, TP Hồ Chí Minh, TP Cần Thơ, Quảng Ninh, Bắc Ninh, Khánh Hòa, Đồng Nai,…"
+                  ],
+                  "charts": [
+                    {
+                      "id": "bieu-do-ban-le-2020-2024",
+                      "title": "Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng theo giá hiện hành các năm 2020-2024",
+                      "source": "Tổng cục Thống kê",
+                      "chartType": "combo_bar_line",
+                      "series": [
+                        {
+                          "year": 2020,
+                          "totalTrillionVND": 4847.6,
+                          "growthPercent": -1.9
+                        },
+                        {
+                          "year": 2021,
+                          "totalTrillionVND": 4407.8,
+                          "growthPercent": -9.1
+                        },
+                        {
+                          "year": 2022,
+                          "totalTrillionVND": 5363.3,
+                          "growthPercent": 21.7
+                        },
+                        {
+                          "year": 2023,
+                          "totalTrillionVND": 5865.5,
+                          "growthPercent": 9.4
+                        },
+                        {
+                          "year": 2024,
+                          "totalTrillionVND": 6391.0,
+                          "growthPercent": 9.0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "2. Ngoại thương",
+                  "items": [
+                    "Vai trò: sử dụng hợp lý nguồn lực, thúc đẩy phân công lao động, kết nối thị trường trong nước với thế giới, tăng thu ngoại tệ.",
+                    "Đa dạng hóa, đa phương hóa; VN chính thức là thành viên WTO năm 2007.",
+                    "Tổng kim ngạch xuất, nhập khẩu hàng hóa năm 2025 ước đạt 920 tỷ USD. Cán cân thương mại tiếp tục xuất siêu 21,18 tỷ USD.",
+                    "Xuất khẩu năm 2025 đạt 470,59 tỉ USD. Nhóm hàng đa dạng: lương thực, thực phẩm, thủy sản; máy móc, phương tiện vận tải và phụ tùng; hóa chất và sản phẩm liên quan;… Thị trường chính: Hoa Kỳ, Trung Quốc, EU, ASEAN, Nhật Bản, Hàn Quốc,…",
+                    "Nhập khẩu năm 2025 đạt 449,41 tỉ USD. Nhóm hàng chủ yếu: tư liệu sản xuất (máy móc, thiết bị, dụng cụ, nguyên vật liệu), một số hàng tiêu dùng khác. Thị trường chính: Trung Quốc, Hàn Quốc, ASEAN, Nhật Bản,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Du lịch",
+              "subSections": [
+                {
+                  "heading": "1. Tình hình phát triển và phân bố ngành du lịch",
+                  "items": [
+                    "Phát triển nhanh từ đầu thập kỉ 90 thế kỉ XX đến nay.",
+                    "Tính đến hết năm 2025, Việt Nam ước đón 22 triệu lượt khách quốc tế và 135 triệu lượt khách nội địa. Tổng thu từ du lịch ước đạt 1 triệu tỷ đồng, tăng trưởng 22,1% so với 2024.",
+                    "Thị trường khách quốc tế đa dạng, dẫn đầu là châu Á, châu Âu, châu Mỹ.",
+                    "Chú trọng trở thành ngành kinh tế mũi nhọn; ứng dụng KH-CN, phát triển du lịch thông minh, du lịch thực tế ảo,…"
+                  ]
+                },
+                {
+                  "heading": "2. Sự phân hóa lãnh thổ du lịch",
+                  "items": [
+                    "a. Khu du lịch: Gồm khu du lịch cấp tỉnh và khu du lịch quốc gia. Tính đến năm 2024 cả nước có quy hoạch xây dựng 70 khu du lịch quốc gia, trong đó 9 khu đã được công nhận: Sa Pa (Lào Cai), Đền Hùng (Phú Thọ), Trà Cổ (Quảng Ninh), Tam Đảo (Phú Thọ), Mũi Né (Lâm Đồng), Tuyền Lâm (Lâm Đồng), Núi Sam (An Giang), Mộc Châu (Sơn La) và Côn Đảo (TP HCM) và 61 khu đang được xây dựng.",
+                    "b. Điểm du lịch: Nơi có tài nguyên du lịch được đầu tư, khai thác phục vụ khách du lịch, có ranh giới xác định, kết cấu hạ tầng/dịch vụ cần thiết, đảm bảo an ninh, trật tự, môi trường. Cả nước có khoảng 530 điểm du lịch, riêng vùng ven biển có 323 điểm (chiếm 61,5%), nổi tiếng như vịnh Hạ Long, đảo Cát Bà, Phong Nha - Kẻ Bàng, vịnh Xuân Đài..."
+                  ],
+                  "tables": [
+                    {
+                      "id": "bang-khu-du-lich",
+                      "title": "So sánh đặc điểm khu du lịch cấp tỉnh và khu du lịch cấp quốc gia",
+                      "columns": [
+                        "Đặc điểm của khu du lịch cấp tỉnh",
+                        "Đặc điểm khu du lịch cấp quốc gia"
+                      ],
+                      "rows": [
+                        {
+                          "Đặc điểm của khu du lịch cấp tỉnh": "Có tài nguyên du lịch với ưu thế về cảnh quan thiên nhiên hoặc giá trị văn hóa, có ranh giới xác định;",
+                          "Đặc điểm khu du lịch cấp quốc gia": "Có tài nguyên du lịch đa dạng, đặc biệt hấp dẫn với ưu thế về cảnh quan thiên nhiên hoặc giá trị văn hóa, có ranh giới xác định;"
+                        },
+                        {
+                          "Đặc điểm của khu du lịch cấp tỉnh": "Có kết cấu hạ tầng, cơ sở vật chất kỹ thuật, dịch vụ đáp ứng nhu cầu lưu trú, ăn uống và các nhu cầu khác của khách du lịch;",
+                          "Đặc điểm khu du lịch cấp quốc gia": "Có trong danh mục các khu vực tiềm năng phát triển khu du lịch quốc gia được cơ quan nhà nước có thẩm quyền phê duyệt;"
+                        },
+                        {
+                          "Đặc điểm của khu du lịch cấp tỉnh": "Có kết nối với hệ thống hạ tầng giao thông, viễn thông quốc gia; đáp ứng điều kiện về an ninh, trật tự, an toàn xã hội, bảo vệ môi trường theo quy định của pháp luật.",
+                          "Đặc điểm khu du lịch cấp quốc gia": "Có kết cấu hạ tầng, cơ sở vật chất kỹ thuật, dịch vụ chất lượng cao, đồng bộ, đáp ứng nhu cầu lưu trú, ăn uống và các nhu cầu khác của khách du lịch;"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "3. Du lịch với sự phát triển bền vững",
+                  "items": [
+                    "Hạn chế cần khắc phục: mức độ tham gia cộng đồng địa phương còn thấp, ô nhiễm môi trường...",
+                    "Về kinh tế: hướng tới trở thành ngành kinh tế mũi nhọn, tăng trưởng ổn định.",
+                    "Về xã hội: hài hòa lợi ích, khuyến khích cộng đồng địa phương tham gia và hưởng lợi hợp pháp.",
+                    "Về môi trường: nâng cao nhận thức, kiểm soát và xử lí ô nhiễm, khuyến khích năng lượng sạch/tái tạo, sản phẩm tái chế.",
+                    "Loại hình bền vững: du lịch sinh thái, du lịch văn hóa, du lịch cộng đồng,…"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chuong-4",
+      "number": 4,
+      "title": "Chương 4. Địa lí các vùng kinh tế",
+      "lessons": [
+        {
+          "id": "bai-24",
+          "lessonNumber": 24,
+          "title": "Bài 24. Khai thác thế mạnh ở Trung du và miền núi phía Bắc",
+          "isOptional": false,
+          "keywords": [
+            "Trung du và miền núi phía Bắc",
+            "9 tỉnh",
+            "khoáng sản",
+            "thủy điện",
+            "chè",
+            "cận nhiệt ôn đới",
+            "chăn nuôi gia súc lớn",
+            "Mộc Châu"
+          ],
+          "sections": [
+            {
+              "heading": "I. Khái quát",
+              "subSections": [
+                {
+                  "heading": "1. Vị trí địa lí và phạm vi lãnh thổ",
+                  "items": [
+                    "Gồm 9 tỉnh: Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Lai Châu, Điện Biên, Sơn La.",
+                    "Tiếp giáp Trung Quốc và Lào; giáp vùng Đồng bằng sông Hồng và vùng Bắc Trung Bộ (7 tỉnh giáp biên giới: Lạng Sơn, Cao Bằng, Tuyên Quang, Lào Cai, Lai Châu, Điện Biên, Sơn La). Không có tỉnh nào giáp biển.",
+                    "Diện tích năm 2025: 92,5 nghìn km² (chiếm 27,9% diện tích cả nước, đứng thứ hai chỉ sau Nam Trung Bộ).",
+                    "Có vị trí quan trọng về kinh tế - xã hội và an ninh quốc phòng."
+                  ]
+                },
+                {
+                  "heading": "2. Dân số",
+                  "items": [
+                    "Năm 2025, dân số khoảng 12,6 triệu người, mật độ dân số khoảng 136 người/km² (thấp hơn mật độ trung bình cả nước).",
+                    "Thu nhập bình quân đầu người: 3.759 nghìn đồng; tỉ lệ hộ nghèo giảm (7,8% năm 2024); tỉ lệ người từ 15 tuổi trở lên biết chữ: 92,3%; tuổi thọ trung bình: 72,8 tuổi.",
+                    "Nhiều dân tộc: Kinh, Tày, HMông, Thái, Mường, Nùng, Dao,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Khai thác các thế mạnh phát triển kinh tế",
+              "summary": "Năm 2024, GRDP của vùng chiếm 8,4% GDP cả nước. Cơ cấu kinh tế chuyển dịch theo hướng CNH, HĐH.",
+              "subSections": [
+                {
+                  "heading": "1. Thế mạnh và khai thác thế mạnh về khoáng sản",
+                  "items": [
+                    "a. Thế mạnh: Giàu tài nguyên khoáng sản nhất nước ta. Trữ lượng tương đối lớn: than (Lạng Sơn, Thái Nguyên), sắt (Lào Cai, Tuyên Quang), đồng (Sơn La), đồng - vàng (Lào Cai), đất hiếm (Lai Châu), a-pa-tit (Lào Cai), đá vôi, vật liệu xây dựng ở nhiều tỉnh, nước khoáng (Phú Thọ, Tuyên Quang)…",
+                    "b. Khai thác thế mạnh: Khai thác quặng kim loại và phi kim (sắt ở Thái Nguyên, Tuyên Quang, Lào Cai; thiếc ở Cao Bằng; a-pa-tit ở Lào Cai); khai thác than (chủ yếu ở Thái Nguyên); khai thác đá các loại (quy mô vừa và nhỏ).",
+                    "Định hướng: tăng cường vốn, công nghệ, thiết bị tiên tiến phục vụ khai thác và chế biến tại chỗ; đầu tư giao thông vận chuyển; thu hút FDI và chuyển giao KH-CN; thăm dò mỏ mới, quy hoạch tập trung gắn với bảo vệ môi trường."
+                  ]
+                },
+                {
+                  "heading": "2. Thế mạnh và khai thác thế mạnh về thủy điện",
+                  "items": [
+                    "a. Thế mạnh: Có hệ thống sông Hồng (phụ lưu sông Đà, sông Lô, sông Chảy,…), hệ thống sông Bằng Giang – Kỳ Cùng… Độ dốc lớn, nhiều thác ghềnh => nguồn thủy năng lớn nhất nước ta; hệ thống sông Hồng có trữ năng 30 – 40 tỉ kWh, chiếm 35% tổng trữ năng cả nước.",
+                    "b. Khai thác thế mạnh: Phát triển từ những năm 60 thế kỉ XX, nhà máy đầu tiên là Thác Bà trên sông Chảy (120 MW). Các nhà máy lớn: Sơn La (2.400 MW), Hòa Bình (1.920 MW), Lai Châu (1.200 MW), Tuyên Quang (342 MW),… cùng nhiều thủy điện nhỏ.",
+                    "Định hướng: nâng cấp, đổi mới công nghệ nhà máy lớn; giảm thiểu tác động bất lợi cho môi trường sinh thái và đời sống người dân."
+                  ]
+                },
+                {
+                  "heading": "3. Thế mạnh và khai thác thế mạnh về cây trồng có nguồn gốc cận nhiệt, ôn đới",
+                  "items": [
+                    "a. Thế mạnh: Đồi núi là chủ yếu, đất feralit trên đá phiến, đá vôi,…; khí hậu nhiệt đới ẩm gió mùa có mùa đông lạnh, phân hóa theo độ cao; lao động nhiều kinh nghiệm; hạ tầng và công nghệ được đầu tư; thị trường mở rộng.",
+                    "b. Khai thác thế mạnh: Chè chiếm hơn ¾ diện tích cây công nghiệp lâu năm của vùng (tập trung ở Thái Nguyên, Phú Thọ, Tuyên Quang, Sơn La,…); sản lượng chè búp đạt khoảng 805 nghìn tấn (chiếm khoảng 73,8% cả nước). Diện tích cây ăn quả lớn thứ 2 cả nước (đào, vải thiều, xoài, mận, nhãn,…; vùng chuyên canh Sơn La, Hòa Bình...); trồng và sản xuất hạt giống rau ôn đới ở Lào Cai, Cao Bằng, Tuyên Quang. Cây dược liệu (quế, hồi, tam thất, đỗ trọng,…) ở Cao Bằng, Lạng Sơn, dãy Hoàng Liên Sơn.",
+                    "Định hướng: nông nghiệp hàng hóa công nghệ cao; vùng chuyên canh tập trung; sản xuất hữu cơ; liên kết chuỗi giá trị bền vững; đầu tư công nghệ chế biến."
+                  ]
+                },
+                {
+                  "heading": "4. Thế mạnh và khai thác thế mạnh về chăn nuôi gia súc lớn",
+                  "items": [
+                    "a. Thế mạnh: Đồi núi, cao nguyên, nhiều đồng cỏ được cải tạo; nguồn thức ăn ổn định tại chỗ và từ phụ phẩm công nghiệp chế biến; thị trường mở rộng và ứng dụng công nghệ mới.",
+                    "b. Khai thác thế mạnh: Đàn bò (lấy thịt và lấy sữa) có xu hướng giảm. Các tỉnh có đàn bò lớn là Sơn La, Thái Nguyên,… trong đó Sơn La lớn nhất vùng với 388,5 nghìn con, chiếm 33,0% đàn bò cả vùng (và 6,3% đàn bò cả nước) năm 2024. Bò sữa tập trung ở cao nguyên Mộc Châu (Sơn La) theo mô hình chăn nuôi công nghiệp.",
+                    "Định hướng: phát triển theo hướng hàng hóa gắn quy hoạch giống, thức ăn, kiểm soát dịch bệnh/môi trường; kết hợp trang trại và nông hộ gắn với công nghiệp chế biến thực phẩm."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-25",
+          "lessonNumber": 25,
+          "title": "Bài 25. Thực hành: Tìm hiểu ý nghĩa của phát triển kinh tế - xã hội đối với an ninh quốc phòng ở Trung du và miền núi phía Bắc",
+          "isOptional": false,
+          "keywords": [
+            "thực hành",
+            "an ninh quốc phòng",
+            "Trung du và miền núi phía Bắc",
+            "báo cáo"
+          ],
+          "sections": [
+            {
+              "heading": "I. Nội dung",
+              "summary": "Dựa vào kiến thức đã học và các nguồn tài liệu tham khảo, hãy viết và trình bày báo cáo về ý nghĩa của phát triển kinh tế - xã hội đối với an ninh quốc phòng ở Trung du và miền núi phía Bắc.",
+              "items": [
+                "Gợi ý 1: Sơ lược về tình hình phát triển kinh tế - xã hội ở Trung du và miền núi phía Bắc.",
+                "Gợi ý 2: Ý nghĩa của phát triển kinh tế - xã hội đối với an ninh quốc phòng ở Trung du và miền núi phía Bắc."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-26",
+          "lessonNumber": 26,
+          "title": "Bài 26. Phát triển kinh tế - xã hội ở Đồng bằng sông Hồng",
+          "isOptional": false,
+          "keywords": [
+            "Đồng bằng sông Hồng",
+            "6 tỉnh thành",
+            "Hà Nội",
+            "Hải Phòng",
+            "1037 người/km²",
+            "công nghiệp",
+            "dịch vụ",
+            "kinh tế biển"
+          ],
+          "sections": [
+            {
+              "heading": "I. Khái quát",
+              "subSections": [
+                {
+                  "heading": "1. Vị trí địa lí, phạm vi lãnh thổ",
+                  "items": [
+                    "Gồm 6 tỉnh, thành phố: Hà Nội, Hải Phòng, Ninh Bình, Hưng Yên, Bắc Ninh, Quảng Ninh.",
+                    "Diện tích năm 2025: khoảng 23,9 nghìn km², chiếm 7,2% diện tích cả nước (vùng có diện tích nhỏ nhất).",
+                    "Tiếp giáp Trung Quốc (Quảng Ninh), Trung du và miền núi phía Bắc, Bắc Trung Bộ. Có 4 tỉnh, thành giáp biển: Quảng Ninh, TP. Hải Phòng, Hưng Yên, Ninh Bình.",
+                    "Có Thủ đô Hà Nội (trung tâm kinh tế, văn hóa, chính trị cả nước), 2 thành phố trực thuộc TW (Hà Nội, Hải Phòng) và 4 đặc khu: Vân Đồn, Cô Tô (Quảng Ninh), Cát Hải, Bạch Long Vỹ (Hải Phòng)."
+                  ]
+                },
+                {
+                  "heading": "2. Dân số",
+                  "items": [
+                    "Năm 2025, dân số khoảng 24,8 triệu người, chiếm 24,4% cả nước; mật độ dân số khoảng 1.037 người/km² (cao nhất cả nước).",
+                    "Thành phần dân tộc chủ yếu là Kinh và các dân tộc thiểu số như Mường, Tày, Nùng, Dao,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Thế mạnh và hạn chế đối với phát triển kinh tế - xã hội",
+              "subSections": [
+                {
+                  "heading": "1. Thế mạnh",
+                  "items": [
+                    "a. Điều kiện tự nhiên và tài nguyên thiên nhiên: Địa hình bằng phẳng, đất phù sa màu mỡ (thâm canh lúa nước, rau đậu, cây công nghiệp hàng năm). Khí hậu nhiệt đới ẩm gió mùa có mùa đông lạnh (trồng thêm cây ưa lạnh vụ đông). Nguồn nước phong phú (hệ thống sông Hồng, sông Thái Bình, nước ngầm, nước nóng/khoáng ở Quảng Ninh, Hải Phòng, Ninh Bình). Diện tích rừng gần 490 nghìn ha (2021), vườn quốc gia Cúc Phương, Tam Đảo, Ba Vì, Cát Bà,… và khu dự trữ sinh quyển thế giới (Cát Bà, Châu thổ sông Hồng). Vùng biển rộng lớn, ngư trường Hải Phòng – Quảng Ninh, Vịnh Hạ Long và quần đảo Cát Bà. Khoáng sản: than đá (Quảng Ninh), than nâu, đá vôi, sét, cao lanh, khí tự nhiên,…",
+                    "b. Điều kiện kinh tế - xã hội: Dân đông, lao động dồi dào, tỉ lệ lao động qua đào tạo cao nhất cả nước (37% năm 2021). Hạ tầng đồng bộ, hiện đại (cảng Hải Phòng, Quảng Ninh; sân bay quốc tế Nội Bài, Cát Bi,…; cao tốc; KCN, KCNC, trường đại học, viện nghiên cứu). Chính sách thu hút đầu tư, đô thị thông minh, nông thôn mới. Lịch sử lâu đời, di sản văn hóa (Hoàng Thành Thăng Long, Dân ca Quan họ Bắc Ninh,…)."
+                  ]
+                },
+                {
+                  "heading": "2. Hạn chế",
+                  "items": [
+                    "Biến đổi khí hậu, thiên tai tác động đáng kể đến sản xuất và đời sống.",
+                    "Sức ép dân số lên kinh tế - xã hội – môi trường lớn.",
+                    "Cơ sở hạ tầng đang quá tải; thị trường trong và ngoài nước nhiều biến động."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Một số vấn đề phát triển kinh tế - xã hội",
+              "subSections": [
+                {
+                  "heading": "1. Phát triển công nghiệp",
+                  "items": [
+                    "Trụ cột tăng trưởng; năm 2021 quy mô đạt 917,9 nghìn tỉ đồng, chiếm 35,6% GRDP vùng.",
+                    "Cơ cấu đa dạng, công nghiệp chế biến, chế tạo chiếm tỉ trọng lớn; đi đầu về KH-CN và đổi mới sáng tạo.",
+                    "Trung tâm công nghiệp lớn: Hà Nội, Hải Phòng, Từ Sơn, Hạ Long,… Số lượng khu công nghiệp đứng thứ 2 cả nước; có KCNC Hòa Lạc (Hà Nội), thí điểm KCN sinh thái Deep C (Hải Phòng).",
+                    "Định hướng: tăng tỉ trọng công nghiệp hiện đại (điện tử, phần mềm, AI, công nghiệp hỗ trợ,…), năng lượng tái tạo, vật liệu mới."
+                  ]
+                },
+                {
+                  "heading": "2. Phát triển ngành dịch vụ",
+                  "summary": "Chiếm 42,1% GRDP vùng (2021).",
+                  "items": [
+                    "a. Giao thông vận tải: Đầy đủ loại hình; QL 1, 5, 18, cao tốc Hà Nội – Hải Phòng, Hạ Long – Vân Đồn; đường sắt Hà Nội – TP HCM, Hà Nội – Lào Cai, đường sắt đô thị; cảng biển Hải Phòng, Quảng Ninh; sân bay quốc tế Nội Bài, Cát Bi, Vân Đồn. Năm 2021 đạt 588,5 triệu tấn hàng hóa, 1.123,3 triệu lượt người.",
+                    "b. Thương mại: Nội thương năm 2021 đạt 1.143,1 nghìn tỉ đồng (chiếm 26% cả nước). Ngoại thương chiếm khoảng 1/3 cả nước.",
+                    "c. Du lịch: Du lịch văn hóa, lễ hội, MICE, sinh thái nghỉ dưỡng. Doanh thu du lịch lữ hành chiếm 31,3% cả nước (2022). Trung tâm: Hà Nội, Hải Phòng, Hạ Long.",
+                    "d. Tài chính ngân hàng: Phát triển mạnh, ngân hàng số; Hà Nội là trung tâm tài chính – ngân hàng hàng đầu vùng và cả nước.",
+                    "Định hướng: phát triển logistics, viễn thông, y tế chuyên sâu; trung tâm dịch vụ hiện đại của Đông Nam Á; du lịch là ngành kinh tế mũi nhọn gắn với nền văn minh sông Hồng."
+                  ]
+                },
+                {
+                  "heading": "3. Vấn đề phát triển kinh tế biển",
+                  "items": [
+                    "a. Tiềm năng: Vùng biển rộng với đảo/quần đảo trên Vịnh Hạ Long, Vịnh Lan Hạ,...; bờ biển từ Quảng Ninh đến Ninh Bình thuận lợi cảng biển, giao thông, du lịch biển đảo; nhiều hải sản, cát thủy tinh (Quảng Ninh), khí tự nhiên (Hưng Yên), nghề làm muối.",
+                    "b. Thực trạng: Khu kinh tế ven biển Vân Đồn (Quảng Ninh), Đình Vũ - Cát Hải (Hải Phòng),... Cảng Quảng Ninh (bến Cái Lân, Mũi Chùa, Hạ Long), cảng Hải Phòng (Bạch Đằng, Cửa Cấm, Thượng Lý, Chùa Vẽ), cảng Nam Định (bến Hải Thịnh). Khai thác và nuôi trồng thủy sản đẩy mạnh (Quảng Ninh, Hưng Yên, Hải Phòng). Du lịch biển đảo (Vịnh Hạ Long, Cát Bà...). Chú trọng phát triển kinh tế biển theo hướng tăng trưởng xanh để giảm ô nhiễm môi trường và suy thoái tài nguyên."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-27",
+          "lessonNumber": 27,
+          "title": "Bài 27. Phát triển kinh tế - xã hội ở Bắc Trung Bộ",
+          "isOptional": false,
+          "keywords": [
+            "Bắc Trung Bộ",
+            "5 tỉnh thành",
+            "đặc khu Cồn Cỏ",
+            "nông lâm thủy sản",
+            "du lịch Bắc Trung Bộ",
+            "Phong Nha Kẻ Bàng",
+            "cố đô Huế"
+          ],
+          "sections": [
+            {
+              "heading": "I. Khái quát",
+              "subSections": [
+                {
+                  "heading": "1. Vị trí địa lí, phạm vi lãnh thổ",
+                  "items": [
+                    "Gồm 5 tỉnh, thành phố: Thanh Hoá, Nghệ An, Hà Tĩnh, Quảng Trị, Huế.",
+                    "Diện tích tự nhiên khoảng 51,2 nghìn km², chiếm 15,5% diện tích cả nước.",
+                    "Tiếp giáp Lào; Trung du và miền núi phía Bắc, Đồng bằng sông Hồng và Nam Trung Bộ (Duyên hải Nam Trung Bộ và Tây Nguyên). Có vùng biển rộng và đặc khu Cồn Cỏ (Quảng Trị)."
+                  ]
+                },
+                {
+                  "heading": "2. Dân số",
+                  "items": [
+                    "Năm 2025, dân số khoảng 11,3 triệu người (chiếm 11,1% cả nước), mật độ khoảng 221 người/km².",
+                    "Tập trung ở đồng bằng ven biển, thưa ở vùng núi phía tây. Các dân tộc: Kinh, Thái, Mường, Tày,…"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Phát triển nông nghiệp, lâm nghiệp, thủy sản",
+              "subSections": [
+                {
+                  "heading": "1. Thế mạnh và hạn chế",
+                  "items": [
+                    "a. Thế mạnh: Lãnh thổ kéo dài bắc - nam, hẹp đông - tây với 3 dải địa hình (núi đồi phía tây – đồng bằng ven biển – biển và thềm lục địa phía đông). Đồng bằng có đất phù sa, đất cát (cây hàng năm, lương thực); gò đồi (chăn nuôi gia súc lớn, đất badan trồng cây công nghiệp lâu năm, ăn quả, rừng). Khí hậu nhiệt đới ẩm gió mùa có mùa đông lạnh, phân hóa độ cao. Sông Mã, sông Cả,… hồ Sông Mực, Yên Mỹ. Rừng tự nhiên phía tây, rừng phòng hộ chắn cát ven biển, VQG Bến En, Pù Mát, Phong Nha – Kẻ Bàng, khu DTSQ Tây Nghệ An. Tiềm năng hải sản lớn, bờ biển dài, thuận lợi cảng cá và nuôi trồng. Lao động dồi dào, giàu kinh nghiệm ứng phó thiên tai.",
+                    "b. Hạn chế: Thiên tai (bão, lũ quét, sạt lở đất, hạn hán, cát bay, cát chảy,…), BĐKH; năng suất lao động chưa cao; cơ sở hạ tầng còn hạn chế, nhất là phía tây."
+                  ]
+                },
+                {
+                  "heading": "2. Đặc điểm nông nghiệp, lâm nghiệp và thủy sản",
+                  "items": [
+                    "a. Nông nghiệp: Năm 2021 chiếm hơn 74% giá trị sản xuất NLN-TS. Cây công nghiệp lâu năm: cà phê (Nghệ An, Quảng Trị), cao su, hồ tiêu (Quảng Trị), chè (Nghệ An, Hà Tĩnh); cây hàng năm: lạc, mía (Thanh Hóa, Nghệ An,…); cây ăn quả: cam, bưởi (Nghệ An, Hà Tĩnh); cây lương thực: lúa, ngô ở ĐB Thanh – Nghệ – Tĩnh. Chăn nuôi: Nghệ An có quy mô đàn trâu và bò lớn nhất nước ta; lợn, gia cầm chủ yếu ở Nghệ An, Thanh Hóa.",
+                    "b. Lâm nghiệp: Năm 2021 đóng góp 6,8% giá trị NLN-TS (rừng đặc dụng 19%, phòng hộ 28%, sản xuất 53%). Diện tích rừng trồng tăng; Nghệ An có khu lâm nghiệp ứng dụng công nghệ cao đầu tiên của cả nước. Sản lượng gỗ khai thác đạt gần 4,8 triệu m³ (chiếm 25% cả nước năm 2021), dẫn đầu là Nghệ An, Quảng Trị.",
+                    "c. Thủy sản: Sản lượng khai thác 556.836 tấn (2024), dẫn đầu là Nghệ An, Thanh Hóa, Quảng Trị. Nuôi trồng đạt 212.929 tấn (2024) với tôm hùm, nhuyễn thể, rong biển,… phát triển mạnh ở Thanh Hóa, Nghệ An."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Thế mạnh và tình hình phát triển du lịch ở Bắc Trung Bộ",
+              "items": [
+                "a. Tài nguyên du lịch tự nhiên: Dãy Hoành Sơn, Trường Sơn; VQG Phong Nha – Kẻ Bàng (Quảng Trị, Di sản Thiên nhiên Thế giới, >300 hang động như Sơn Đoòng, Phong Nha, Thiên Đường). Bờ biển dài ~670 km với 23 cửa sông; bãi tắm Sầm Sơn (Thanh Hoá), Cửa Lò (Nghệ An), Thiên Cầm (Hà Tĩnh), Nhật Lệ (Quảng Trị), Lăng Cô (Huế); vịnh Lăng Cô, phá Tam Giang (Huế), đảo Cồn Cỏ (Quảng Trị). VQG Bạch Mã (Huế), Pù Mát (Nghệ An). Sông Mã, sông Lam, sông Nhật Lệ, hồ Kẻ Gỗ.",
+                "b. Tài nguyên du lịch văn hóa: Quần thể di tích cố đô Huế, Nhã nhạc cung đình Huế, Thành nhà Hồ, Mộc bản triều Nguyễn, Làng Kim Liên, Phong Nha – Kẻ Bàng.",
+                "c. Hiện trạng phát triển: Năm 2023 đạt 33,46 triệu lượt khách (chiếm 27,6% cả nước; cao nhất Thanh Hoá 12,1 triệu lượt), vẫn thấp hơn Đông Nam Bộ (52 triệu lượt). Hạn chế: khí hậu khắc nghiệt, sản phẩm/hạ tầng/nhân lực du lịch còn hạn chế.",
+                "d. Định hướng: Hợp tác liên vùng/liên quốc gia (kết nối Lào, Thái Lan, Myanmar qua cửa khẩu Lao Bảo, Cha Lo; chương trình 'Một hành trình – nhiều điểm đến'); nâng cấp hạ tầng và sân bay Vinh (Nghệ An), Đồng Hới (Quảng Trị), Phú Bài (Huế); lưu trú xanh và hạ tầng số; đa dạng hóa sản phẩm; bảo vệ tài nguyên, di sản."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-28",
+          "lessonNumber": 28,
+          "title": "Bài 28. Phát triển kinh tế - xã hội ở Nam Trung Bộ",
+          "isOptional": false,
+          "keywords": [
+            "Nam Trung Bộ",
+            "Duyên hải Nam Trung Bộ và Tây Nguyên",
+            "6 tỉnh thành",
+            "đặc khu Hoàng Sa Trường Sa Lý Sơn Phú Quý",
+            "bô-xít",
+            "a-lu-min",
+            "thủy điện Sê San",
+            "cà phê",
+            "hồ tiêu",
+            "hải sản"
+          ],
+          "sections": [
+            {
+              "heading": "I. Khái quát",
+              "summary": "Nam Trung Bộ (hoặc Duyên hải Nam Trung Bộ và Tây Nguyên) là vùng mới thành lập trên cơ sở liên kết vùng Tây Nguyên và Duyên hải Nam Trung Bộ, trải từ vùng núi, cao nguyên phía tây ra đồng bằng duyên hải tới Biển Đông.",
+              "subSections": [
+                {
+                  "heading": "1. Vị trí địa lí, phạm vi lãnh thổ",
+                  "items": [
+                    "Gồm 6 tỉnh, thành phố: Đà Nẵng, Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hoà, Lâm Đồng.",
+                    "Diện tích năm 2025: khoảng 99,1 nghìn km² (lớn nhất nước ta, chiếm gần 30% cả nước).",
+                    "Tiếp giáp Bắc Trung Bộ, Đông Nam Bộ; giáp Lào (Đà Nẵng, Quảng Ngãi) và Cam-pu-chia (Quảng Ngãi, Gia Lai, Đắk Lắk, Lâm Đồng); phía đông là Biển Đông.",
+                    "Có 4 đặc khu: Lý Sơn (Quảng Ngãi), Hoàng Sa (Đà Nẵng), Trường Sa (Khánh Hoà), Phú Quý (Lâm Đồng).",
+                    "Vị trí đặc biệt quan trọng về quốc phòng an ninh, kinh tế và đối ngoại; nằm trên các trục giao thông Bắc - Nam, Đông - Tây, cửa ngõ ra biển của một số nước Đông Nam Á."
+                  ]
+                },
+                {
+                  "heading": "2. Dân số",
+                  "items": [
+                    "Năm 2025, dân số khoảng 15,9 triệu người (15,7% cả nước), mật độ 160 người/km². Tập trung ở đồng bằng ven biển, thưa ở núi và cao nguyên phía tây.",
+                    "Nhiều dân tộc: Kinh, Chăm, Cơ-tu, Hrê, Xơ-đăng, Ba na, Gia-rai, Ê-đê, Mường, H'mông,...",
+                    "Dân thành thị: 5.598,4 nghìn người; tỉ lệ dân thành thị 35,2% (năm 2024)."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Thế mạnh và hạn chế đối với phát triển các ngành kinh tế",
+              "subSections": [
+                {
+                  "heading": "1. Thế mạnh",
+                  "items": [
+                    "a. Điều kiện tự nhiên: Địa hình/đất phân hóa Tây – Đông (phía tây cao nguyên badan xếp tầng Kon Tum, Đắk Lắk, Mơ Nông, Lâm Viên, Di Linh thuận lợi cây công nghiệp lâu năm; phía đông đồng bằng duyên hải, bờ biển dài, thềm lục địa sâu thuận lợi kinh tế biển). Bức xạ mặt trời lớn, gió mạnh ổn định (điện mặt trời, điện gió); mùa khô kéo dài thuận lợi du lịch biển, phơi sấy nông sản; phía tây phân hóa theo độ cao. Sông ngắn, dốc có giá trị thủy điện. Độ che phủ rừng lớn. Tất cả 6 tỉnh đều giáp biển, vịnh nước sâu, ngư trường Khánh Hoà – Lâm Đồng – TP HCM, Hoàng Sa, Trường Sa, bãi tắm đẹp. Khoáng sản nổi bật: bô-xít (>8,2 tỉ tấn), ti-tan, muối, dầu khí thềm lục địa.",
+                    "b. Điều kiện kinh tế - xã hội: Dân số trẻ, lao động dồi dào, văn hóa đa dạng. Sân bay quốc tế (Đà Nẵng, Cam Ranh, Liên Khương) và nội địa (Chu Lai, Phù Cát, Tuy Hoà, Pleiku, Buôn Ma Thuột); khu kinh tế/KCN Vân Phong, Dung Quất, Nhơn Hội,… Chính sách phát triển kinh tế biển, chuyển dịch năng lượng bền vững, nông nghiệp sạch và du lịch chất lượng cao. Cửa ngõ xuất khẩu, liên kết Đông Nam Bộ và Bắc Trung Bộ."
+                  ]
+                },
+                {
+                  "heading": "2. Hạn chế",
+                  "items": [
+                    "Đồng bằng nhỏ hẹp, bị chia cắt mạnh; khai thác bô-xít, ti-tan tiềm ẩn rủi ro môi trường.",
+                    "Mùa khô kéo dài gây hạn hán, thiếu nước, nguy cơ sa mạc hóa cục bộ; đất cát ven biển nghèo dinh dưỡng.",
+                    "Thường hứng chịu bão mạnh, ngập lụt đồng bằng, xói lở bờ biển, nước dâng do bão.",
+                    "Thiếu lao động kĩ thuật trình độ cao; logistics chưa đồng bộ; sức mua nội vùng còn thấp."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Các ngành kinh tế",
+              "subSections": [
+                {
+                  "heading": "1. Khai thác và nuôi trồng hải sản",
+                  "items": [
+                    "Sản lượng hải sản đứng thứ 2 cả nước (sau ĐBSCL). Khai thác chiếm hơn 90% sản lượng hải sản vùng; dẫn đầu là Quảng Ngãi, Khánh Hoà.",
+                    "Diện tích nuôi trồng khoảng 22 nghìn ha, phát triển thâm canh quy mô lớn (Đắk Lắk, Khánh Hoà,...); chế biến hải sản đa dạng (cá, tôm, mực, nước mắm,...)."
+                  ],
+                  "tables": [
+                    {
+                      "id": "bang-hai-san-ntb",
+                      "title": "Sản lượng hải sản khai thác và nuôi trồng ở Nam Trung Bộ, giai đoạn 2015 – 2024",
+                      "unit": "nghìn tấn",
+                      "source": "Cục Thống kê các năm 2016, 2021 và 2025",
+                      "columns": [
+                        "Chỉ tiêu",
+                        "2015",
+                        "2020",
+                        "2024"
+                      ],
+                      "rows": [
+                        {
+                          "Chỉ tiêu": "Khai thác",
+                          "2015": 921.7,
+                          "2020": 1164.8,
+                          "2024": 1249.3
+                        },
+                        {
+                          "Chỉ tiêu": "Nuôi trồng",
+                          "2015": 117.4,
+                          "2020": 138.4,
+                          "2024": 165.9
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "2. Giao thông vận tải biển",
+                  "items": [
+                    "Nhiều cảng biển tổng hợp (Đà Nẵng, Quảng Ngãi,…); bến cảng Vân Phong (Khánh Hoà) đang xây dựng thành bến cảng trung chuyển quốc tế lớn nhất cả nước.",
+                    "Năng lực bốc dỡ lớn: cảng Đà Nẵng, cảng Bình Định,…",
+                    "Tuyến biển quan trọng: Đà Nẵng - TP Hồ Chí Minh, Đà Nẵng - Hải Phòng, Đà Nẵng - Xin-ga-po, Đà Nẵng - Tô-ky-ô,…"
+                  ]
+                },
+                {
+                  "heading": "3. Du lịch",
+                  "items": [
+                    "Phát triển nhanh tại Đà Nẵng, Khánh Hoà, Gia Lai, Đắk Lắk, Lâm Đồng,…",
+                    "Sản phẩm nổi bật: du lịch nghỉ dưỡng biển - đảo, sinh thái biển, thể thao biển, văn hoá,…"
+                  ],
+                  "tables": [
+                    {
+                      "id": "bang-du-lich-ntb",
+                      "title": "Doanh thu du lịch lữ hành ở Nam Trung Bộ, giai đoạn 2015 – 2024",
+                      "unit": "tỉ đồng",
+                      "source": "Chi cục Thống kê các tỉnh, thành phố ở Nam Trung Bộ, năm 2025",
+                      "columns": [
+                        "Chỉ tiêu",
+                        "2015",
+                        "2020",
+                        "2024"
+                      ],
+                      "rows": [
+                        {
+                          "Chỉ tiêu": "Doanh thu du lịch",
+                          "2015": 1851.4,
+                          "2020": 1049.0,
+                          "2024": 11670.7
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "4. Khai thác khoáng sản",
+                  "items": [
+                    "2 tổ hợp khai thác bô-xít - a-lu-min tại Tân Rai và Nhân Cơ (Lâm Đồng). Khai thác bô-xít đạt trên 5 triệu tấn (2024). A-lu-min xuất khẩu chủ yếu sang Ấn Độ, UAE, Trung Quốc, Hàn Quốc, Nga, Thái Lan,…",
+                    "Khai thác dầu khí gần đảo Phú Quý, vận hành nhà máy lọc dầu Dung Quất (Quảng Ngãi).",
+                    "Muối Sa Huỳnh (Quảng Ngãi), Cà Ná (Khánh Hoà); cát thủy tinh (Khánh Hoà, Lâm Đồng); ti-tan (Gia Lai, Lâm Đồng); nước khoáng (Khánh Hoà, Lâm Đồng)."
+                  ],
+                  "tables": [
+                    {
+                      "id": "bang-alumin-lam-dong",
+                      "title": "Sản lượng a-lu-min của Lâm Đồng, giai đoạn 2018 – 2024",
+                      "unit": "nghìn tấn",
+                      "source": "Chi cục Thống kê tỉnh Lâm Đồng, Đắk Nông, năm 2025",
+                      "columns": [
+                        "Chỉ tiêu",
+                        "2018",
+                        "2020",
+                        "2024"
+                      ],
+                      "rows": [
+                        {
+                          "Chỉ tiêu": "Sản lượng a-lu-min",
+                          "2018": 1295.0,
+                          "2020": 1391.7,
+                          "2024": 1501.3
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "5. Phát triển công nghiệp điện",
+                  "items": [
+                    "Thủy điện sông Sê San: Ialy (720 MW), Sê San 3 (260 MW), Sê San 4 (360 MW),…",
+                    "Thủy điện sông Srêpôk: Buôn Kuốp (280 MW), Buôn Tua Srah (86 MW), Srêpôk 3 (220 MW),…",
+                    "Thủy điện sông Ba: Krong H'Năng (64 MW), Sông Hinh (70 MW), Sông Ba Hạ (220 MW).",
+                    "Thủy điện sông Đồng Nai: Đồng Nai 3 (180 MW), Đồng Nai 4 (340 MW),…",
+                    "Điện khác: điện gió (Phong Điện 1 – Khánh Hoà), điện mặt trời (Trung Nam Thuận Nam – Lâm Đồng)."
+                  ]
+                },
+                {
+                  "heading": "6. Phát triển cây công nghiệp lâu năm",
+                  "items": [
+                    "Cà phê: lớn nhất cả nước (Robusta ở cao nguyên thấp Đắk Lắk, Lâm Đồng,...; Arabica ở cao nguyên cao, mát hơn ở Gia Lai, Lâm Đồng).",
+                    "Cao su: diện tích lớn thứ 2 cả nước (sau Đông Nam Bộ), chủ yếu vùng thấp khuất gió của Gia Lai, tây Quảng Ngãi.",
+                    "Hồ tiêu: luôn dẫn đầu cả nước (Lâm Đồng, Đắk Lắk, Gia Lai,...).",
+                    "Chè: trồng nhiều trên các cao nguyên cao ở Lâm Đồng, Gia Lai."
+                  ],
+                  "tables": [
+                    {
+                      "id": "bang-ccn-lau-nam-ntb-2024",
+                      "title": "Diện tích và sản lượng một số cây công nghiệp lâu năm ở Nam Trung Bộ, năm 2024",
+                      "source": "Cục Thống kê năm 2025",
+                      "columns": [
+                        "Cây công nghiệp lâu năm",
+                        "Diện tích (nghìn ha)",
+                        "Sản lượng (nghìn tấn)"
+                      ],
+                      "rows": [
+                        {
+                          "Cây công nghiệp lâu năm": "Cao su",
+                          "Diện tích (nghìn ha)": 285.2,
+                          "Sản lượng (nghìn tấn)": 328.6
+                        },
+                        {
+                          "Cây công nghiệp lâu năm": "Cà phê",
+                          "Diện tích (nghìn ha)": 678.8,
+                          "Sản lượng (nghìn tấn)": 1933.4
+                        },
+                        {
+                          "Cây công nghiệp lâu năm": "Chè",
+                          "Diện tích (nghìn ha)": 9.3,
+                          "Sản lượng (nghìn tấn)": 118.2
+                        },
+                        {
+                          "Cây công nghiệp lâu năm": "Điều",
+                          "Diện tích (nghìn ha)": 124.9,
+                          "Sản lượng (nghìn tấn)": 118.1
+                        },
+                        {
+                          "Cây công nghiệp lâu năm": "Hồ tiêu",
+                          "Diện tích (nghìn ha)": 74.8,
+                          "Sản lượng (nghìn tấn)": 186.6
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "7. Phát triển lâm nghiệp",
+                  "items": [
+                    "Chú trọng giữ vững rừng tự nhiên, rừng đầu nguồn, bảo tồn VQG; tăng rừng trồng; giao đất, giao rừng, khoán bảo vệ rừng cho hộ gia đình và cộng đồng buôn, làng.",
+                    "Sản lượng gỗ khai thác tăng; sản phẩm gỗ chế biến sâu còn ít; đẩy mạnh ứng dụng KH-CN trong chọn giống, quản lí và chế biến."
+                  ],
+                  "tables": [
+                    {
+                      "id": "bang-rung-go-ntb-2024",
+                      "title": "Diện tích rừng và sản lượng gỗ khai thác ở Nam Trung Bộ so với cả nước năm 2024",
+                      "columns": [
+                        "Chỉ tiêu",
+                        "Cả nước",
+                        "Nam Trung Bộ"
+                      ],
+                      "rows": [
+                        {
+                          "Chỉ tiêu": "Diện tích rừng (nghìn ha)",
+                          "Cả nước": 14874.3,
+                          "Nam Trung Bộ": 5085.2
+                        },
+                        {
+                          "Chỉ tiêu": "Sản lượng gỗ khai thác (nghìn m³)",
+                          "Cả nước": 23968.3,
+                          "Nam Trung Bộ": 8190.9
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "IV. Ý nghĩa phát triển kinh tế - xã hội đối với quốc phòng, an ninh",
+              "items": [
+                "Góp phần trực tiếp giữ vững chủ quyền, an ninh biên giới đất liền và biển đảo.",
+                "Tạo cơ sở đầu tư hạ tầng, nâng cao đời sống nhân dân (nhất là đồng bào dân tộc thiểu số, biên giới, hải đảo), củng cố thế trận quốc phòng toàn dân và an ninh nhân dân.",
+                "Nông - lâm nghiệp bền vững gắn bảo vệ rừng, biên giới đất liền; kinh tế biển xanh khẳng định chủ quyền biển, hải đảo.",
+                "Khai thác hiệu quả cửa khẩu, cảng biển quốc tế tăng cường hợp tác kinh tế và nâng cao vị thế đối ngoại, hội nhập."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-32",
+          "lessonNumber": 32,
+          "title": "Bài 32. Phát triển kinh tế – xã hội ở Đông Nam Bộ",
+          "isOptional": false,
+          "keywords": [
+            "Đông Nam Bộ",
+            "3 tỉnh thành",
+            "TP Hồ Chí Minh",
+            "Đồng Nai",
+            "Tây Ninh",
+            "GRDP 150 tỷ USD",
+            "FDI",
+            "Cái Mép Thị Vải",
+            "Cần Giờ",
+            "Côn Đảo"
+          ],
+          "sections": [
+            {
+              "heading": "I. Khái quát",
+              "subSections": [
+                {
+                  "heading": "1. Vị trí địa lí và phạm vi lãnh thổ",
+                  "items": [
+                    "Gồm 3 tỉnh, thành phố: Thành phố Hồ Chí Minh, Đồng Nai, Tây Ninh.",
+                    "Diện tích tự nhiên khoảng 28,0 nghìn km² (năm 2025).",
+                    "Tiếp giáp Cam-pu-chia, Đồng bằng sông Cửu Long, Nam Trung Bộ; phía đông nam là vùng biển rộng lớn; có đặc khu Côn Đảo thuộc TP. Hồ Chí Minh.",
+                    "Là vùng kinh tế phát triển hàng đầu cả nước. Năm 2025, GRDP đạt khoảng 150 tỷ USD; xuất khẩu đạt hơn 135 tỷ USD (chiếm 33,3% cả nước); chiếm 55,4% tổng số dự án FDI và gần 42% tổng vốn đầu tư của cả nước."
+                  ]
+                },
+                {
+                  "heading": "2. Dân số",
+                  "items": [
+                    "Dân số trung bình năm 2025: khoảng 21,0 triệu người; mật độ dân số ~750 người/km² (cao thứ hai cả nước, sau ĐBSH).",
+                    "Tỉ lệ gia tăng dân số tự nhiên: 0,98%; tỉ lệ dân thành thị: 66,4%.",
+                    "Nhiều dân tộc (Kinh, Chơ-ro, Hoa, Nùng, Tày, Chăm, Khơ-me,…); thu hút nhiều lao động nhập cư."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Các thế mạnh và hạn chế để phát triển kinh tế",
+              "subSections": [
+                {
+                  "heading": "1. Điều kiện tự nhiên và tài nguyên thiên nhiên",
+                  "items": [
+                    "a. Thế mạnh: Địa hình chuyển tiếp, tương đối bằng phẳng; đất badan chiếm 40% diện tích, đất xám trên phù sa cổ khá lớn (chuyên canh cây công nghiệp), đất phù sa ven sông Sài Gòn, Đồng Nai. Khí hậu cận xích đạo gió mùa, ít bão. Sông Đồng Nai, Bé, Sài Gòn, Thị Vải,… hồ Dầu Tiếng, Trị An,… VQG Bù Gia Mập, Cát Tiên, Côn Đảo; khu DTSQ Đồng Nai, rừng ngập mặn Cần Giờ. Dầu mỏ và khí tự nhiên lớn ngoài khơi Bà Rịa – Vũng Tàu; sét, cao lanh, đá axit. Biển, đảo giàu sinh vật, ngư trường rộng, bãi biển đẹp, bờ biển nước sâu.",
+                    "b. Hạn chế: Mùa khô kéo dài 4 – 5 tháng gây thiếu nước; thủy triều và xâm nhập mặn, BĐKH."
+                  ]
+                },
+                {
+                  "heading": "2. Điều kiện kinh tế - xã hội",
+                  "items": [
+                    "a. Thế mạnh: Dân số đông, lao động trình độ chuyên môn kĩ thuật cao; hạ tầng khá hoàn thiện; dẫn đầu thu hút FDI (50% số dự án, ~37% vốn năm 2022); trung tâm KH-CN và đổi mới sáng tạo; chính sách chuyển đổi số, liên kết vùng.",
+                    "b. Hạn chế: Gia tăng dân số cơ học cao gây sức ép KT-XH; hạ tầng nhiều nơi xuống cấp; thị trường nhiều biến động."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Tình hình phát triển các ngành kinh tế",
+              "summary": "Năm 2021, GRDP của vùng đạt 2.587,6 nghìn tỉ đồng, chiếm 30,6% GDP cả nước.",
+              "subSections": [
+                {
+                  "heading": "1. Công nghiệp",
+                  "items": [
+                    "Năm 2021, công nghiệp chiếm gần 38% GRDP vùng.",
+                    "Cơ cấu đa dạng: khai thác dầu thô/khí tự nhiên (ngoài khơi Bà Rịa – Vũng Tàu); sản xuất điện (thủy điện Trị An, nhiệt điện khí Phú Mỹ 1, điện mặt trời Dầu Tiếng,…); điện tử, máy vi tính, cơ khí, hóa chất, VLXD, chế biến thực phẩm, đồ uống, dệt may, giày dép (TP HCM, Đồng Nai, Bình Dương, Bà Rịa – Vũng Tàu,…).",
+                    "Trung tâm CN rất lớn/lớn: TP HCM, Biên Hòa, Thuận An, Vũng Tàu,…",
+                    "Định hướng: KCN công nghệ cao, khu CNTT tập trung quy mô lớn, IoT, AI, khai thác và chế biến dầu khí."
+                  ]
+                },
+                {
+                  "heading": "2. Dịch vụ",
+                  "summary": "Năm 2021, dịch vụ chiếm hơn 42% cơ cấu GRDP.",
+                  "items": [
+                    "a. Tài chính – ngân hàng: Phát triển hàng đầu cả nước (TP HCM, Vũng Tàu, Bình Dương,…).",
+                    "b. Giao thông vận tải: Đầu mối TP HCM; QL 1, 22, 51, cao tốc TP HCM – Long Thành – Dầu Giây – Phan Thiết; đường sắt Bắc – Nam, đường sắt đô thị Bến Thành – Suối Tiên; sông Đồng Nai, Bé, Sài Gòn, Thị Vải; cảng Bà Rịa – Vũng Tàu, TP HCM; sân bay quốc tế Tân Sơn Nhất và đang xây dựng Long Thành.",
+                    "c. Thương mại: Tổng mức bán lẻ hàng hóa & doanh thu DV tiêu dùng chiếm >27% cả nước (2021); xuất nhập khẩu cao.",
+                    "d. Du lịch: Núi Bà Đen, bãi biển Vũng Tàu, VQG Cát Tiên, Cần Giờ; Dinh Độc Lập, địa đạo Củ Chi, Bến cảng Nhà Rồng, Nhà thờ Đức Bà, Đờn ca tài tử Nam Bộ. Năm 2022 doanh thu du lịch lữ hành đạt 18,1 nghìn tỉ đồng (chiếm 50% cả nước). Trung tâm: TP HCM, Vũng Tàu.",
+                    "Định hướng: hậu cần cảng biển, dịch vụ dầu khí, du lịch biển; trung tâm KH-CN, đổi mới sáng tạo, logistics và tài chính quốc tế."
+                  ]
+                },
+                {
+                  "heading": "3. Nông nghiệp, lâm nghiệp, thủy sản",
+                  "summary": "Năm 2021 chiếm 5,7% cơ cấu GRDP vùng.",
+                  "items": [
+                    "a. Nông nghiệp: Cao su, cà phê, điều (Bình Dương, Bình Phước, Tây Ninh); mía, lạc (Đồng Nai, Tây Ninh, Bà Rịa – Vũng Tàu); cây ăn quả (Đồng Nai, Bình Dương, Bình Phước). Chăn nuôi bò sữa công nghệ cao (Tây Ninh, TP HCM, Đồng Nai), lợn/gia cầm công nghiệp (Đồng Nai, TP HCM).",
+                    "b. Lâm nghiệp: Diện tích rừng 479,8 nghìn ha (rừng trồng 222,5 nghìn ha, năm 2021); Đồng Nai và Bình Phước chiếm 71,2%. Sản lượng gỗ 451,3 nghìn m³ (2021). VQG Cát Tiên, Côn Đảo, Bù Gia Mập, Lò Gò – Xa Mát; khu DTSQ Đồng Nai, rừng ngập mặn Cần Giờ.",
+                    "c. Thủy sản: Năm 2021 đạt hơn 518 nghìn tấn (5,9% cả nước), trong đó khai thác ~374 nghìn tấn (9,5% cả nước). Nuôi nước ngọt ở hồ Dầu Tiếng, Trị An và các sông lớn; ven biển nuôi tôm, cá.",
+                    "Định hướng: nâng hiệu quả cây công nghiệp/ăn quả, chăn nuôi tập trung gắn chế biến & thương hiệu, vùng nông nghiệp công nghệ cao."
+                  ]
+                },
+                {
+                  "heading": "4. Kinh tế biển",
+                  "items": [
+                    "4 ngành mũi nhọn: Khai thác và chế biến dầu khí; Thủy sản; Vận tải biển; Du lịch biển.",
+                    "Xu hướng: phát triển tổng hợp, tăng liên kết ngành; mô hình kinh tế tuần hoàn trong du lịch biển bền vững; nâng cấp/xây dựng cảng trung chuyển container quốc tế Cái Mép - Thị Vải (TP HCM) và cảng trung chuyển quốc tế Cần Giờ (TP HCM); nuôi trồng thủy sản hiện đại, đa loài gắn bảo vệ môi trường và du lịch sinh thái."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-34",
+          "lessonNumber": 34,
+          "title": "Bài 34. Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long",
+          "isOptional": false,
+          "keywords": [
+            "Đồng bằng sông Cửu Long",
+            "5 tỉnh thành",
+            "Phú Quốc",
+            "lúa gạo",
+            "64,2 tạ/ha",
+            "thủy sản",
+            "đất phèn",
+            "đất mặn",
+            "du lịch sông nước"
+          ],
+          "sections": [
+            {
+              "heading": "I. Khái quát",
+              "subSections": [
+                {
+                  "heading": "1. Vị trí địa lí và phạm vi lãnh thổ",
+                  "items": [
+                    "Gồm 5 tỉnh, thành phố: Cần Thơ, Vĩnh Long, Đồng Tháp, An Giang, Cà Mau.",
+                    "Diện tích khoảng 36,4 nghìn km² (năm 2025).",
+                    "Được bao quanh bởi vùng biển rộng lớn giàu tài nguyên ở cả ba phía; có các đặc khu: Kiên Hải, Phú Quốc, Thổ Châu (tỉnh An Giang).",
+                    "Giáp Đông Nam Bộ và Cam-pu-chia (Đồng Tháp, An Giang)."
+                  ]
+                },
+                {
+                  "heading": "2. Dân số",
+                  "items": [
+                    "Năm 2025, dân số khoảng 15,8 triệu người (15,6% cả nước), mật độ 434 người/km².",
+                    "Tỉ lệ tăng dân số tự nhiên: 0,4% (năm 2024, thấp nhất cả nước); tỉ lệ dân thành thị: 27,6% (năm 2024).",
+                    "Dân tộc: Kinh, Khơ-me, Hoa, Chăm... giàu kinh nghiệm trồng lúa nước và nuôi trồng thủy sản."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Sử dụng hợp lí tự nhiên ở Đồng bằng sông Cửu Long",
+              "subSections": [
+                {
+                  "heading": "1. Thế mạnh và hạn chế để phát triển kinh tế",
+                  "items": [
+                    "a. Thế mạnh: Địa hình thấp, bằng phẳng; 3 nhóm đất chính là phù sa sông ven sông Tiền, sông Hậu (30%), đất phèn ở Đồng Tháp Mười, vùng trũng Cà Mau (40%), đất mặn ven Biển Đông và vịnh Thái Lan (19%). Khí hậu cận xích đạo gió mùa, 2.200 – 2.700 giờ nắng/năm, nhiệt độ TB 25 – 27°C, mùa mưa T5 – T11. Mạng lưới sông ngòi (sông Tiền, Hậu, Cái Lớn, Cửa Lớn,…), kênh đào (Vĩnh Tế, Tháp Mười, Phụng Hiệp, Chợ Gạo,…). Rừng ngập mặn U Minh Thượng (An Giang), U Minh Hạ (Cà Mau). Khoáng sản: đá vôi (Hà Tiên - An Giang), than bùn (Tứ giác Long Xuyên, An Giang, Cần Thơ). Biển, đảo rộng lớn, nhiều bãi cá, tôm, dầu khí thềm lục địa.",
+                    "b. Hạn chế: Địa hình thấp chịu triều cường sâu; mùa khô thiếu nước ngọt và xâm nhập mặn; biến đổi khí hậu."
+                  ]
+                },
+                {
+                  "heading": "2. Sử dụng hợp lí tự nhiên",
+                  "items": [
+                    "a. Hướng sử dụng hợp lí: Xây dựng hệ thống thủy lợi, bảo vệ nước ngọt; lai tạo giống chịu phèn/mặn; cải tạo đất ô nhiễm/thoái hóa; khai thác bền vững rừng kết hợp nông - lâm - ngư; chuyển đổi cơ cấu gắn công nghiệp chế biến và thích ứng BĐKH, nước biển dâng; phát triển kinh tế biển liên hoàn.",
+                    "b. Lý do phải sử dụng hợp lí: Vùng trọng điểm sản xuất lương thực, thực phẩm và nuôi trồng thủy sản cả nước; phát huy thế mạnh tự nhiên; bảo vệ môi trường, đa dạng sinh học, ứng phó BĐKH và phát triển bền vững."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "III. Tình hình phát triển một số ngành kinh tế",
+              "subSections": [
+                {
+                  "heading": "1. Sản xuất lương thực và thực phẩm",
+                  "items": [
+                    "a. Vai trò: Khai thác tốt điều kiện tự nhiên; đảm bảo an ninh lương thực và xuất khẩu; thúc đẩy công nghiệp chế biến, thương mại; tạo việc làm và thu nhập.",
+                    "b. Tình hình sản xuất: Năm 2024, vùng chiếm >50% diện tích và sản lượng lương thực có hạt cả nước. Bình quân lương thực đầu người đạt 1.348,1 kg (gấp >2,8 lần cả nước). Lúa chiếm >99% diện tích và sản lượng lương thực có hạt của vùng; năng suất lúa năm 2024 đạt 64,2 tạ/ha (cao nhất cả nước); trồng nhiều ở An Giang, Đồng Tháp.",
+                    "Cây ăn quả: xoài, quýt, sầu riêng, thanh long. Chăn nuôi (2024): gia cầm chiếm 14,9%, lợn chiếm ~8,7% cả nước; hướng công nghệ cao, hữu cơ, tuần hoàn.",
+                    "Khai thác và nuôi trồng thủy sản: Năm 2024 khai thác 1.503,4 nghìn tấn (dẫn đầu An Giang, Cà Mau, Vĩnh Long); nuôi trồng 4.025,8 nghìn tấn (tập trung nuôi cá ở Đồng Tháp, An Giang, Cần Thơ; nuôi tôm ở Cà Mau) [lưu ý bản gốc ghi nhầm từ 'Diện tích' cho đơn vị 'nghìn tấn']."
+                  ],
+                  "tables": [
+                    {
+                      "id": "bang-lua-dbscl",
+                      "title": "Diện tích, sản lượng lúa của Đồng bằng sông Cửu Long giai đoạn 2020-2024",
+                      "columns": [
+                        "Năm",
+                        "Diện tích (triệu ha)",
+                        "DT so với cả nước (%)",
+                        "Sản lượng (triệu tấn)",
+                        "SL so với cả nước (%)"
+                      ],
+                      "rows": [
+                        {
+                          "Năm": 2020,
+                          "Diện tích (triệu ha)": 3.46,
+                          "DT so với cả nước (%)": 47.5,
+                          "Sản lượng (triệu tấn)": 21.0,
+                          "SL so với cả nước (%)": 49.1
+                        },
+                        {
+                          "Năm": 2021,
+                          "Diện tích (triệu ha)": 3.39,
+                          "DT so với cả nước (%)": 46.8,
+                          "Sản lượng (triệu tấn)": 21.4,
+                          "SL so với cả nước (%)": 48.8
+                        },
+                        {
+                          "Năm": 2022,
+                          "Diện tích (triệu ha)": 3.29,
+                          "DT so với cả nước (%)": 46.3,
+                          "Sản lượng (triệu tấn)": 20.7,
+                          "SL so với cả nước (%)": 48.5
+                        },
+                        {
+                          "Năm": 2024,
+                          "Diện tích (triệu ha)": 3.32,
+                          "DT so với cả nước (%)": 46.6,
+                          "Sản lượng (triệu tấn)": 21.3,
+                          "SL so với cả nước (%)": 49.0
+                        }
+                      ]
+                    },
+                    {
+                      "id": "bang-chan-nuoi-dbscl",
+                      "title": "Số lượng bò, lợn và gia cầm vùng Đồng bằng sông Cửu Long năm 2010 và năm 2024",
+                      "source": "Niên giám thống kê Việt Nam 2011, 2025",
+                      "columns": [
+                        "Vật nuôi",
+                        "2010 (nghìn con)",
+                        "2010 (% cả nước)",
+                        "2024 (nghìn con)",
+                        "2024 (% cả nước)"
+                      ],
+                      "rows": [
+                        {
+                          "Vật nuôi": "Bò",
+                          "2010 (nghìn con)": 691.1,
+                          "2010 (% cả nước)": 11.9,
+                          "2024 (nghìn con)": 739.0,
+                          "2024 (% cả nước)": 11.9
+                        },
+                        {
+                          "Vật nuôi": "Lợn",
+                          "2010 (nghìn con)": 3798.9,
+                          "2010 (% cả nước)": 13.9,
+                          "2024 (nghìn con)": 2310.2,
+                          "2024 (% cả nước)": 8.7
+                        },
+                        {
+                          "Vật nuôi": "Gia cầm",
+                          "2010 (nghìn con)": 60703.0,
+                          "2010 (% cả nước)": 20.2,
+                          "2024 (nghìn con)": 86916.0,
+                          "2024 (% cả nước)": 14.9
+                        }
+                      ]
+                    },
+                    {
+                      "id": "bang-thuy-san-dbscl",
+                      "title": "Sản lượng thủy sản của vùng Đồng bằng sông Cửu Long giai đoạn 2010–2024",
+                      "unit": "nghìn tấn",
+                      "source": "Niên giám thống kê Việt Nam 2011, 2016, 2022, 2023, 2024, 2025",
+                      "note": "Giữ nguyên số liệu cột Tổng cộng từ bản gốc (năm 2022 cộng ngang = 5.098,4; năm 2024 cộng ngang = 5.529,2).",
+                      "columns": [
+                        "Năm",
+                        "Nuôi trồng (nghìn tấn)",
+                        "Khai thác (nghìn tấn)",
+                        "Tổng cộng (nghìn tấn)"
+                      ],
+                      "rows": [
+                        {
+                          "Năm": 2010,
+                          "Nuôi trồng (nghìn tấn)": 1986.6,
+                          "Khai thác (nghìn tấn)": 1012.5,
+                          "Tổng cộng (nghìn tấn)": 2999.1
+                        },
+                        {
+                          "Năm": 2015,
+                          "Nuôi trồng (nghìn tấn)": 2471.3,
+                          "Khai thác (nghìn tấn)": 1232.1,
+                          "Tổng cộng (nghìn tấn)": 3703.4
+                        },
+                        {
+                          "Năm": 2021,
+                          "Nuôi trồng (nghìn tấn)": 3410.5,
+                          "Khai thác (nghìn tấn)": 1508.1,
+                          "Tổng cộng (nghìn tấn)": 4918.6
+                        },
+                        {
+                          "Năm": 2022,
+                          "Nuôi trồng (nghìn tấn)": 3681.9,
+                          "Khai thác (nghìn tấn)": 1416.5,
+                          "Tổng cộng (nghìn tấn)": 5316.4
+                        },
+                        {
+                          "Năm": 2023,
+                          "Nuôi trồng (nghìn tấn)": 3899.9,
+                          "Khai thác (nghìn tấn)": 1508.1,
+                          "Tổng cộng (nghìn tấn)": 5408.0
+                        },
+                        {
+                          "Năm": 2024,
+                          "Nuôi trồng (nghìn tấn)": 4025.8,
+                          "Khai thác (nghìn tấn)": 1503.4,
+                          "Tổng cộng (nghìn tấn)": 5528.2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "heading": "2. Du lịch",
+                  "items": [
+                    "a. Tài nguyên: Tự nhiên (VQG Mũi Cà Mau, U Minh Hạ, Phú Quốc; khu DTSQ Mũi Cà Mau; sông ngòi, kênh rạch; đảo Phú Quốc, Nam Du, Thổ Chu). Văn hóa (nhà tù Phú Quốc - An Giang; Óc Eo - Gò Thành - Đồng Tháp; di tích Đồng Khởi - Vĩnh Long; Chùa Dơi - Cần Thơ; Núi Sam - An Giang; Đờn ca tài tử Nam Bộ - UNESCO ghi danh 2013).",
+                    "b. Tình hình phát triển: Năm 2024 đón 52,1 triệu lượt khách, doanh thu lữ hành 2.599 tỉ đồng. Địa bàn trọng điểm: Cần Thơ, Đồng Tháp, An Giang, Vĩnh Long; Phú Quốc hấp dẫn nhất vùng. Kết nối liên vùng với TP HCM, Cần Thơ, Cà Mau, hành lang ven biển phía Nam, cửa khẩu, cảng biển và sông Tiền/sông Hậu."
+                  ],
+                  "tables": [
+                    {
+                      "id": "bang-du-lich-dbscl",
+                      "title": "Số lượng khách du lịch và doanh thu du lịch lữ hành của vùng Đồng bằng sông Cửu Long giai đoạn 2015-2024",
+                      "source": "Niên giám thống kê Việt Nam 2016, 2020, 2023, 2025",
+                      "columns": [
+                        "Năm",
+                        "Số lượt khách (triệu lượt người)",
+                        "Doanh thu du lịch lữ hành (tỉ đồng)"
+                      ],
+                      "rows": [
+                        {
+                          "Năm": 2015,
+                          "Số lượt khách (triệu lượt người)": 23.2,
+                          "Doanh thu du lịch lữ hành (tỉ đồng)": 512.4
+                        },
+                        {
+                          "Năm": 2019,
+                          "Số lượt khách (triệu lượt người)": 46.0,
+                          "Doanh thu du lịch lữ hành (tỉ đồng)": 1000.8
+                        },
+                        {
+                          "Năm": 2022,
+                          "Số lượt khách (triệu lượt người)": 37.5,
+                          "Doanh thu du lịch lữ hành (tỉ đồng)": 957.2
+                        },
+                        {
+                          "Năm": 2024,
+                          "Số lượt khách (triệu lượt người)": 52.1,
+                          "Doanh thu du lịch lữ hành (tỉ đồng)": 2599.0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bai-37",
+          "lessonNumber": 37,
+          "title": "Bài 37. Phát triển kinh tế và đảm bảo an ninh quốc phòng ở Biển Đông và các đảo, quần đảo",
+          "isOptional": false,
+          "keywords": [
+            "Biển Đông",
+            "3,447 triệu km²",
+            "13 đặc khu đảo",
+            "băng cháy",
+            "khai thác tổng hợp",
+            "DOC",
+            "COC",
+            "UNCLOS 1982",
+            "Hoàng Sa",
+            "Trường Sa"
+          ],
+          "sections": [
+            {
+              "heading": "I. Khái quát về Biển Đông và biển đảo Việt Nam",
+              "subSections": [
+                {
+                  "heading": "1. Khái quát về Biển Đông",
+                  "items": [
+                    "Biển rộng thuộc Thái Bình Dương, diện tích 3,447 triệu km², có 9 quốc gia ven biển; 2 vịnh lớn (vịnh Bắc Bộ, vịnh Thái Lan); trải dài ~3°N - 26°B, ~100°Đ - 121°Đ.",
+                    "Tương đối kín, thông ra Thái Bình Dương qua eo Ba-si và Ấn Độ Dương qua eo Ma-lắc-ca.",
+                    "Khí hậu nhiệt đới ẩm gió mùa; dòng biển theo mùa; độ muối TB 32-33‰.",
+                    "Tài nguyên đa dạng, phong phú, đặc biệt hải sản và khoáng sản."
+                  ]
+                },
+                {
+                  "heading": "2. Vùng biển và hải đảo Việt Nam",
+                  "items": [
+                    "Diện tích khoảng 1 triệu km², gồm nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa.",
+                    "Hàng nghìn đảo lớn nhỏ (Cái Bầu, Cát Bà, Lý Sơn, Phú Quý, Phú Quốc,…); quần đảo Vân Đồn, Cô Tô, Cát Bà, Côn Sơn, Hoàng Sa, Trường Sa,… Tính đến 2025, nước ta có 13 đặc khu đảo.",
+                    "Là hệ thống tiền tiêu bảo vệ đất liền; căn cứ tiến ra biển/đại dương; khẳng định chủ quyền trên đảo/quần đảo là cơ sở khẳng định chủ quyền vùng biển và thềm lục địa."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "II. Tài nguyên thiên nhiên biển – đảo Việt Nam",
+              "items": [
+                "Tài nguyên sinh vật biển: Rừng ngập mặn, rừng thường xanh trên đảo, rạn san hô, thảm cỏ biển; hàng nghìn loài cá, giáp xác, nhuyễn thể, rong biển, chim biển; bảo tồn tại VQG Phú Quốc, Côn Đảo, Cát Bà,…",
+                "Tài nguyên khoáng sản: Dầu mỏ/khí tự nhiên (vài tỉ tấn dầu, hàng trăm tỉ m³ khí, 8 bể trầm tích dầu khí). Hoàng Sa và Trường Sa có tiềm năng băng cháy. Sa khoáng (ti-tan, đất hiếm, phốt-pho-rít, cát thủy tinh), đồng, chì, kẽm,… Điều kiện làm muối dọc bờ biển.",
+                "Tài nguyên du lịch: Bãi biển (Sầm Sơn, Vũng Tàu,…), vịnh đẹp (Hạ Long, Vân Phong,…), đảo/quần đảo (Phú Quốc, Cù lao Chàm, Cát Bà,…).",
+                "Giao thông vận tải & năng lượng: Vũng vịnh kín gió, nước sâu xây cảng; nằm trên đường hàng hải quốc tế; năng lượng tái tạo (gió, thủy triều, sóng biển,…)."
+              ]
+            },
+            {
+              "heading": "III. Tình hình khai thác tổng hợp tài nguyên biển – đảo Việt Nam",
+              "summary": "Cần khai thác tổng hợp vì môi trường biển không thể chia cắt, môi trường đảo nhỏ và nhạy cảm trước tác động con người/BĐKH; khai thác thiếu hợp lí gây suy thoái tài nguyên.",
+              "items": [
+                "1. Phát triển du lịch và dịch vụ biển: Du lịch sinh thái, địa chất thám hiểm, nghỉ dưỡng, thể thao biển (vịnh Hạ Long, Đà Nẵng, Nha Trang, Phú Quốc,…).",
+                "2. Phát triển giao thông vận tải biển: Hệ thống cảng từ Bắc xuống Nam (Quảng Ninh, Hải Phòng, Thanh Hóa, Khánh Hòa, TP HCM,…); đầu tư đội tàu biển.",
+                "3. Khai thác khoáng sản biển: Dầu khí trên thềm lục địa, nhà máy Dung Quất, Nghi Sơn,… (năm 2021 khai thác ~9,1 triệu tấn dầu thô và 7,5 tỉ m³ khí tự nhiên); cơ giới hóa, nâng cấp nghề muối.",
+                "4. Khai thác và nuôi trồng hải sản: Ưu tiên nuôi trồng trên biển kết hợp khai thác xa bờ; năm 2021 khai thác 3,7 triệu tấn, nuôi trồng 372 nghìn tấn (Kiên Giang, Cà Mau cao nhất [lưu ý: tên tỉnh cũ Kiên Giang theo bản gốc, sau 2025 thuộc An Giang])."
+              ]
+            },
+            {
+              "heading": "IV. Bảo vệ môi trường biển Việt Nam",
+              "items": [
+                "Môi trường biển đã có dấu hiệu ô nhiễm cục bộ, nguy cơ tăng.",
+                "Giải pháp: Thường xuyên điều tra, giám sát, kiểm soát và xử lý vấn đề môi trường biển; tuyên truyền nâng cao nhận thức cộng đồng; hoàn thiện công cụ, chế tài kiểm tra, giám sát ô nhiễm."
+              ]
+            },
+            {
+              "heading": "V. Ý nghĩa chiến lược của Biển Đông",
+              "items": [
+                "Là bộ phận lãnh thổ thiêng liêng, không gian sinh tồn, cửa ngõ giao lưu quốc tế; điều kiện phát triển ngành kinh tế mũi nhọn (thủy sản, dầu khí, hàng hải, đóng tàu, du lịch,…).",
+                "Các đảo, quần đảo (đặc biệt Hoàng Sa, Trường Sa) có ý nghĩa phòng thủ chiến lược, hệ thống tiền tiêu và căn cứ tiến ra đại dương.",
+                "Định hướng giải quyết tranh chấp: Tăng cường đối thoại, hợp tác giữ hòa bình, an ninh, tự do hàng hải/hàng không; giải quyết bằng biện pháp hòa bình dựa trên luật pháp quốc tế và UNCLOS 1982; thực hiện DOC và tiến tới hoàn thiện COC."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
