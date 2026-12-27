@@ -240,10 +240,15 @@ const ALLOWED_IMAGE_MIME = new Set([
   "image/gif",
 ]);
 
+const FAST_MODEL = "gemini-3.5-flash-lite";
+const CHAT_TIMEOUT_MS = 30_000;
+const QUIZ_TIMEOUT_MS = 30_000;
+
 function mapApiError(err: unknown): { status: number; message: string } {
-  const e = err as { status?: number; code?: number; message?: string };
+  const e = err as { status?: number; code?: number; name?: string; message?: string };
   const status = typeof e?.status === "number" ? e.status : 500;
   const raw = typeof e?.message === "string" ? e.message : "";
+  const name = typeof e?.name === "string" ? e.name : "";
 
   if (!process.env.GEMINI_API_KEY) {
     return {
@@ -251,27 +256,40 @@ function mapApiError(err: unknown): { status: number; message: string } {
       message: "Máy chủ chưa được cấu hình GEMINI_API_KEY. Vui lòng kiểm tra trong Settings > Secrets.",
     };
   }
+  if (name === "AbortError" || name === "TimeoutError" || raw.toLowerCase().includes("timeout") || raw.toLowerCase().includes("aborted")) {
+    return {
+      status: 504,
+      message: "AI phản hồi quá thời gian chờ. Vui lòng thử lại.",
+    };
+  }
   if (status === 400 || raw.includes("API_KEY_INVALID")) {
     return {
       status: 400,
-      message: "Yêu cầu không hợp lệ hoặc khóa API không chính xác. Vui lòng kiểm tra trong Settings > Secrets.",
+      message: "Yêu cầu không hợp lệ hoặc khóa API không chính xác (400). Vui lòng kiểm tra trong Settings > Secrets.",
     };
   }
   if (status === 403 || raw.includes("PERMISSION_DENIED")) {
     return {
       status: 403,
-      message: "Không có quyền truy cập dịch vụ AI. Vui lòng kiểm tra khóa API trong Settings > Secrets.",
+      message: "Không có quyền truy cập dịch vụ AI (403). Vui lòng kiểm tra khóa API trong Settings > Secrets.",
+    };
+  }
+  if (status === 404 || raw.includes("NOT_FOUND")) {
+    return {
+      status: 404,
+      message: "Không tìm thấy mô hình AI yêu cầu (404). Vui lòng thử lại sau.",
     };
   }
   if (status === 429 || raw.includes("RESOURCE_EXHAUSTED")) {
     return {
       status: 429,
-      message: "Hệ thống đang tạm hết hạn mức lượt gọi. Vui lòng chờ giây lát rồi thử lại.",
+      message: "Hệ thống đang tạm hết hạn mức lượt gọi (429). Vui lòng chờ giây lát rồi thử lại.",
     };
   }
+  const detail = raw ? ` (${status}: ${raw.slice(0, 120)})` : ` (${status})`;
   return {
     status: status >= 400 && status < 600 ? status : 500,
-    message: "Không thể kết nối tới trợ lý AI lúc này. Vui lòng thử lại sau.",
+    message: `Không thể kết nối tới trợ lý AI lúc này${detail}. Vui lòng thử lại sau.`,
   };
 }
 
@@ -362,34 +380,80 @@ app.post("/api/chat", async (req: Request, res: Response) => {
   res.setHeader("Content-Type", "text/event-stream; charset=utf-8");
   res.setHeader("Cache-Control", "no-cache, no-transform");
   res.setHeader("Connection", "keep-alive");
+  res.setHeader("X-Accel-Buffering", "no");
   res.flushHeaders?.();
+
+  let clientClosed = false;
+  let timedOut = false;
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => {
+    timedOut = true;
+    controller.abort();
+  }, CHAT_TIMEOUT_MS);
+
+  res.on("close", () => {
+    if (!res.writableEnded) {
+      clientClosed = true;
+      controller.abort();
+    }
+  });
+
+  const safeWrite = (payload: Record<string, unknown>) => {
+    if (!clientClosed && !res.writableEnded) {
+      res.write(`data: ${JSON.stringify(payload)}\n\n`);
+    }
+  };
 
   try {
     const effectiveInstruction = lessonContext
       ? `${SYSTEM_INSTRUCTION}\n\nNGỮ CẢNH BÀI HỌC ĐANG TRA CỨU (ưu tiên bám sát nội dung bài học dưới đây khi trả lời):\n${lessonContext}`
       : SYSTEM_INSTRUCTION;
 
-    const stream = await ai.interactions.create({
-      model: "gemini-helium",
-      input: steps,
-      system_instruction: effectiveInstruction,
-      stream: true,
-      store: false,
-    });
+    const stream = await ai.interactions.create(
+      {
+        model: FAST_MODEL,
+        input: steps,
+        system_instruction: effectiveInstruction,
+        generation_config: { thinking_level: "minimal" },
+        stream: true,
+        store: false,
+      },
+      { signal: controller.signal }
+    );
 
+    let emittedAnyText = false;
     for await (const event of stream) {
-      if (event.event_type === "step.delta" && event.delta.type === "text" && event.delta.text) {
-        res.write(`data: ${JSON.stringify({ text: event.delta.text })}\n\n`);
+      if (clientClosed) break;
+      if (event.event_type === "step.delta" && event.delta?.type === "text" && event.delta.text) {
+        emittedAnyText = true;
+        safeWrite({ text: event.delta.text });
       }
     }
 
-    res.write(`data: ${JSON.stringify({ done: true })}\n\n`);
-    res.end();
+    if (!clientClosed && !emittedAnyText) {
+      safeWrite({
+        error: "AI chưa trả về nội dung cho câu hỏi này. Bạn thử đặt câu hỏi rõ hơn hoặc bấm thử lại nhé.",
+      });
+    } else {
+      safeWrite({ done: true });
+    }
+    if (!res.writableEnded) res.end();
   } catch (err) {
-    const mapped = mapApiError(err);
+    if (clientClosed && !timedOut) {
+      if (!res.writableEnded) res.end();
+      return;
+    }
+    const mapped = timedOut
+      ? {
+          status: 504,
+          message: "AI phản hồi quá lâu (quá 30 giây). Vui lòng thử lại hoặc đặt câu hỏi ngắn hơn.",
+        }
+      : mapApiError(err);
     console.error("Error in /api/chat:", err);
-    res.write(`data: ${JSON.stringify({ error: mapped.message })}\n\n`);
-    res.end();
+    safeWrite({ error: mapped.message });
+    if (!res.writableEnded) res.end();
+  } finally {
+    clearTimeout(timeoutId);
   }
 });
 
@@ -428,15 +492,20 @@ Yêu cầu bắt buộc:
 - explanation giải thích ngắn gọn, rõ ràng, dễ hiểu cho học sinh lớp 12.
 - Nếu chủ đề liên quan đến Tính toán hoặc Biểu đồ, hãy đưa bảng số liệu nhỏ hoặc bài toán thực tế ngắn gọn ngay trong câu hỏi.`;
 
+  const quizController = new AbortController();
+  const quizTimeoutId = setTimeout(() => quizController.abort(), QUIZ_TIMEOUT_MS);
+
   try {
-    const interaction = await ai.interactions.create({
-      model: "gemini-helium",
-      input: prompt,
-      system_instruction: SYSTEM_INSTRUCTION,
-      store: false,
-      response_format: {
-        type: "text",
-        mime_type: "application/json",
+    const interaction = await ai.interactions.create(
+      {
+        model: FAST_MODEL,
+        input: prompt,
+        system_instruction: SYSTEM_INSTRUCTION,
+        generation_config: { thinking_level: "minimal" },
+        store: false,
+        response_format: {
+          type: "text",
+          mime_type: "application/json",
         schema: {
           type: "array",
           items: {
@@ -468,10 +537,18 @@ Yêu cầu bắt buộc:
           },
         },
       },
-    });
+      },
+      { signal: quizController.signal }
+    );
 
     const rawJson = interaction.output_text?.trim() || "[]";
-    const parsed = JSON.parse(rawJson);
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(rawJson);
+    } catch {
+      res.status(502).json({ error: "Dữ liệu câu hỏi AI trả về chưa đúng định dạng. Vui lòng thử lại." });
+      return;
+    }
 
     if (!Array.isArray(parsed) || parsed.length === 0) {
       res.status(502).json({ error: "Không thể tạo bộ câu hỏi. Vui lòng thử lại." });
@@ -509,6 +586,8 @@ Yêu cầu bắt buộc:
     const mapped = mapApiError(err);
     console.error("Error in /api/quiz:", err);
     res.status(mapped.status).json({ error: mapped.message });
+  } finally {
+    clearTimeout(quizTimeoutId);
   }
 });
 
